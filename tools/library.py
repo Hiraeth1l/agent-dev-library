@@ -5,7 +5,7 @@
   python tools/library.py update  [--filter REGEX]  pull the latest version of local copies
   python tools/library.py restore [--filter REGEX]  download repos you don't have yet (shallow, no LFS)
   python tools/library.py refresh                   re-read GitHub data (stars, archived, renames, last push, latest release)
-  python tools/library.py stats                     recount files/size/skills of local copies
+  python tools/library.py stats   [--filter REGEX]  recount files/size/skills of local copies
   python tools/library.py index                     rebuild VAULT_INDEX.md from data/repos.json
 
 GitHub calls use GITHUB_TOKEN (or `gh auth token`) when available; without one GitHub allows 60 calls an hour.
@@ -169,7 +169,7 @@ def cmd_refresh(rows):
     save(rows)
 
 
-def cmd_stats(rows):
+def cmd_stats(rows, rx=None):
     def one(r):
         if not present(r):
             return None
@@ -180,7 +180,7 @@ def cmd_stats(rows):
             skills += "SKILL.md" in names and "node_modules" not in d
             size += sum(os.path.getsize(os.path.join(d, n)) for n in names if os.path.isfile(os.path.join(d, n)))
         r["local"] = {"files": files, "mb": round(size / 1e6), "skills": skills}
-    run_all(one, rows, quiet=True)
+    run_all(one, pick(rows, rx), quiet=True)
     save(rows)
 
 
@@ -248,7 +248,7 @@ def main():
     rows = load()
     {"check": lambda: cmd_check(rows, a.filter), "update": lambda: cmd_update(rows, a.filter),
      "restore": lambda: cmd_restore(rows, a.filter), "refresh": lambda: cmd_refresh(rows),
-     "stats": lambda: cmd_stats(rows), "index": lambda: cmd_index(rows)}[a.command]()
+     "stats": lambda: cmd_stats(rows, a.filter), "index": lambda: cmd_index(rows)}[a.command]()
 
 
 if __name__ == "__main__":

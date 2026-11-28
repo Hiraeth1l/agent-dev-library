@@ -5,7 +5,7 @@
   "warning": "6 agent hook file(s): read before installing",
   "meta": {
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 312095,
+   "stars": 312096,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -63,7 +63,7 @@
   "warning": "2 agent hook file(s): read before installing",
   "meta": {
    "desc": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-   "stars": 55360,
+   "stars": 55361,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [],
@@ -85,7 +85,7 @@
   "warning": "8 agent hook file(s): read before installing",
   "meta": {
    "desc": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "stars": 48506,
+   "stars": 48507,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -152,7 +152,7 @@
   "repo": "anthropics/skills",
   "meta": {
    "desc": "Public repository for Agent Skills",
-   "stars": 201689,
+   "stars": 201691,
    "license": "",
    "lang": "Python",
    "topics": [
@@ -288,7 +288,7 @@
   "repo": "f/prompts.chat",
   "meta": {
    "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-   "stars": 178742,
+   "stars": 178743,
    "license": "NOASSERTION",
    "lang": "MDX",
    "topics": [
@@ -401,7 +401,7 @@
   "repo": "microsoft/generative-ai-for-beginners",
   "meta": {
    "desc": "21 Lessons, Get Started Building with Generative AI ",
-   "stars": 124459,
+   "stars": 124461,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -452,7 +452,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "An agentic skills framework & software development methodology that works.",
-   "stars": 328630,
+   "stars": 328634,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -561,7 +561,7 @@
   "warning": "advisor-orchestrator-worker skill turns off permission prompts",
   "meta": {
    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-   "stars": 146000,
+   "stars": 146002,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -708,7 +708,7 @@
   "repo": "VoltAgent/awesome-claude-code-subagents",
   "meta": {
    "desc": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
-   "stars": 26814,
+   "stars": 26815,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -835,7 +835,7 @@
   "repo": "ChromeDevTools/chrome-devtools-mcp",
   "meta": {
    "desc": "Chrome DevTools for coding agents",
-   "stars": 59669,
+   "stars": 59670,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -884,7 +884,7 @@
   "repo": "cloudflare/security-audit-skill",
   "meta": {
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 79403,
+   "stars": 79406,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [],
@@ -1122,7 +1122,7 @@
   "repo": "google/skills",
   "meta": {
    "desc": "Agent Skills for Google products and technologies",
-   "stars": 24921,
+   "stars": 24927,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1193,7 +1193,7 @@
   "repo": "google-labs-code/stitch-skills",
   "meta": {
    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "stars": 13701,
+   "stars": 13704,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [],
@@ -1214,7 +1214,7 @@
   "repo": "GoogleChrome/modern-web-guidance",
   "meta": {
    "desc": "Keep your coding agent up to date with the latest web best practices",
-   "stars": 27192,
+   "stars": 27194,
    "license": "Apache-2.0",
    "lang": "",
    "topics": [],
@@ -1279,7 +1279,7 @@
   "repo": "janestreet/agent_skills",
   "meta": {
    "desc": "Agent skills",
-   "stars": 12106,
+   "stars": 12108,
    "license": "MIT",
    "lang": "",
    "topics": [],
@@ -1342,7 +1342,7 @@
   "repo": "microsoft/playwright-mcp",
   "meta": {
    "desc": "Playwright MCP server",
-   "stars": 40233,
+   "stars": 40234,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -1437,7 +1437,7 @@
   "repo": "NVIDIA/SkillSpector",
   "meta": {
    "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-   "stars": 27993,
+   "stars": 27996,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1529,7 +1529,7 @@
   "repo": "remotion-dev/skills",
   "meta": {
    "desc": "Agent Skills",
-   "stars": 8209,
+   "stars": 8211,
    "license": "",
    "lang": "TypeScript",
    "topics": [],
@@ -1669,7 +1669,7 @@
   "repo": "vercel-labs/skills",
   "meta": {
    "desc": "The open agent skills tool - npx skills",
-   "stars": 41207,
+   "stars": 41212,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -1763,7 +1763,7 @@
   "repo": "VoltAgent/awesome-design-md",
   "meta": {
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 129504,
+   "stars": 129508,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -1924,7 +1924,7 @@
   "repo": "tauri-apps/awesome-tauri",
   "meta": {
    "desc": "🚀 Awesome Tauri Apps, Plugins and Resources",
-   "stars": 8197,
+   "stars": 8196,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -3011,7 +3011,7 @@
   "repo": "lucide-icons/lucide",
   "meta": {
    "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
-   "stars": 26056,
+   "stars": 26057,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -3299,7 +3299,7 @@
   "repo": "awesome-foss/awesome-sysadmin",
   "meta": {
    "desc": "A curated list of amazingly awesome open-source sysadmin resources.",
-   "stars": 35850,
+   "stars": 35851,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -3327,7 +3327,7 @@
   "repo": "awesome-selfhosted/awesome-selfhosted",
   "meta": {
    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-   "stars": 341238,
+   "stars": 341241,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -3355,7 +3355,7 @@
   "repo": "codecrafters-io/build-your-own-x",
   "meta": {
    "desc": "Master programming by recreating your favorite technologies from scratch.",
-   "stars": 566097,
+   "stars": 566099,
    "license": "",
    "lang": "Markdown",
    "topics": [
@@ -3383,7 +3383,7 @@
   "repo": "donnemartin/system-design-primer",
   "meta": {
    "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-   "stars": 379550,
+   "stars": 379551,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -3548,7 +3548,7 @@
   "repo": "jwasham/coding-interview-university",
   "meta": {
    "desc": "A complete computer science study plan to become a software engineer.",
-   "stars": 365149,
+   "stars": 365150,
    "license": "CC-BY-SA-4.0",
    "lang": "",
    "topics": [
@@ -3576,7 +3576,7 @@
   "repo": "nilbuild/developer-roadmap",
   "meta": {
    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-   "stars": 372921,
+   "stars": 372922,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -3713,7 +3713,7 @@
   "repo": "practical-tutorials/project-based-learning",
   "meta": {
    "desc": "Curated list of project-based tutorials",
-   "stars": 290628,
+   "stars": 290629,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -3797,7 +3797,7 @@
   "repo": "ripienaar/free-for-dev",
   "meta": {
    "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "stars": 144019,
+   "stars": 144032,
    "license": "",
    "lang": "HTML",
    "topics": [
@@ -3869,7 +3869,7 @@
   "repo": "sindresorhus/awesome",
   "meta": {
    "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-   "stars": 544130,
+   "stars": 544133,
    "license": "CC0-1.0",
    "lang": "",
    "topics": [
@@ -3924,7 +3924,7 @@
   "repo": "trimstray/the-book-of-secret-knowledge",
   "meta": {
    "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-   "stars": 261997,
+   "stars": 261999,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -4008,7 +4008,7 @@
   "repo": "vinta/awesome-python",
   "meta": {
    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-   "stars": 337634,
+   "stars": 337635,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -4413,7 +4413,7 @@
   "repo": "tauri-apps/tauri",
   "meta": {
    "desc": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-   "stars": 113216,
+   "stars": 113217,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -5603,7 +5603,7 @@
   "repo": "bevyengine/bevy",
   "meta": {
    "desc": "A refreshingly simple data-driven game engine built in Rust",
-   "stars": 50064,
+   "stars": 50065,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -6321,7 +6321,7 @@
   "repo": "SkyblockerMod/Skyblocker",
   "meta": {
    "desc": "Hypixel Skyblock fabric Mod for latest minecraft version",
-   "stars": 312,
+   "stars": 313,
    "license": "LGPL-3.0",
    "lang": "Java",
    "topics": [
@@ -7205,7 +7205,7 @@
   "warning": "changes Windows settings as admin; read before running",
   "meta": {
    "desc": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-   "stars": 66820,
+   "stars": 66821,
    "license": "MIT",
    "lang": "PowerShell",
    "topics": [],
@@ -7346,7 +7346,7 @@
   "repo": "honojs/hono",
   "meta": {
    "desc": "Web framework built on Web Standards",
-   "stars": 33134,
+   "stars": 33135,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -7472,7 +7472,7 @@
   "repo": "ollama/ollama",
   "meta": {
    "desc": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 188364,
+   "stars": 188365,
    "license": "MIT",
    "lang": "Go",
    "topics": [
@@ -7521,7 +7521,7 @@
   "repo": "ZhengPeng7/BiRefNet",
   "meta": {
    "desc": "[CAAI AIR'24] Bilateral Reference for High-Resolution Dichotomous Image Segmentation",
-   "stars": 4466,
+   "stars": 4467,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -7818,7 +7818,7 @@
   "repo": "rustdesk/rustdesk",
   "meta": {
    "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "stars": 131897,
+   "stars": 131899,
    "license": "AGPL-3.0",
    "lang": "Rust",
    "topics": [
@@ -7872,7 +7872,7 @@
   "repo": "signalwire/freeswitch",
   "meta": {
    "desc": "FreeSWITCH is a Software Defined Telecom Stack enabling the digital transformation from proprietary telecom switches to a versatile software implementation that runs on any commodity hardware. From a Raspberry PI to a multi-core server, FreeSWITCH can unlock the telecommunications potential of any device.",
-   "stars": 5334,
+   "stars": 5335,
    "license": "NOASSERTION",
    "lang": "C",
    "topics": [
@@ -8370,7 +8370,7 @@
   "repo": "googleanalytics/google-analytics-mcp",
   "meta": {
    "desc": "",
-   "stars": 3888,
+   "stars": 3889,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [],
@@ -8540,7 +8540,7 @@
   "warning": "1 agent hook file(s): read before installing; extension installers (Bing, SE Ranking, Profound) write API keys into ~/.claude/settings.json",
   "meta": {
    "desc": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-   "stars": 32950,
+   "stars": 32952,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -8890,7 +8890,7 @@
   "repo": "knadh/listmonk",
   "meta": {
    "desc": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.",
-   "stars": 24495,
+   "stars": 24496,
    "license": "AGPL-3.0",
    "lang": "Go",
    "topics": [
@@ -9215,7 +9215,7 @@
   "repo": "plausible/analytics",
   "meta": {
    "desc": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-   "stars": 29956,
+   "stars": 29957,
    "license": "AGPL-3.0",
    "lang": "Elixir",
    "topics": [
@@ -9272,7 +9272,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "The open alternative to Salesforce, designed for AI.",
-   "stars": 61583,
+   "stars": 61584,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -9727,7 +9727,7 @@
   "repo": "gitroomhq/postiz-app",
   "meta": {
    "desc": "📨 The ultimate agentic social media scheduling tool 🤖",
-   "stars": 42569,
+   "stars": 42570,
    "license": "AGPL-3.0",
    "lang": "TypeScript",
    "topics": [
@@ -10905,7 +10905,7 @@
   "warning": "removes system apps from phones over ADB; can soft-brick a device, back up first",
   "meta": {
    "desc": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
-   "stars": 10386,
+   "stars": 10387,
    "license": "GPL-3.0",
    "lang": "Rust",
    "topics": [
@@ -11125,7 +11125,7 @@
   "warning": "removes Windows apps and changes settings as admin; only on PCs you're asked to fix, read first",
   "meta": {
    "desc": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
-   "stars": 63849,
+   "stars": 63850,
    "license": "MIT",
    "lang": "PowerShell",
    "topics": [

@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 452 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,300 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+A curated map of 453 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,300 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -36,7 +36,7 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 | 04 Reference Lists | 27 | The big "awesome" lists, free books, system design and roadmaps |
 | 05 Platforms | 38 | Android, iOS and macOS, Windows desktop and cross-platform desktop |
 | 06 Java | 8 | Design patterns, algorithms, Spring samples and tutorials |
-| 07 Games | 66 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
+| 07 Games | 67 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
 | 08 UX & UI Design | 12 | Design systems and design resources |
 | 09 Popular Stacks | 38 | .NET and Windows, Cloudflare, Flutter, local AI and media, Node and NestJS, Python and FastAPI, remote desktop and telephony, Rust and Tauri, security, testing |
 | 10 Marketing & Growth | 64 | Marketing and SEO agent skills, official ad and analytics MCP servers and SDKs (Google Ads, Google Analytics, Meta, Microsoft Clarity, TikTok, Pinterest), SEO tools, email templates, open-source growth apps, startup guides |

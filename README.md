@@ -8,17 +8,19 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 
 ```bash
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
-cd agent-dev-library
-python tools/library.py restore --filter "Business Integrations|Popular Stacks"   # download some folders
-python tools/library.py restore                                                   # or all of it (about 50 GB)
 ```
 
-You need Python 3.12+ and git. Downloads are shallow (latest version only) and skip Git LFS files. You can also download nothing and let your agent read repos on github.com through the index.
+That's about 1 MB. You don't download the 453 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
-**Hook it up to your agent** (pick one):
-- Copy `skills/agent-dev-library` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex). The agent then loads it whenever a task fits.
-- Or add one line to your global `CLAUDE.md` / `AGENTS.md`: `Before starting a project or feature, or choosing a library, starter, skill or asset, follow <library folder>/AGENTS.md.`
-- Or paste the prompt in [MASTER-PROMPT.md](MASTER-PROMPT.md) at the start of a task.
+Then paste this at the start of a task, with `<folder>` set to where you cloned it:
+
+```
+Use the dev library at <folder>: follow its AGENTS.md. Search VAULT_INDEX.md, fetch only the repos you need, use their latest version, ask me before anything marked WARNING, and list what you used.
+
+Task:
+```
+
+To skip pasting, copy `skills/agent-dev-library` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex), or add a line to your global `CLAUDE.md` / `AGENTS.md` saying to follow `<folder>/AGENTS.md` when starting a project or choosing a library, starter, skill or asset.
 
 ## Always the latest version
 

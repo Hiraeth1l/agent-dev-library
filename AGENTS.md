@@ -2,7 +2,7 @@
 
 This is a curated library of 453 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
-The repos are listed in `VAULT_INDEX.md`. The user may have downloaded all of them, some of them, or none (see "If a repo isn't downloaded").
+The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
 ## Find what you need
 1. Search `VAULT_INDEX.md` with 2-4 related words (`stripe|payments|checkout`). Each line is
@@ -17,8 +17,11 @@ Local copies are snapshots. Platforms (Microsoft, Android, Apple, Roblox, cloud 
 3. Confirm against the vendor's current official docs, changelog or release notes. Where they disagree with the library, the vendor's current docs win.
 4. Tell the user which version or date you relied on.
 
-## If a repo isn't downloaded
-Download just that one: `python tools/library.py restore --filter "<owner/repo>"`, or read it on github.com using the `github` column.
+## Getting a repo
+Never download the whole library. Take only what the task needs:
+- **One file or doc page:** read it on github.com (the `github` column gives the repo; raw files are at `https://raw.githubusercontent.com/<owner/repo>/HEAD/<path>`). Nothing to download.
+- **Several files from a repo, or a skill or starter to copy:** download just that repo with `python tools/library.py restore --filter "<owner/repo>"` (shallow, latest version). Check its size in the index first; ask the user before downloading anything over about 500 MB.
+- **Already downloaded:** run `check`/`update` for it first (see below).
 
 ## Using what you find
 - **Skills** (a folder with `SKILL.md`): read it fully first. Vendor skills may be copied into the project's `.claude/skills/` or `.agents/skills/` after telling the user what they do. Community skills are for ideas and patterns; copy one only with the user's OK.

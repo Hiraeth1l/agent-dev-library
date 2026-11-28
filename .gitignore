@@ -1,0 +1,15 @@
+# Only the library's map is tracked. Downloaded repos, scan reports and logs stay local.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/MASTER-PROMPT.md
+!/SECURITY.md
+!/LICENSE
+!/VAULT_INDEX.md
+!/data/
+!/tools/
+!/skills/
+__pycache__/

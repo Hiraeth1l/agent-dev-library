@@ -1,0 +1,73 @@
+# Agent Dev Library
+
+A curated map of 452 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,300 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+
+The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
+
+## Quick start
+
+```bash
+git clone https://github.com/Hiraeth1l/agent-dev-library.git
+cd agent-dev-library
+python tools/library.py restore --filter "Business Integrations|Popular Stacks"   # download some folders
+python tools/library.py restore                                                   # or all of it (about 50 GB)
+```
+
+You need Python 3.12+ and git. Downloads are shallow (latest version only) and skip Git LFS files. You can also download nothing and let your agent read repos on github.com through the index.
+
+**Hook it up to your agent** (pick one):
+- Copy `skills/agent-dev-library` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex). The agent then loads it whenever a task fits.
+- Or add one line to your global `CLAUDE.md` / `AGENTS.md`: `Before starting a project or feature, or choosing a library, starter, skill or asset, follow <library folder>/AGENTS.md.`
+- Or paste the prompt in [MASTER-PROMPT.md](MASTER-PROMPT.md) at the start of a task.
+
+## Always the latest version
+
+Downloaded repos are snapshots, and Microsoft, Android, Apple and the payment APIs change their platforms all the time.
+
+Every Monday a GitHub Action re-reads each repo's last push, latest release, stars, licence and status, picks up renamed and archived projects, and rebuilds `VAULT_INDEX.md`. On your machine, `python tools/library.py check` lists local copies that are behind and `update` pulls the latest version (both take `--filter`). The agent rules make agents do this for anything version-sensitive, check the vendor's own docs as well, and say which version they relied on.
+
+## What's inside
+
+| Folder | Repos | What it is |
+|---|---|---|
+| 01 AI Skills & Agents | 74 | Skills, agents, slash commands, MCP servers and prompt guides. `Official Vendors` has skills published by the tool makers (Vercel, Supabase, Stripe, Expo, Microsoft, Google, Cloudflare and more); `Standards & Directories` has the skill and MCP specs and curated lists |
+| 02 Starter Kits | 33 | Project templates: SaaS, web and UI, mobile, backend and desktop |
+| 03 Assets | 23 | Icons, fonts, logos and emoji, mostly free for commercial use |
+| 04 Reference Lists | 27 | The big "awesome" lists, free books, system design and roadmaps |
+| 05 Platforms | 38 | Android, iOS and macOS, Windows desktop and cross-platform desktop |
+| 06 Java | 8 | Design patterns, algorithms, Spring samples and tutorials |
+| 07 Games | 66 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
+| 08 UX & UI Design | 12 | Design systems and design resources |
+| 09 Popular Stacks | 38 | .NET and Windows, Cloudflare, Flutter, local AI and media, Node and NestJS, Python and FastAPI, remote desktop and telephony, Rust and Tauri, security, testing |
+| 10 Marketing & Growth | 64 | Marketing and SEO agent skills, official ad and analytics MCP servers and SDKs (Google Ads, Google Analytics, Meta, Microsoft Clarity, TikTok, Pinterest), SEO tools, email templates, open-source growth apps, startup guides |
+| 11 Business Integrations | 36 | Official SDKs, API specs and MCP servers: Sage (Sage 300 SDK, SData 2.0, Intacct), Xero, QuickBooks, Payfast, Stripe, WooCommerce, Shopify, WhatsApp, Twilio, Microsoft Graph, Google Workspace, Zapier, Activepieces and the APIs.guru directory of public API specs |
+| 12 Product Data & Attributes | 4 | Shopify's standard product taxonomy, Akeneo PIM, GS1 barcode and traceability tools |
+| 13 IT Support & Study | 29 | Microsoft's support article library (Outlook, Exchange, Windows, Intune), Intune and Microsoft 365 admin tools, Android and iPhone debugging, Microsoft certification labs (AZ-104, MD-102, SC-900, SC-200), CompTIA A+, Security+ and Linux+ notes, security courses and interview prep |
+
+Each line of [VAULT_INDEX.md](VAULT_INDEX.md) gives a repo's name, path, GitHub name, stars, licence, language, last push, latest release, size, number of agent skills, topics, description and any warning.
+
+## Safety
+
+Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 46 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
+
+## The script
+
+```
+python tools/library.py check    [--filter REGEX]   which local copies are behind upstream
+python tools/library.py update   [--filter REGEX]   pull the latest version of local copies
+python tools/library.py restore  [--filter REGEX]   download repos you don't have yet
+python tools/library.py refresh                     re-read GitHub data for every repo (set GITHUB_TOKEN)
+python tools/library.py stats                       recount files, size and skills of local copies
+python tools/library.py index                       rebuild VAULT_INDEX.md from data/repos.json
+python -I tools/scan.py <folder> <report.json>      static safety scan of downloaded repos
+```
+
+On Windows, a few repos contain file names Windows can't store (for example a `:`). The script renames those files instead of failing.
+
+## Suggest a repo
+
+Open an issue with the repo, the folder it belongs in and why it helps agents. Preference goes to official vendor repos, actively maintained projects and anything with real agent skills.
+
+## Licence
+
+The index, rules and tools in this repo are MIT licensed. Every listed repo keeps its own licence (shown in the index; `-` or `NOASSERTION` means check the repo before reusing its code). This project is not affiliated with any of the listed companies.

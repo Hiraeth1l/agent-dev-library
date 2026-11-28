@@ -1,6 +1,6 @@
 ---
 name: agent-dev-library
-description: "Curated library of 458 vetted GitHub repos for AI coding agents: agent skills, official vendor docs and SDKs, starters, icons and fonts, design systems, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, IT support, cert study and game dev. Use before starting a project or feature, choosing a library, starter, skill or asset, or doing marketing, integration, product-data, IT-support, study or game work. Skip for small fixes."
+description: "Curated library of 459 vetted GitHub repos for AI coding agents: agent skills, official vendor docs and SDKs, starters, icons and fonts, design systems, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, IT support, cert study and game dev. Use before starting a project or feature, choosing a library, starter, skill or asset, or doing marketing, integration, product-data, IT-support, study or game work. Skip for small fixes."
 ---
 
 # Agent Dev Library

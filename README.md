@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 459 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,300 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+A curated map of 511 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,300 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 459 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 511 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -41,16 +41,17 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 | 07 Games | 72 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
 | 08 UX & UI Design | 12 | Design systems and design resources |
 | 09 Popular Stacks | 38 | .NET and Windows, Cloudflare, Flutter, local AI and media, Node and NestJS, Python and FastAPI, remote desktop and telephony, Rust and Tauri, security, testing |
-| 10 Marketing & Growth | 64 | Marketing and SEO agent skills, official ad and analytics MCP servers and SDKs (Google Ads, Google Analytics, Meta, Microsoft Clarity, TikTok, Pinterest), SEO tools, email templates, open-source growth apps, startup guides |
+| 10 Marketing & Growth | 84 | Marketing, ads and sales: marketing and SEO agent skills, official ad and analytics SDKs, MCP servers and samples (Google Ads, Google Analytics, Merchant Center, Performance Max, Meta Marketing API and Conversions API, Messenger and Instagram messaging, Microsoft Clarity, TikTok, Pinterest), marketing mix modelling, an ad-creative agent, open-source CRMs and lead generation, session replay and analytics, landing pages, email and growth apps, startup guides |
 | 11 Business Integrations | 36 | Official SDKs, API specs and MCP servers: Sage (Sage 300 SDK, SData 2.0, Intacct), Xero, QuickBooks, Payfast, Stripe, WooCommerce, Shopify, WhatsApp, Twilio, Microsoft Graph, Google Workspace, Zapier, Activepieces and the APIs.guru directory of public API specs |
 | 12 Product Data & Attributes | 4 | Shopify's standard product taxonomy, Akeneo PIM, GS1 barcode and traceability tools |
 | 13 IT Support & Study | 29 | Microsoft's support article library (Outlook, Exchange, Windows, Intune), Intune and Microsoft 365 admin tools, Android and iPhone debugging, Microsoft certification labs (AZ-104, MD-102, SC-900, SC-200), CompTIA A+, Security+ and Linux+ notes, security courses and interview prep |
+| 14 Product Images | 32 | Studio-grade product photos from ordinary shots: official image generation and editing guides and models (OpenAI and Gemini cookbooks, Google GenMedia studio, FLUX, Qwen-Image), background removal (rembg, BiRefNet-style models, Bria RMBG), relighting and shadows (IC-Light, libcom), cleanup and upscaling (LaMa, IOPaint, Real-ESRGAN, Upscayl), ComfyUI workflows, and web export (sharp, Squoosh, imgproxy, ImageMagick) |
 
 Each line of [VAULT_INDEX.md](VAULT_INDEX.md) gives a repo's name, path, GitHub name, stars, licence, language, last push, latest release, size, number of agent skills, topics, description and any warning.
 
 ## Safety
 
-Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 46 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
+Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 54 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
 
 ## The script
 

@@ -14,11 +14,13 @@ Every repo was checked on GitHub (real owner, maintained, not a renamed or empty
 Some high-star repos were left out on purpose: their stars and forks didn't add up, and their READMEs sent readers to a single paid service.
 
 ## Warnings in the index
-46 repos carry a `WARNING:` line, usually for one of these reasons:
+54 repos carry a `WARNING:` line, usually for one of these reasons:
 - Agent hooks, which run scripts automatically once a plugin is installed. Read the hook before installing.
 - Skills that switch off permission prompts (`--dangerously-skip-permissions`). Don't use them as they are.
 - Installers that change your agent's settings, for example by adding an MCP server or storing API keys in `~/.claude/settings.json`.
 - Admin and system tools: Windows debloaters and hardening, an Android debloater, game-server injectors. Use them only on machines you're responsible for, and read them first.
+- Licence limits, such as AI model weights that are free for non-commercial use only.
+- Tools that automate platforms which forbid automation (for example LinkedIn outreach). Use them as references only.
 - Archived or missing projects that are no longer maintained. Look for a successor.
 - Offensive security material, which is for learning and authorised testing only.
 

@@ -22,6 +22,17 @@ Task:
 
 To skip pasting, copy `skills/agent-dev-library` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex), or add a line to your global `CLAUDE.md` / `AGENTS.md` saying to follow `<folder>/AGENTS.md` when starting a project or choosing a library, starter, skill or asset.
 
+## Skills included
+
+Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex):
+
+| Skill | What it does |
+|---|---|
+| `agent-dev-library` | Makes the agent use this library: search the index, fetch only what it needs, use the latest version |
+| `clean-up-after-yourself` | Agents stop every server, watcher, browser and runner they start; local GitHub Actions runners start only while jobs are queued and stop when done. On Windows, `scripts/install.ps1` (no admin) adds session-end clean-up hooks for Claude Code and Codex and a small scheduled task that catches crashed sessions |
+| `keep-folders-organized` | Agents put new folders in a fixed layout instead of scattering them across drives; optional per-machine layout in `~/.agents/folder-layout.md` |
+| `product-photo-studio` | Studio-grade product photos with ChatGPT, Gemini or local tools without changing the product, plus ready ChatGPT Project instructions |
+
 ## Always the latest version
 
 Downloaded repos are snapshots, and Microsoft, Android, Apple and the payment APIs change their platforms all the time.

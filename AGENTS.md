@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 595 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 607 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
@@ -10,20 +10,30 @@ The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few
 2. Open only the 1-3 best matches: their README, the one `SKILL.md`, doc page or sample you need. Never list or read whole folders.
 3. Prefer the tool maker's own repo (`01 AI Skills & Agents/Official Vendors`, `09 Popular Stacks`, `11 Business Integrations`, or any repo owned by the tool's company), then well-known starters and design systems, then community packs.
 
-## Paid ads: start here
-For ad work, use these first (all in `10 Marketing & Growth/Ads & Analytics` unless noted), then the platform's current official docs:
+## Ads, sales and growth: start here
+Two skill packs cover most of the thinking; read the matching skill before acting:
+- `10 Marketing & Growth/AI Skills/AgriciDaniel - claude-ads`: one skill per ad platform and job (ads-google, ads-meta, ads-tiktok, ads-youtube, ads-microsoft, ads-linkedin, ads-pinterest, ads-reddit, ads-snapchat, ads-x, ads-amazon, ads-apple) plus ads-audit, ads-plan, ads-budget, ads-creative, ads-landing, ads-test, ads-attribution, ads-server-side-tracking, ads-competitor, ads-report, ads-math.
+- `10 Marketing & Growth/AI Skills/coreyhaines31 - marketingskills`: the rest of the funnel (cro, copywriting, offers, pricing, landing and signup pages, popups, lead-magnets, emails, sms, cold-email, referrals, ab-testing, analytics, conversion-tracking, attribution, churn-prevention, launch, marketing-psychology, sales-enablement, revops, competitors).
 
-| Platform | Connect and act | Learn and plan |
+Then the tools, by stage (folders are under `10 Marketing & Growth` unless noted):
+
+| Stage | Connect and act | Learn and plan |
 |---|---|---|
-| Google Ads | `googleads/google-ads-mcp` (official MCP), `googleads/google-ads-api-developer-assistant` (Google's own agent setup for the API, writes GAQL), `googleads/google-ads-python` | `AgriciDaniel/claude-ads` audits, `google-marketing-solutions` tools (PMax dashboard, FeedGen, Copycat, AdIOS), `Brainlabs-Digital/Google-Ads-Scripts` |
-| Meta (Facebook, Instagram) | Meta's official Ads MCP if the user has it connected, `meta/facebook-python-business-sdk`, Conversions API (`meta/capi-param-builder`, the GTM tag) | `fbsamples/marketing-api-samples`, `facebookexperimental/Robyn` (which channel actually drives sales) |
-| TikTok | `tiktok/tiktok-business-api-sdk` | social skills in `Social & Content` for the creative |
-| Microsoft (Bing) | `BingAds/BingAds-Python-SDK` | |
-| LinkedIn | `linkedin-developers/linkedin-api-python-client` | |
-| Pinterest | `pinterest/api-quickstart` | |
-| Measuring results | `googleanalytics/google-analytics-mcp`, `microsoft/clarity-mcp-server`, `google/meridian` | |
+| Google Ads | `googleads/google-ads-mcp` (official MCP), `googleads/google-ads-api-developer-assistant` (Google's own agent setup, writes GAQL), `googleads/google-ads-python` | `google-marketing-solutions` (PMax dashboard, FeedGen, Copycat, AdIOS), `Brainlabs-Digital/Google-Ads-Scripts` |
+| Shopping feeds | `google/merchant-api-samples` (current Merchant API), `googleads/googleads-shopping-samples` | `google-marketing-solutions/feedgen` (better product titles) |
+| Meta (Facebook, Instagram) | Meta's official Ads MCP if connected, `meta/facebook-python-business-sdk`, Conversions API (`meta/capi-param-builder`, the GTM tag) | `boringmarketer/meta-ads-skill` (API setup and tracking checks learned in production), `fbsamples/marketing-api-samples` |
+| Competitor ads | `facebookresearch/Ad-Library-API-Script-Repository` (Meta Ad Library) | claude-ads `ads-competitor` |
+| TikTok, YouTube, social | `tiktok/tiktok-business-api-sdk`, `youtube/api-samples` | `Social & Content` skills (hooks, Reels, Shorts) |
+| Microsoft, LinkedIn, Pinterest | `BingAds/BingAds-Python-SDK`, `linkedin-developers/linkedin-api-python-client`, `pinterest/api-quickstart` | |
+| Landing pages and CRO | `GrapesJS/grapesjs`, `puckeditor/puck` (page builders), `Landing Pages` templates | marketingskills `cro`, claude-ads `ads-landing` |
+| Testing | `growthbook/growthbook` (A/B tests, feature flags) | marketingskills `ab-testing` |
+| Lead capture and booking | `formbricks/formbricks` (forms, surveys), `baptisteArno/typebot.io` (chat funnels), `calcom/cal.diy` (booking) | marketingskills `lead-magnets`, `popups` |
+| Email, SMS, follow-up | `knadh/listmonk`, `mautic/mautic`, `novuhq/novu`, `klaviyo/klaviyo-api-node`, Twilio and WhatsApp in `11 Business Integrations` | marketingskills `emails`, `sms` |
+| CRM and sales | `twentyhq/twenty`, `frappe/crm`, `pipedrive/client-nodejs` | marketingskills `sales-enablement`, `revops` |
+| Store | `medusajs/medusa`, WooCommerce and Shopify in `11 Business Integrations` | |
+| Measuring what sells | `googleanalytics/google-analytics-mcp`, `PostHog/posthog` (funnels, session replay), `microsoft/clarity-mcp-server`, `plausible/analytics`, `umami-software/umami`, `snowplow/snowplow`, `dubinc/dub.link` (link attribution) | `google/meridian`, `facebookexperimental/Robyn` (which channel actually drives sales), claude-ads `ads-attribution` |
 
-Rules: never change budgets, bids or campaign status, or launch anything, without the user's OK in that conversation; read and report first. Prefer official MCPs and SDKs over community ones, and skip tools that route your ad account through a third-party paid service.
+Rules: never change budgets, bids or campaign status, send messages to customers, or launch anything without the user's OK in that conversation; read and report first. Prefer official MCPs and SDKs over community ones, and skip tools that route an ad account through a third-party paid service. Always check tracking (conversions firing, attribution) before judging results.
 
 ## Always use the latest version
 Local copies are snapshots. Platforms (Microsoft, Android, Apple, Roblox, cloud and payment APIs) change often, so for anything version-sensitive (API calls, SDK usage, configuration, platform behaviour):

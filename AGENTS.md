@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 591 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 595 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
@@ -9,6 +9,21 @@ The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few
    `name | path | github | stars | licence | language | last push | latest release | files | skills | topics | what it is | warning`.
 2. Open only the 1-3 best matches: their README, the one `SKILL.md`, doc page or sample you need. Never list or read whole folders.
 3. Prefer the tool maker's own repo (`01 AI Skills & Agents/Official Vendors`, `09 Popular Stacks`, `11 Business Integrations`, or any repo owned by the tool's company), then well-known starters and design systems, then community packs.
+
+## Paid ads: start here
+For ad work, use these first (all in `10 Marketing & Growth/Ads & Analytics` unless noted), then the platform's current official docs:
+
+| Platform | Connect and act | Learn and plan |
+|---|---|---|
+| Google Ads | `googleads/google-ads-mcp` (official MCP), `googleads/google-ads-api-developer-assistant` (Google's own agent setup for the API, writes GAQL), `googleads/google-ads-python` | `AgriciDaniel/claude-ads` audits, `google-marketing-solutions` tools (PMax dashboard, FeedGen, Copycat, AdIOS), `Brainlabs-Digital/Google-Ads-Scripts` |
+| Meta (Facebook, Instagram) | Meta's official Ads MCP if the user has it connected, `meta/facebook-python-business-sdk`, Conversions API (`meta/capi-param-builder`, the GTM tag) | `fbsamples/marketing-api-samples`, `facebookexperimental/Robyn` (which channel actually drives sales) |
+| TikTok | `tiktok/tiktok-business-api-sdk` | social skills in `Social & Content` for the creative |
+| Microsoft (Bing) | `BingAds/BingAds-Python-SDK` | |
+| LinkedIn | `linkedin-developers/linkedin-api-python-client` | |
+| Pinterest | `pinterest/api-quickstart` | |
+| Measuring results | `googleanalytics/google-analytics-mcp`, `microsoft/clarity-mcp-server`, `google/meridian` | |
+
+Rules: never change budgets, bids or campaign status, or launch anything, without the user's OK in that conversation; read and report first. Prefer official MCPs and SDKs over community ones, and skip tools that route your ad account through a third-party paid service.
 
 ## Always use the latest version
 Local copies are snapshots. Platforms (Microsoft, Android, Apple, Roblox, cloud and payment APIs) change often, so for anything version-sensitive (API calls, SDK usage, configuration, platform behaviour):

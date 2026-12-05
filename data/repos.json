@@ -5,7 +5,7 @@
   "warning": "6 agent hook file(s): read before installing",
   "meta": {
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 316972,
+   "stars": 316974,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -152,7 +152,7 @@
   "repo": "anthropics/skills",
   "meta": {
    "desc": "Public repository for Agent Skills",
-   "stars": 204683,
+   "stars": 204684,
    "license": "",
    "lang": "Python",
    "topics": [
@@ -232,7 +232,7 @@
   "warning": "57 agent hook file(s): read before installing; has a skill (loki-mode) that turns off permission prompts; offensive-security skills inside",
   "meta": {
    "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-   "stars": 34812,
+   "stars": 34813,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -317,7 +317,7 @@
   "warning": "8 agent hook file(s): read before installing",
   "meta": {
    "desc": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-   "stars": 41853,
+   "stars": 41854,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -373,7 +373,7 @@
   "repo": "microsoft/ai-agents-for-beginners",
   "meta": {
    "desc": "18 Lessons to Get Started Building AI Agents",
-   "stars": 81875,
+   "stars": 81876,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -401,7 +401,7 @@
   "repo": "microsoft/generative-ai-for-beginners",
   "meta": {
    "desc": "21 Lessons, Get Started Building with Generative AI ",
-   "stars": 124906,
+   "stars": 124905,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -452,7 +452,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "An agentic skills framework & software development methodology that works.",
-   "stars": 333193,
+   "stars": 333195,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -687,7 +687,7 @@
   "repo": "vercel-labs/agent-skills",
   "meta": {
    "desc": "Vercel's official collection of agent skills",
-   "stars": 35479,
+   "stars": 35480,
    "license": "",
    "lang": "JavaScript",
    "topics": [],
@@ -835,7 +835,7 @@
   "repo": "ChromeDevTools/chrome-devtools-mcp",
   "meta": {
    "desc": "Chrome DevTools for coding agents",
-   "stars": 60892,
+   "stars": 60893,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -884,7 +884,7 @@
   "repo": "cloudflare/security-audit-skill",
   "meta": {
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 82495,
+   "stars": 82496,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [],
@@ -1279,7 +1279,7 @@
   "repo": "janestreet/agent_skills",
   "meta": {
    "desc": "Agent skills",
-   "stars": 16451,
+   "stars": 16452,
    "license": "MIT",
    "lang": "",
    "topics": [],
@@ -1529,7 +1529,7 @@
   "repo": "remotion-dev/skills",
   "meta": {
    "desc": "Agent Skills",
-   "stars": 8814,
+   "stars": 8815,
    "license": "",
    "lang": "TypeScript",
    "topics": [],
@@ -1671,7 +1671,7 @@
   "repo": "vercel-labs/skills",
   "meta": {
    "desc": "The open agent skills tool - npx skills",
-   "stars": 42459,
+   "stars": 42462,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -1737,7 +1737,7 @@
   "repo": "VoltAgent/awesome-agent-skills",
   "meta": {
    "desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-   "stars": 37822,
+   "stars": 37823,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -1765,7 +1765,7 @@
   "repo": "VoltAgent/awesome-design-md",
   "meta": {
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 134450,
+   "stars": 134453,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -2605,7 +2605,7 @@
   "repo": "shadcn-ui/ui",
   "meta": {
    "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-   "stars": 130019,
+   "stars": 130020,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -3357,7 +3357,7 @@
   "repo": "codecrafters-io/build-your-own-x",
   "meta": {
    "desc": "Master programming by recreating your favorite technologies from scratch.",
-   "stars": 567579,
+   "stars": 567580,
    "license": "",
    "lang": "Markdown",
    "topics": [
@@ -3715,7 +3715,7 @@
   "repo": "practical-tutorials/project-based-learning",
   "meta": {
    "desc": "Curated list of project-based tutorials",
-   "stars": 291063,
+   "stars": 291064,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -3743,7 +3743,7 @@
   "repo": "public-apis/public-apis",
   "meta": {
    "desc": "A collective list of free APIs",
-   "stars": 503084,
+   "stars": 503086,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -4470,7 +4470,7 @@
   "repo": "AvdLee/SwiftUI-Agent-Skill",
   "meta": {
    "desc": "Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).",
-   "stars": 3955,
+   "stars": 3954,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -7425,7 +7425,7 @@
   "repo": "hexgrad/kokoro",
   "meta": {
    "desc": "https://hf.co/hexgrad/Kokoro-82M",
-   "stars": 10606,
+   "stars": 10607,
    "license": "Apache-2.0",
    "lang": "JavaScript",
    "topics": [],
@@ -7502,7 +7502,7 @@
   "repo": "resemble-ai/chatterbox",
   "meta": {
    "desc": "SoTA open-source TTS",
-   "stars": 28482,
+   "stars": 28481,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -7820,7 +7820,7 @@
   "repo": "rustdesk/rustdesk",
   "meta": {
    "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "stars": 133363,
+   "stars": 133364,
    "license": "AGPL-3.0",
    "lang": "Rust",
    "topics": [
@@ -8592,7 +8592,7 @@
   "repo": "coreyhaines31/marketingskills",
   "meta": {
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "stars": 64529,
+   "stars": 64531,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -11237,7 +11237,7 @@
   "repo": "fabacab/awesome-cybersecurity-blueteam",
   "meta": {
    "desc": ":computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
-   "stars": 5710,
+   "stars": 5711,
    "license": "",
    "lang": "",
    "topics": [
@@ -11703,7 +11703,7 @@
   },
   "meta": {
    "desc": "Examples and guides for using the OpenAI API",
-   "stars": 77666,
+   "stars": 77665,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -13215,7 +13215,7 @@
   },
   "meta": {
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "stars": 90096,
+   "stars": 90097,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -13257,7 +13257,7 @@
    ],
    "archived": false,
    "pushed": "2026-12-05",
-   "release": "v0.1.5762",
+   "release": "v0.1.5764",
    "release_date": "2026-12-05",
    "status": "active"
   }
@@ -13495,7 +13495,7 @@
   },
   "meta": {
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "stars": 80993,
+   "stars": 80994,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13695,7 +13695,7 @@
   },
   "meta": {
    "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-   "stars": 86590,
+   "stars": 86592,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -13889,7 +13889,7 @@
   },
   "meta": {
    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "stars": 56388,
+   "stars": 56389,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -13939,7 +13939,7 @@
   },
   "meta": {
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 159269,
+   "stars": 159270,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -14044,7 +14044,7 @@
   },
   "meta": {
    "desc": "Skills for Designers and Engineers.",
-   "stars": 62939,
+   "stars": 62940,
    "license": "MIT",
    "lang": "Markdown",
    "topics": [
@@ -14101,7 +14101,7 @@
   },
   "meta": {
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 96153,
+   "stars": 96154,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -14129,7 +14129,7 @@
   },
   "meta": {
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-   "stars": 85686,
+   "stars": 85688,
    "license": "AGPL-3.0",
    "lang": "Python",
    "topics": [
@@ -14985,6 +14985,63 @@
    "pushed": "2026-12-05",
    "release": "2026.11.23",
    "release_date": "2026-11-23",
+   "status": "active"
+  }
+ },
+ {
+  "path": "01 AI Skills & Agents/virgiliojr94 - book-to-skill",
+  "repo": "virgiliojr94/book-to-skill",
+  "local": {
+   "files": 205,
+   "mb": 2,
+   "skills": 1
+  },
+  "meta": {
+   "desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+   "stars": 39752,
+   "license": "MIT",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "book-to-skill",
+    "context-engineering",
+    "document-processing",
+    "edtech"
+   ],
+   "archived": false,
+   "pushed": "2026-12-03",
+   "release": "v2.1.0",
+   "release_date": "2026-12-03",
+   "status": "active"
+  }
+ },
+ {
+  "path": "09 Popular Stacks/Python & FastAPI/D4Vinci - Scrapling",
+  "repo": "D4Vinci/Scrapling",
+  "warning": "gets past bot-protection pages: respect each site's terms and robots.txt, scrape only what you're allowed to",
+  "local": {
+   "files": 719,
+   "mb": 11,
+   "skills": 1
+  },
+  "meta": {
+   "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+   "stars": 108157,
+   "license": "BSD-3-Clause",
+   "lang": "Python",
+   "topics": [
+    "ai",
+    "ai-scraping",
+    "automation",
+    "crawler",
+    "crawling",
+    "crawling-python"
+   ],
+   "archived": false,
+   "pushed": "2026-12-04",
+   "release": "v0.5.2",
+   "release_date": "2026-11-29",
    "status": "active"
   }
  }

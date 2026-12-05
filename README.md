@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 589 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 8,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+A curated map of 591 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 8,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 589 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 591 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -49,7 +49,7 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 | 04 Reference Lists | 27 | The big "awesome" lists, free books, system design and roadmaps |
 | 05 Platforms | 39 | Android, iOS and macOS, Windows desktop and cross-platform desktop |
 | 06 Java | 8 | Design patterns, algorithms, Spring samples and tutorials |
-| 07 Games | 72 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
+| 07 Games | 74 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
 | 08 UX & UI Design | 22 | Design systems, design resources and design-taste agent skills (UI UX Pro Max, Impeccable, Taste, Hallmark, diagram design, Anatomy) and animation libraries (Anime.js, Motion Primitives, 21st.dev) |
 | 09 Popular Stacks | 48 | .NET and Windows, Cloudflare, Flutter, local AI, media and AI video (HyperFrames, OpenMontage, FFmpeg, explainer and launch-video skills), Node and NestJS, Python and FastAPI, remote desktop and telephony, Rust and Tauri, security, testing |
 | 10 Marketing & Growth | 97 | Marketing, ads, sales and social media growth (YouTube, Instagram and TikTok agent skills, viral hook formulas, Shorts clipping, YouTube API samples and MCP, the open-source X ranking algorithm): marketing and SEO agent skills, official ad and analytics SDKs, MCP servers and samples (Google Ads, Google Analytics, Merchant Center, Performance Max, Meta Marketing API and Conversions API, Messenger and Instagram messaging, Microsoft Clarity, TikTok, Pinterest), marketing mix modelling, an ad-creative agent, open-source CRMs and lead generation, session replay and analytics, landing pages, email and growth apps, startup guides |

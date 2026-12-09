@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 621 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+A curated map of 621 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -32,6 +32,13 @@ Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.age
 | `clean-up-after-yourself` | Agents stop every server, watcher, browser and runner they start; local GitHub Actions runners start only while jobs are queued and stop when done. On Windows, `scripts/install.ps1` (no admin) adds session-end clean-up hooks for Claude Code and Codex and a small scheduled task that catches crashed sessions |
 | `keep-folders-organized` | Agents put new folders in a fixed layout instead of scattering them across drives; optional per-machine layout in `~/.agents/folder-layout.md` |
 | `product-photo-studio` | Studio-grade product photos with ChatGPT, Gemini or local tools without changing the product, plus ready ChatGPT Project instructions |
+
+## What's new (December 2026)
+
+- **Finance skills:** Anthropic's official finance pack (`01 AI Skills & Agents/anthropics - financial-services`), 112 skills: DCF, LBO, three-statement models, comparable companies, equity research, investment banking, private equity and statement checks.
+- **Game dev:** physics (Jolt), pathfinding (Recast & Detour), particle effects (Effekseer), mesh optimising (meshoptimizer), animation (ozz-animation), noise for terrain (FastNoiseLite), rendering (bgfx), and for Godot: Terrain3D, Voxel Tools and Material Maker.
+- **Save tokens:** RTK, Graphify and Ponytail, with a guide below.
+- **Agents:** OpenAI's official plugins and AWS's CLI Agent Orchestrator.
 
 ## Save tokens
 

@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 633 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
+A curated map of 634 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 633 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 634 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -39,7 +39,7 @@ Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.age
 - **Game dev:** physics (Jolt), pathfinding (Recast & Detour), particle effects (Effekseer), mesh optimising (meshoptimizer), animation (ozz-animation), noise for terrain (FastNoiseLite), rendering (bgfx), and for Godot: Terrain3D, Voxel Tools and Material Maker.
 - **Save tokens:** RTK, Graphify and Ponytail, with a guide below.
 - **Agents:** OpenAI's official plugins, AWS's CLI Agent Orchestrator, OpenAI's Codex plugin for Claude Code (second-opinion reviews), Vercel's agent-browser and skills CLI (find-skills), and official MCP servers for Apify (social and web scraping) and Excalidraw (diagrams).
-- **Design and media:** Unslop (makes AI-made UI look hand-designed), GSAP (web animation), Puppeteer (HTML to images and PDFs), Whisper and Handy (speech to text).
+- **Design and media:** Unslop (makes AI-made UI look hand-designed), GSAP (web animation), Puppeteer (HTML to images and PDFs), Whisper and Handy (speech to text), 3D Model Anything (room scans to 3D web scenes).
 - **More agents:** Paperclip (runs a whole team of AI agents; sandbox only, see its warning) and Notion's official MCP server.
 
 ## Save tokens
@@ -71,7 +71,7 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 | 05 Platforms | 39 | Android, iOS and macOS, Windows desktop and cross-platform desktop |
 | 06 Java | 8 | Design patterns, algorithms, Spring samples and tutorials |
 | 07 Games | 84 | Engines, Unity, Godot, Unreal, Minecraft and ARK modding, game audio tools, procedural maps, game-dev agent skills and studio source releases |
-| 08 UX & UI Design | 24 | Design systems, design resources and design-taste agent skills (UI UX Pro Max, Impeccable, Taste, Hallmark, diagram design, Anatomy) and animation libraries (Anime.js, GSAP, Motion Primitives, 21st.dev) and Unslop for de-AI-ing UI |
+| 08 UX & UI Design | 25 | Design systems, design resources and design-taste agent skills (UI UX Pro Max, Impeccable, Taste, Hallmark, diagram design, Anatomy) and animation libraries (Anime.js, GSAP, Motion Primitives, 21st.dev) and Unslop for de-AI-ing UI |
 | 09 Popular Stacks | 51 | .NET and Windows, Cloudflare, Flutter, local AI, media and AI video (HyperFrames, OpenMontage, FFmpeg, explainer and launch-video skills), Node and NestJS, Python and FastAPI, remote desktop and telephony, Rust and Tauri, security, testing (Puppeteer), speech-to-text (Whisper, Handy) |
 | 10 Marketing & Growth | 112 | Marketing, ads, sales and social media growth (YouTube, Instagram and TikTok agent skills, viral hook formulas, Shorts clipping, YouTube API samples and MCP, the open-source X ranking algorithm): marketing and SEO agent skills, official ad and analytics SDKs, MCP servers and samples (Google Ads, Google Analytics, Merchant Center, Performance Max, Meta Marketing API and Conversions API, Messenger and Instagram messaging, Microsoft Clarity, TikTok, Pinterest), marketing mix modelling, an ad-creative agent, open-source CRMs and lead generation, session replay and analytics (PostHog, Snowplow), Meta Ad Library, landing-page builders (GrapesJS, Puck), chat funnels and booking (Typebot, Cal.com), notifications (Novu), Klaviyo, email and growth apps, startup guides |
 | 11 Business Integrations | 38 | Official SDKs, API specs and MCP servers: Sage (Sage 300 SDK, SData 2.0, Intacct), Xero, QuickBooks, Payfast, Stripe, WooCommerce, Shopify, Medusa, WhatsApp, Twilio, Microsoft Graph, Google Workspace, Zapier, Activepieces and the APIs.guru directory of public API specs |
@@ -83,7 +83,7 @@ Each line of [VAULT_INDEX.md](VAULT_INDEX.md) gives a repo's name, path, GitHub 
 
 ## Safety
 
-Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 82 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
+Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 83 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
 
 ## The script
 

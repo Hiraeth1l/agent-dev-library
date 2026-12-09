@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 609 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
+A curated map of 610 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 609 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 610 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -33,6 +33,18 @@ Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.age
 | `keep-folders-organized` | Agents put new folders in a fixed layout instead of scattering them across drives; optional per-machine layout in `~/.agents/folder-layout.md` |
 | `product-photo-studio` | Studio-grade product photos with ChatGPT, Gemini or local tools without changing the product, plus ready ChatGPT Project instructions |
 
+## Save tokens
+
+Three tools in the library make agents cheaper to run. Use them together:
+
+| Tool | What it saves |
+|---|---|
+| [RTK](https://github.com/rtk-ai/rtk) | Compresses shell output before the agent reads it. On the maintainer's machine: 34% fewer tokens across 21,700 commands (`rtk gain` shows yours) |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | Turns a codebase into a knowledge graph the agent queries instead of re-reading files. Worth it on big or long-running projects, not small ones |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Makes the agent write the smallest complete change, so less code is written and reviewed |
+
+Each has hooks or an installer: read [SECURITY.md](SECURITY.md) and its warning line in the index first, install from a tagged release, and keep it updated.
+
 ## Always the latest version
 
 Downloaded repos are snapshots, and Microsoft, Android, Apple and the payment APIs change their platforms all the time.
@@ -43,7 +55,7 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 
 | Folder | Repos | What it is |
 |---|---|---|
-| 01 AI Skills & Agents | 120 | Skills, agents, slash commands, MCP servers and prompt guides. `Official Vendors` has skills published by the tool makers (Vercel, Supabase, Stripe, Expo, Microsoft, Google, Cloudflare and more); `Standards & Directories` has the skill and MCP specs and curated lists |
+| 01 AI Skills & Agents | 121 | Skills, agents, slash commands, MCP servers and prompt guides. `Official Vendors` has skills published by the tool makers (Vercel, Supabase, Stripe, Expo, Microsoft, Google, Cloudflare and more); `Standards & Directories` has the skill and MCP specs and curated lists |
 | 02 Starter Kits | 33 | Project templates: SaaS, web and UI, mobile, backend and desktop |
 | 03 Assets | 23 | Icons, fonts, logos and emoji, mostly free for commercial use |
 | 04 Reference Lists | 27 | The big "awesome" lists, free books, system design and roadmaps |
@@ -62,7 +74,7 @@ Each line of [VAULT_INDEX.md](VAULT_INDEX.md) gives a repo's name, path, GitHub 
 
 ## Safety
 
-Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 79 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
+Read [SECURITY.md](SECURITY.md) before installing anything from the library. In short: 80 repos carry a `WARNING` in the index (agent hooks, skills that switch off permission prompts, admin tools, archived projects). Agents are told to stop and ask before using those, and never to run installers or programs from the library.
 
 ## The script
 

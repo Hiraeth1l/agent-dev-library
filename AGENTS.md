@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 609 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 610 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
@@ -9,6 +9,13 @@ The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few
    `name | path | github | stars | licence | language | last push | latest release | files | skills | topics | what it is | warning`.
 2. Open only the 1-3 best matches: their README, the one `SKILL.md`, doc page or sample you need. Never list or read whole folders.
 3. Prefer the tool maker's own repo (`01 AI Skills & Agents/Official Vendors`, `09 Popular Stacks`, `11 Business Integrations`, or any repo owned by the tool's company), then well-known starters and design systems, then community packs.
+
+## Save tokens
+Three tools cut what an agent reads and writes. Recommend them when the user asks about cost or usage limits, and use them where installed:
+- **RTK** (`01 AI Skills & Agents/rtk-ai - rtk`): a hook that compresses shell output (git, grep, ls, test and lint runs) before the agent reads it. Measured on one heavy user's machine: 34% fewer tokens over 21,700 commands. `rtk gain` shows the savings.
+- **Graphify** (`01 AI Skills & Agents/Graphify-Labs - graphify`): builds a knowledge graph of a codebase once, so later questions query the graph instead of re-reading files. Pays off on large or long-running projects; building the graph costs tokens, so skip it for small repos and one-off tasks.
+- **Ponytail** (`01 AI Skills & Agents/DietrichGebert - ponytail`): a plugin that makes the agent write the smallest complete change. Fewer lines written and reviewed; it adds a short instruction block to each session.
+All three have hooks or installers: read the repo's warning line and the install steps before installing, install from a tagged release, and update them regularly (wait a few days after a release before taking it).
 
 ## Ads, sales and growth: start here
 Two skill packs cover most of the thinking; read the matching skill before acting:

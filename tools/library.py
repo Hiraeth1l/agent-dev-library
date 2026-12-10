@@ -157,14 +157,16 @@ def cmd_refresh(rows):
             r["meta"] = {**r.get("meta", {}), "status": "missing upstream"}
             return f"GONE  {r['repo']}"
         rel = api(f"repos/{m['full_name']}/releases/latest", tok)
-        note = f"MOVED {r['repo']} -> {m['full_name']}" if m["full_name"].lower() != r["repo"].lower() else None
-        r["repo"] = m["full_name"]
+        # A rename or transfer can mean a new owner: keep the old name and flag it until someone reviews it
+        # (accept it by editing "repo" in data/repos.json).
+        moved = m["full_name"].lower() != r["repo"].lower()
         r["meta"] = {"desc": m.get("description") or "", "stars": m["stargazers_count"],
                      "license": (m.get("license") or {}).get("spdx_id") or "", "lang": m.get("language") or "",
                      "topics": m.get("topics", [])[:6], "archived": m["archived"], "pushed": m["pushed_at"][:10],
                      "release": (rel or {}).get("tag_name", ""), "release_date": ((rel or {}).get("published_at") or "")[:10],
-                     "status": "archived" if m["archived"] else "active"}
-        return note
+                     "status": f"moved to {m['full_name']}, review before trusting" if moved
+                     else "archived" if m["archived"] else "active"}
+        return f"MOVED {r['repo']} -> {m['full_name']} (kept the old name until reviewed)" if moved else None
     run_all(one, rows, quiet=False, workers=6)
     save(rows)
 
@@ -211,6 +213,8 @@ def cmd_index(rows):
         warn = [r["warning"]] if r.get("warning") else []
         if m.get("status") in ("archived", "missing upstream"):
             warn.append(f"{m['status']}: no longer maintained, check for a successor")
+        elif str(m.get("status", "")).startswith("moved to"):
+            warn.append(m["status"])
         rel = f"{m['release']} ({m['release_date']})" if m.get("release") else "-"
         out.append(" | ".join([f"- {parts[-1]}", r["path"], r["repo"], f"{m.get('stars', 0):,} stars", cell(m.get("license")),
                                cell(m.get("lang")), cell(m.get("pushed")), rel,
@@ -218,6 +222,12 @@ def cmd_index(rows):
                                f"{l['skills']} skills" if l.get("skills") else "-", cell(", ".join(m.get("topics", []))),
                                cell(m.get("desc")), ("WARNING: " + "; ".join(warn)) if warn else ""]).rstrip(" |"))
     open(os.path.join(ROOT, "VAULT_INDEX.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    sec = os.path.join(ROOT, "SECURITY.md")  # keep its warning count in step with the index
+    if os.path.exists(sec):
+        text = open(sec, encoding="utf-8", newline="").read()
+        nwarn = sum("WARNING:" in line for line in out)
+        open(sec, "w", encoding="utf-8", newline="").write(
+            re.sub(r"\d+ repos carry a `WARNING:` line", f"{nwarn} repos carry a `WARNING:` line", text))
     print(f"VAULT_INDEX.md: {len(rows)} repos")
 
 
@@ -246,6 +256,9 @@ def main():
     ap.add_argument("--filter", help="regex on folder path or owner/repo")
     a = ap.parse_args()
     rows = load()
+    if a.filter and not pick(rows, a.filter):
+        print(f"No repos match --filter {a.filter!r}. Search VAULT_INDEX.md for the exact owner/repo.")
+        return 1
     {"check": lambda: cmd_check(rows, a.filter), "update": lambda: cmd_update(rows, a.filter),
      "restore": lambda: cmd_restore(rows, a.filter), "refresh": lambda: cmd_refresh(rows),
      "stats": lambda: cmd_stats(rows, a.filter), "index": lambda: cmd_index(rows)}[a.command]()

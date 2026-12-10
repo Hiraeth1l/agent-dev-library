@@ -2,8 +2,8 @@
 
 Downloaded repos are other people's code. Treat everything in the library as untrusted until you or your agent have read it.
 
-## What was checked (28 November 2026)
-Every repo was checked on GitHub (real owner, maintained, not a renamed or empty project) and the downloaded snapshot was scanned three ways. Nothing was run during scanning.
+## What was checked (when each repo was added; first batch 28 November 2026)
+Every repo was checked on GitHub (real owner, maintained, not a renamed or empty project) and the snapshot downloaded at that time was scanned three ways. Code you download later is upstream's newest version and has not been scanned (see below). Nothing was run during scanning.
 
 | Scan | What it looks for | Result |
 |---|---|---|
@@ -14,7 +14,7 @@ Every repo was checked on GitHub (real owner, maintained, not a renamed or empty
 Some high-star repos were left out on purpose: their stars and forks didn't add up, and their READMEs sent readers to a single paid service.
 
 ## Warnings in the index
-77 repos carry a `WARNING:` line, usually for one of these reasons:
+95 repos carry a `WARNING:` line, usually for one of these reasons:
 - Agent hooks, which run scripts automatically once a plugin is installed. Read the hook before installing.
 - Skills that switch off permission prompts (`--dangerously-skip-permissions`). Don't use them as they are.
 - Installers that change your agent's settings, for example by adding an MCP server or storing API keys in `~/.claude/settings.json`.
@@ -24,8 +24,8 @@ Some high-star repos were left out on purpose: their stars and forks didn't add 
 - Archived or missing projects that are no longer maintained. Look for a successor.
 - Offensive security material, which is for learning and authorised testing only.
 
-## After updating
-`tools/library.py update` pulls new upstream code that hasn't been scanned. Before trusting an updated repo, scan it:
+## After downloading or updating
+`tools/library.py restore` and `update` fetch upstream's newest code, which hasn't been scanned. If `refresh` finds a repo was renamed or moved to a new owner, its entry keeps the old name and gets a `moved to ...` warning until a maintainer reviews it. Before trusting an updated repo, scan it:
 
 ```
 python -I tools/scan.py "<repo folder>" report.json

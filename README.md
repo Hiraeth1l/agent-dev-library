@@ -2,7 +2,7 @@
 
 A curated map of 634 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
 
-The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub before it was added, and the downloaded copies were virus-scanned (see [SECURITY.md](SECURITY.md)).
+The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub and virus-scanned when it was added. What you download is upstream's newest version, which nobody has scanned yet, so scan it before trusting it (see [SECURITY.md](SECURITY.md)).
 
 ## Quick start
 
@@ -15,7 +15,7 @@ That's about 1 MB. You don't download the 634 repos up front: your agent searche
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
 ```
-Use the dev library at <folder>: follow its AGENTS.md. Search VAULT_INDEX.md, fetch only the repos you need, use their latest version, ask me before anything marked WARNING, and list what you used.
+Use the dev library at <folder>: follow its AGENTS.md. Search VAULT_INDEX.md, fetch only the repos you need, use their latest version, scan anything you download with tools/scan.py before using it, ask me before anything marked WARNING, and list what you used.
 
 Task:
 ```

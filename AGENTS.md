@@ -52,7 +52,7 @@ Local copies are snapshots. Platforms (Microsoft, Android, Apple, Roblox, cloud 
 ## Getting a repo
 Never download the whole library. Take only what the task needs:
 - **One file or doc page:** read it on github.com (the `github` column gives the repo; raw files are at `https://raw.githubusercontent.com/<owner/repo>/HEAD/<path>`). Nothing to download.
-- **Several files from a repo, or a skill or starter to copy:** download just that repo with `python tools/library.py restore --filter "<owner/repo>"` (shallow, latest version). Check its size in the index first; ask the user before downloading anything over about 500 MB.
+- **Several files from a repo, or a skill or starter to copy:** download just that repo with `python tools/library.py restore --filter "<owner/repo>"` (shallow, latest version). Check its size in the index first; ask the user before downloading anything over about 500 MB. The download is unscanned upstream code: run `python -I tools/scan.py "<repo folder>" report.json` and tell the user about any hits before using it.
 - **Already downloaded:** run `check`/`update` for it first (see below).
 
 ## Using what you find
@@ -74,7 +74,9 @@ Never download the whole library. Take only what the task needs:
 2. Add `{"path": "<folder>/<owner> - <repo>", "repo": "<owner>/<repo>"}` to `data/repos.json`.
 3. `python tools/library.py restore --filter "<owner>/<repo>"`, then scan it (`python -I tools/scan.py "<repo folder>" report.json`, plus an antivirus scan). Report anything worrying and add a `"warning"` to its entry.
 4. `python tools/library.py stats --filter "<owner>/<repo>"`, `refresh`, `index`.
-5. Commit only the changed map files by name (`data/repos.json`, `VAULT_INDEX.md`, plus any counts in README/AGENTS) and push.
+5. Commit only the changed map files by name (`data/repos.json`, `VAULT_INDEX.md`, `SECURITY.md`, plus any counts in README/AGENTS) and push.
+
+A `moved to ...` warning means `refresh` saw a rename or new owner. Check the new owner is legitimate, then set `"repo"` to the new name in `data/repos.json` and run `refresh` and `index`.
 
 ## Report back
 Before building, name the library items you plan to use. When done, list every one you used by path, with the version or date you relied on. If you used none, say why.

@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 634 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
+A curated map of 645 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 9,500 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub and virus-scanned when it was added. What you download is upstream's newest version, which nobody has scanned yet, so scan it before trusting it (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 634 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 645 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -41,6 +41,9 @@ Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.age
 - **Agents:** OpenAI's official plugins, AWS's CLI Agent Orchestrator, OpenAI's Codex plugin for Claude Code (second-opinion reviews), Vercel's agent-browser and skills CLI (find-skills), and official MCP servers for Apify (social and web scraping) and Excalidraw (diagrams).
 - **Design and media:** Unslop (makes AI-made UI look hand-designed), GSAP (web animation), Puppeteer (HTML to images and PDFs), Whisper and Handy (speech to text), 3D Model Anything (room scans to 3D web scenes).
 - **More agents:** Paperclip (runs a whole team of AI agents; sandbox only, see its warning) and Notion's official MCP server.
+- **Agent skills:** Planning with Files (keeps the agent's plan in markdown so it survives `/clear`) and Prompt Master (writes prompts for a specific AI tool).
+- **Free alternatives to paid tools:** OpenSEO (Semrush/Ahrefs, needs a DataForSEO key), AppFlowy (Notion), OpenProject (Asana/Jira), OpenWhispr (voice dictation) and Cap (Loom).
+- **3D and video:** AutoRemesher (heavy meshes to clean quads), xatlas (UV unwrapping), 28 Blender agent skills, and Huashu Motion (agent-made launch films).
 
 ## Save tokens
 

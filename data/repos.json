@@ -5,7 +5,7 @@
   "warning": "6 agent hook file(s): read before installing",
   "meta": {
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "stars": 320972,
+   "stars": 320999,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -34,7 +34,7 @@
   "warning": "19 agent hook file(s): read before installing",
   "meta": {
    "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-   "stars": 31160,
+   "stars": 31163,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -63,7 +63,7 @@
   "warning": "2 agent hook file(s): read before installing",
   "meta": {
    "desc": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-   "stars": 56065,
+   "stars": 56073,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [],
@@ -85,7 +85,7 @@
   "warning": "8 agent hook file(s): read before installing",
   "meta": {
    "desc": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "stars": 49611,
+   "stars": 49614,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -110,7 +110,7 @@
   "repo": "anthropics/courses",
   "meta": {
    "desc": "Anthropic's educational courses",
-   "stars": 23694,
+   "stars": 23693,
    "license": "NOASSERTION",
    "lang": "Jupyter Notebook",
    "topics": [],
@@ -131,7 +131,7 @@
   "repo": "anthropics/prompt-eng-interactive-tutorial",
   "meta": {
    "desc": "Anthropic's Interactive Prompt Engineering Tutorial",
-   "stars": 40395,
+   "stars": 40394,
    "license": "",
    "lang": "Jupyter Notebook",
    "topics": [],
@@ -152,7 +152,7 @@
   "repo": "anthropics/skills",
   "meta": {
    "desc": "Public repository for Agent Skills",
-   "stars": 206858,
+   "stars": 206886,
    "license": "",
    "lang": "Python",
    "topics": [
@@ -175,7 +175,7 @@
   "repo": "ComposioHQ/awesome-claude-skills",
   "meta": {
    "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-   "stars": 81409,
+   "stars": 81415,
    "license": "",
    "lang": "Python",
    "topics": [
@@ -203,7 +203,7 @@
   "repo": "dair-ai/Prompt-Engineering-Guide",
   "meta": {
    "desc": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
-   "stars": 80684,
+   "stars": 80685,
    "license": "MIT",
    "lang": "MDX",
    "topics": [
@@ -232,7 +232,7 @@
   "warning": "57 agent hook file(s): read before installing; has a skill (loki-mode) that turns off permission prompts; offensive-security skills inside",
   "meta": {
    "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-   "stars": 34957,
+   "stars": 34960,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -260,7 +260,7 @@
   "repo": "e2b-dev/awesome-ai-agents",
   "meta": {
    "desc": "A list of AI autonomous agents",
-   "stars": 31288,
+   "stars": 31290,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -288,7 +288,7 @@
   "repo": "f/prompts.chat",
   "meta": {
    "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-   "stars": 179821,
+   "stars": 179826,
    "license": "NOASSERTION",
    "lang": "MDX",
    "topics": [
@@ -345,7 +345,7 @@
   "repo": "hesreallyhim/awesome-claude-code",
   "meta": {
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-   "stars": 59815,
+   "stars": 59817,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -373,7 +373,7 @@
   "repo": "microsoft/ai-agents-for-beginners",
   "meta": {
    "desc": "18 Lessons to Get Started Building AI Agents",
-   "stars": 82774,
+   "stars": 82780,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -401,7 +401,7 @@
   "repo": "microsoft/generative-ai-for-beginners",
   "meta": {
    "desc": "21 Lessons, Get Started Building with Generative AI ",
-   "stars": 125195,
+   "stars": 125196,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -430,7 +430,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "Model Context Protocol Reference Servers",
-   "stars": 92736,
+   "stars": 92743,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [],
@@ -452,7 +452,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "An agentic skills framework & software development methodology that works.",
-   "stars": 336086,
+   "stars": 336107,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -507,7 +507,7 @@
   "repo": "punkpeye/awesome-mcp-servers",
   "meta": {
    "desc": "A collection of MCP servers.",
-   "stars": 99035,
+   "stars": 99036,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -561,7 +561,7 @@
   "warning": "advisor-orchestrator-worker skill turns off permission prompts",
   "meta": {
    "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-   "stars": 147594,
+   "stars": 147601,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -587,7 +587,7 @@
   "repo": "supabase/agent-skills",
   "meta": {
    "desc": "Agent Skills to help developers using AI agents with Supabase",
-   "stars": 3228,
+   "stars": 3229,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -614,7 +614,7 @@
   "warning": "3 agent hook file(s): read before installing",
   "meta": {
    "desc": "A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.",
-   "stars": 23998,
+   "stars": 23997,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -687,7 +687,7 @@
   "repo": "vercel-labs/agent-skills",
   "meta": {
    "desc": "Vercel's official collection of agent skills",
-   "stars": 35793,
+   "stars": 35796,
    "license": "",
    "lang": "JavaScript",
    "topics": [],
@@ -708,7 +708,7 @@
   "repo": "VoltAgent/awesome-claude-code-subagents",
   "meta": {
    "desc": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
-   "stars": 27127,
+   "stars": 27132,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -737,7 +737,7 @@
   "warning": "2 agent hook file(s): read before installing",
   "meta": {
    "desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-   "stars": 43441,
+   "stars": 43443,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -777,7 +777,7 @@
     "typescript"
    ],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "v2.10.0",
    "release_date": "2026-12-10",
    "status": "active"
@@ -835,7 +835,7 @@
   "repo": "ChromeDevTools/chrome-devtools-mcp",
   "meta": {
    "desc": "Chrome DevTools for coding agents",
-   "stars": 63317,
+   "stars": 63320,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -884,7 +884,7 @@
   "repo": "cloudflare/security-audit-skill",
   "meta": {
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-   "stars": 84288,
+   "stars": 84311,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [],
@@ -905,7 +905,7 @@
   "repo": "cloudflare/skills",
   "meta": {
    "desc": "Skills for teaching agents how to build on Cloudflare.",
-   "stars": 3651,
+   "stars": 3652,
    "license": "Apache-2.0",
    "lang": "Shell",
    "topics": [
@@ -1004,7 +1004,7 @@
   "repo": "figma/mcp-server-guide",
   "meta": {
    "desc": "A guide on how to use the Figma MCP server",
-   "stars": 2578,
+   "stars": 2583,
    "license": "",
    "lang": "Python",
    "topics": [],
@@ -1097,7 +1097,7 @@
   "repo": "github/github-mcp-server",
   "meta": {
    "desc": "GitHub's official MCP Server",
-   "stars": 35131,
+   "stars": 35135,
    "license": "MIT",
    "lang": "Go",
    "topics": [
@@ -1122,7 +1122,7 @@
   "repo": "google/skills",
   "meta": {
    "desc": "Agent Skills for Google products and technologies",
-   "stars": 25929,
+   "stars": 25933,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1147,7 +1147,7 @@
   "repo": "google-gemini/gemini-skills",
   "meta": {
    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-   "stars": 5264,
+   "stars": 5265,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1172,7 +1172,7 @@
   "repo": "google-labs-code/design.md",
   "meta": {
    "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
-   "stars": 29893,
+   "stars": 29897,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [],
@@ -1193,7 +1193,7 @@
   "repo": "google-labs-code/stitch-skills",
   "meta": {
    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "stars": 17760,
+   "stars": 17773,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [],
@@ -1214,7 +1214,7 @@
   "repo": "GoogleChrome/modern-web-guidance",
   "meta": {
    "desc": "Keep your coding agent up to date with the latest web best practices",
-   "stars": 30131,
+   "stars": 30142,
    "license": "Apache-2.0",
    "lang": "",
    "topics": [],
@@ -1279,7 +1279,7 @@
   "repo": "janestreet/agent_skills",
   "meta": {
    "desc": "Agent skills",
-   "stars": 18241,
+   "stars": 18246,
    "license": "MIT",
    "lang": "",
    "topics": [],
@@ -1437,7 +1437,7 @@
   "repo": "NVIDIA/SkillSpector",
   "meta": {
    "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-   "stars": 29424,
+   "stars": 29429,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1465,7 +1465,7 @@
   "repo": "openai/skills",
   "meta": {
    "desc": "Skills Catalog for Codex",
-   "stars": 29440,
+   "stars": 29442,
    "license": "",
    "lang": "Python",
    "topics": [],
@@ -1529,7 +1529,7 @@
   "repo": "remotion-dev/skills",
   "meta": {
    "desc": "Agent Skills",
-   "stars": 9131,
+   "stars": 9136,
    "license": "",
    "lang": "TypeScript",
    "topics": [],
@@ -1550,7 +1550,7 @@
   "repo": "resend/resend-skills",
   "meta": {
    "desc": "Agent Skills for working with Resend to send and receive emails.",
-   "stars": 220,
+   "stars": 221,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [],
@@ -1671,7 +1671,7 @@
   "repo": "vercel-labs/skills",
   "meta": {
    "desc": "The open agent skills tool - npx skills",
-   "stars": 43163,
+   "stars": 43167,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -1693,7 +1693,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "Specification and documentation for Agent Skills",
-   "stars": 28060,
+   "stars": 28062,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -1716,7 +1716,7 @@
   "repo": "agentsmd/agents.md",
   "meta": {
    "desc": "AGENTS.md — a simple, open format for guiding coding agents",
-   "stars": 25955,
+   "stars": 25956,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -1737,7 +1737,7 @@
   "repo": "VoltAgent/awesome-agent-skills",
   "meta": {
    "desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-   "stars": 37998,
+   "stars": 38000,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -1765,7 +1765,7 @@
   "repo": "VoltAgent/awesome-design-md",
   "meta": {
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "stars": 138818,
+   "stars": 138857,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -2021,7 +2021,7 @@
   "repo": "infinitered/ignite",
   "meta": {
    "desc": "Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting.",
-   "stars": 19961,
+   "stars": 19962,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -2174,8 +2174,8 @@
    ],
    "archived": false,
    "pushed": "2026-12-11",
-   "release": "v6.4.4",
-   "release_date": "2026-12-03",
+   "release": "v6.4.5",
+   "release_date": "2026-12-11",
    "status": "active"
   },
   "local": {
@@ -2271,7 +2271,7 @@
   "repo": "t3-oss/create-t3-app",
   "meta": {
    "desc": "The best way to start a full-stack, typesafe Next.js app ",
-   "stars": 29260,
+   "stars": 29261,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -2326,7 +2326,7 @@
   "repo": "wasp-lang/open-saas",
   "meta": {
    "desc": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-   "stars": 16574,
+   "stars": 16575,
    "license": "MIT",
    "lang": "MDX",
    "topics": [
@@ -2522,7 +2522,7 @@
   "repo": "saadeghi/daisyui",
   "meta": {
    "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
-   "stars": 43166,
+   "stars": 43168,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -2578,7 +2578,7 @@
   "repo": "satnaing/shadcn-admin",
   "meta": {
    "desc": "Admin Dashboard UI built with Shadcn and Vite.",
-   "stars": 17260,
+   "stars": 17262,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -2605,7 +2605,7 @@
   "repo": "shadcn-ui/ui",
   "meta": {
    "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-   "stars": 130450,
+   "stars": 130453,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -2633,7 +2633,7 @@
   "repo": "themesberg/flowbite",
   "meta": {
    "desc": "Open-source UI component library and front-end development framework based on Tailwind CSS",
-   "stars": 9414,
+   "stars": 9415,
    "license": "MIT",
    "lang": "HTML",
    "topics": [
@@ -2785,7 +2785,7 @@
   "repo": "githubnext/monaspace",
   "meta": {
    "desc": "An innovative superfamily of fonts for code",
-   "stars": 19960,
+   "stars": 19961,
    "license": "OFL-1.1",
    "lang": "Shell",
    "topics": [
@@ -3013,7 +3013,7 @@
   "repo": "lucide-icons/lucide",
   "meta": {
    "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
-   "stars": 26433,
+   "stars": 26434,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -3025,9 +3025,9 @@
     "svg-icons"
    ],
    "archived": false,
-   "pushed": "2026-12-10",
-   "release": "1.89.0",
-   "release_date": "2026-12-08",
+   "pushed": "2026-12-11",
+   "release": "1.90.0",
+   "release_date": "2026-12-11",
    "status": "active"
   },
   "local": {
@@ -3144,7 +3144,7 @@
   "repo": "tabler/tabler-icons",
   "meta": {
    "desc": "A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
-   "stars": 22996,
+   "stars": 22997,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -3221,7 +3221,7 @@
   "repo": "devicons/devicon",
   "meta": {
    "desc": "Set of icons representing programming languages, designing & development tools",
-   "stars": 11890,
+   "stars": 11889,
    "license": "MIT",
    "lang": "CSS",
    "topics": [
@@ -3329,7 +3329,7 @@
   "repo": "awesome-selfhosted/awesome-selfhosted",
   "meta": {
    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-   "stars": 345121,
+   "stars": 345136,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -3357,7 +3357,7 @@
   "repo": "codecrafters-io/build-your-own-x",
   "meta": {
    "desc": "Master programming by recreating your favorite technologies from scratch.",
-   "stars": 568575,
+   "stars": 568592,
    "license": "",
    "lang": "Markdown",
    "topics": [
@@ -3385,7 +3385,7 @@
   "repo": "donnemartin/system-design-primer",
   "meta": {
    "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-   "stars": 379985,
+   "stars": 379993,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -3413,7 +3413,7 @@
   "repo": "EbookFoundation/free-programming-books",
   "meta": {
    "desc": ":books: Freely available programming books",
-   "stars": 403611,
+   "stars": 403614,
    "license": "CC-BY-4.0",
    "lang": "Python",
    "topics": [
@@ -3440,7 +3440,7 @@
   "repo": "enaqx/awesome-react",
   "meta": {
    "desc": "A collection of awesome things regarding React ecosystem",
-   "stars": 75546,
+   "stars": 75547,
    "license": "",
    "lang": "",
    "topics": [
@@ -3468,7 +3468,7 @@
   "repo": "florinpop17/app-ideas",
   "meta": {
    "desc": "A Collection of application ideas which can be used to improve your coding skills.",
-   "stars": 98885,
+   "stars": 98888,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -3550,7 +3550,7 @@
   "repo": "jwasham/coding-interview-university",
   "meta": {
    "desc": "A complete computer science study plan to become a software engineer.",
-   "stars": 365622,
+   "stars": 365625,
    "license": "CC-BY-SA-4.0",
    "lang": "",
    "topics": [
@@ -3578,7 +3578,7 @@
   "repo": "nilbuild/developer-roadmap",
   "meta": {
    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-   "stars": 373657,
+   "stars": 373658,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -3660,7 +3660,7 @@
   "repo": "mtdvio/every-programmer-should-know",
   "meta": {
    "desc": "A collection of (mostly) technical things every software developer should know about",
-   "stars": 100703,
+   "stars": 100704,
    "license": "CC-BY-4.0",
    "lang": "",
    "topics": [
@@ -3687,7 +3687,7 @@
   "repo": "OWASP/CheatSheetSeries",
   "meta": {
    "desc": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
-   "stars": 34407,
+   "stars": 34409,
    "license": "CC-BY-SA-4.0",
    "lang": "JavaScript",
    "topics": [
@@ -3715,7 +3715,7 @@
   "repo": "practical-tutorials/project-based-learning",
   "meta": {
    "desc": "Curated list of project-based tutorials",
-   "stars": 291348,
+   "stars": 291350,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -3743,7 +3743,7 @@
   "repo": "public-apis/public-apis",
   "meta": {
    "desc": "A collective list of free APIs",
-   "stars": 504200,
+   "stars": 504205,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -3799,7 +3799,7 @@
   "repo": "ripienaar/free-for-dev",
   "meta": {
    "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-   "stars": 145300,
+   "stars": 145301,
    "license": "",
    "lang": "HTML",
    "topics": [
@@ -3823,7 +3823,7 @@
   "repo": "rust-unofficial/awesome-rust",
   "meta": {
    "desc": "A curated list of Rust code and resources.",
-   "stars": 61287,
+   "stars": 61288,
    "license": "CC0-1.0",
    "lang": "Rust",
    "topics": [
@@ -3871,7 +3871,7 @@
   "repo": "sindresorhus/awesome",
   "meta": {
    "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-   "stars": 550751,
+   "stars": 550781,
    "license": "CC0-1.0",
    "lang": "",
    "topics": [
@@ -3926,7 +3926,7 @@
   "repo": "trimstray/the-book-of-secret-knowledge",
   "meta": {
    "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-   "stars": 265112,
+   "stars": 265130,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -4010,7 +4010,7 @@
   "repo": "vinta/awesome-python",
   "meta": {
    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-   "stars": 339288,
+   "stars": 339303,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -4141,7 +4141,7 @@
   "repo": "android/skills",
   "meta": {
    "desc": "",
-   "stars": 10965,
+   "stars": 10968,
    "license": "Apache-2.0",
    "lang": "Kotlin",
    "topics": [
@@ -4270,7 +4270,7 @@
   "repo": "Kotlin/kotlin-agent-skills",
   "meta": {
    "desc": "A collection of AI agent skills useful for projects using Kotlin language",
-   "stars": 1166,
+   "stars": 1167,
    "license": "Apache-2.0",
    "lang": "Shell",
    "topics": [
@@ -4415,7 +4415,7 @@
   "repo": "tauri-apps/tauri",
   "meta": {
    "desc": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-   "stars": 113619,
+   "stars": 113620,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -4491,7 +4491,7 @@
   "repo": "dkhamsing/open-source-ios-apps",
   "meta": {
    "desc": ":iphone: Collaborative List of Open-Source iOS Apps",
-   "stars": 53749,
+   "stars": 53750,
    "license": "CC0-1.0",
    "lang": "",
    "topics": [
@@ -4603,7 +4603,7 @@
   "repo": "serhii-londar/open-source-mac-os-apps",
   "meta": {
    "desc": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-   "stars": 52203,
+   "stars": 52211,
    "license": "CC0-1.0",
    "lang": "JavaScript",
    "topics": [
@@ -4615,7 +4615,7 @@
     "c-plus-plus"
    ],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "",
    "release_date": "",
    "status": "active"
@@ -4743,7 +4743,7 @@
   "repo": "AvaloniaUI/Avalonia.Samples",
   "meta": {
    "desc": "Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help getting new users started.",
-   "stars": 1180,
+   "stars": 1181,
    "license": "MIT",
    "lang": "HTML",
    "topics": [
@@ -4911,7 +4911,7 @@
   "repo": "microsoft/PowerToys",
   "meta": {
    "desc": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-   "stars": 142076,
+   "stars": 142077,
    "license": "MIT",
    "lang": "C",
    "topics": [
@@ -4967,7 +4967,7 @@
   "repo": "microsoft/WinUI-Gallery",
   "meta": {
    "desc": "This app demonstrates the controls available in WinUI and the Fluent Design System.",
-   "stars": 3767,
+   "stars": 3768,
    "license": "MIT",
    "lang": "C#",
    "topics": [
@@ -5264,7 +5264,7 @@
   "repo": "chongdashu/unreal-mcp",
   "meta": {
    "desc": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
-   "stars": 2150,
+   "stars": 2151,
    "license": "",
    "lang": "C++",
    "topics": [
@@ -5289,7 +5289,7 @@
   "repo": "Coding-Solo/godot-mcp",
   "meta": {
    "desc": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
-   "stars": 7003,
+   "stars": 7004,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -5314,7 +5314,7 @@
   "repo": "CoplayDev/unity-mcp",
   "meta": {
    "desc": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-   "stars": 16593,
+   "stars": 16594,
    "license": "MIT",
    "lang": "C#",
    "topics": [
@@ -5370,7 +5370,7 @@
   "repo": "gamedev-skills/awesome-gamedev-agent-skills",
   "meta": {
    "desc": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-   "stars": 14453,
+   "stars": 14486,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -5605,7 +5605,7 @@
   "repo": "bevyengine/bevy",
   "meta": {
    "desc": "A refreshingly simple data-driven game engine built in Rust",
-   "stars": 50354,
+   "stars": 50353,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -5787,7 +5787,7 @@
   "repo": "raysan5/raylib",
   "meta": {
    "desc": "A simple and easy-to-use library to enjoy videogames programming",
-   "stars": 35955,
+   "stars": 35956,
    "license": "Zlib",
    "lang": "C",
    "topics": [
@@ -5836,7 +5836,7 @@
   "repo": "godotengine/godot-docs",
   "meta": {
    "desc": "Godot Engine official documentation",
-   "stars": 5969,
+   "stars": 5970,
    "license": "NOASSERTION",
    "lang": "reStructuredText",
    "topics": [
@@ -6585,7 +6585,7 @@
   "repo": "ValveSoftware/source-sdk-2013",
   "meta": {
    "desc": "The 2013 edition of the Source SDK",
-   "stars": 10242,
+   "stars": 10243,
    "license": "NOASSERTION",
    "lang": "C++",
    "topics": [],
@@ -6978,7 +6978,7 @@
     "ui-kit"
    ],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "6.7.3",
    "release_date": "2026-12-07",
    "status": "active"
@@ -6994,7 +6994,7 @@
   "repo": "bradtraversy/design-resources-for-developers",
   "meta": {
    "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
-   "stars": 67563,
+   "stars": 67562,
    "license": "MIT",
    "lang": "",
    "topics": [],
@@ -7015,7 +7015,7 @@
   "repo": "carbon-design-system/carbon",
   "meta": {
    "desc": "A design system built by IBM",
-   "stars": 9685,
+   "stars": 9686,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -7042,7 +7042,7 @@
   "repo": "gztchan/awesome-design",
   "meta": {
    "desc": "🌟 Curated design resources from all over the world.",
-   "stars": 17888,
+   "stars": 17889,
    "license": "",
    "lang": "",
    "topics": [
@@ -7180,7 +7180,7 @@
   "repo": "uiverse-io/galaxy",
   "meta": {
    "desc": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
-   "stars": 15617,
+   "stars": 15618,
    "license": "MIT",
    "lang": "HTML",
    "topics": [
@@ -7207,7 +7207,7 @@
   "warning": "changes Windows settings as admin; read before running",
   "meta": {
    "desc": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-   "stars": 67518,
+   "stars": 67519,
    "license": "MIT",
    "lang": "PowerShell",
    "topics": [],
@@ -7348,7 +7348,7 @@
   "repo": "honojs/hono",
   "meta": {
    "desc": "Web framework built on Web Standards",
-   "stars": 33504,
+   "stars": 33506,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -7446,7 +7446,7 @@
   "repo": "leejet/stable-diffusion.cpp",
   "meta": {
    "desc": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
-   "stars": 8290,
+   "stars": 8291,
    "license": "MIT",
    "lang": "C++",
    "topics": [
@@ -7474,7 +7474,7 @@
   "repo": "ollama/ollama",
   "meta": {
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "stars": 189890,
+   "stars": 189899,
    "license": "MIT",
    "lang": "Go",
    "topics": [
@@ -7502,7 +7502,7 @@
   "repo": "resemble-ai/chatterbox",
   "meta": {
    "desc": "SoTA open-source TTS",
-   "stars": 28657,
+   "stars": 28660,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -7663,7 +7663,7 @@
   "repo": "taskforcesh/bullmq",
   "meta": {
    "desc": "BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust, PHP and Golang based on Redis or PostgreSQL",
-   "stars": 9670,
+   "stars": 9671,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -7691,7 +7691,7 @@
   "repo": "fastapi/fastapi",
   "meta": {
    "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-   "stars": 105336,
+   "stars": 105338,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -7719,7 +7719,7 @@
   "repo": "pydantic/pydantic-ai",
   "meta": {
    "desc": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
-   "stars": 21642,
+   "stars": 21643,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -7768,7 +7768,7 @@
   "repo": "zauberzeug/nicegui",
   "meta": {
    "desc": "Create web-based user interfaces with Python. The nice way.",
-   "stars": 16400,
+   "stars": 16401,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -7820,7 +7820,7 @@
   "repo": "rustdesk/rustdesk",
   "meta": {
    "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-   "stars": 134549,
+   "stars": 134565,
    "license": "AGPL-3.0",
    "lang": "Rust",
    "topics": [
@@ -8072,7 +8072,7 @@
   "repo": "OWASP/Top10",
   "meta": {
    "desc": "Official OWASP Top 10 Document Repository",
-   "stars": 6707,
+   "stars": 6708,
    "license": "NOASSERTION",
    "lang": "HTML",
    "topics": [],
@@ -8149,7 +8149,7 @@
   "repo": "microsoft/playwright",
   "meta": {
    "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
-   "stars": 102296,
+   "stars": 102301,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -8231,7 +8231,7 @@
    "lang": "Python",
    "topics": [],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "",
    "release_date": "",
    "status": "active"
@@ -8372,7 +8372,7 @@
   "repo": "googleanalytics/google-analytics-mcp",
   "meta": {
    "desc": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth.",
-   "stars": 3956,
+   "stars": 3958,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -8491,7 +8491,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
-   "stars": 11695,
+   "stars": 11697,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -8520,7 +8520,7 @@
   "warning": "blog-image setup script adds a community npm MCP server (@ycse/nanobanana-mcp) to ~/.claude/settings.json",
   "meta": {
    "desc": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.",
-   "stars": 3061,
+   "stars": 3063,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -8549,7 +8549,7 @@
   "warning": "1 agent hook file(s): read before installing; extension installers (Bing, SE Ranking, Profound) write API keys into ~/.claude/settings.json",
   "meta": {
    "desc": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-   "stars": 35403,
+   "stars": 35411,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -8578,7 +8578,7 @@
   "warning": "covers many job areas (sales, marketing, finance, legal, bio-research); partner plugins send messages via connected apps like Zoom",
   "meta": {
    "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-   "stars": 37859,
+   "stars": 37863,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [],
@@ -8599,7 +8599,7 @@
   "repo": "coreyhaines31/marketingskills",
   "meta": {
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "stars": 65682,
+   "stars": 65691,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -8680,12 +8680,12 @@
   "repo": "zubair-trabzada/geo-seo-claude",
   "meta": {
    "desc": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
-   "stars": 12240,
+   "stars": 12242,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "",
    "release_date": "",
    "status": "active"
@@ -8850,7 +8850,7 @@
   "repo": "mezod/awesome-indie",
   "meta": {
    "desc": "Resources for independent developers to make money",
-   "stars": 12047,
+   "stars": 12049,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -9056,7 +9056,7 @@
   "repo": "chatwoot/chatwoot",
   "meta": {
    "desc": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-   "stars": 41269,
+   "stars": 41272,
    "license": "NOASSERTION",
    "lang": "Ruby",
    "topics": [
@@ -9084,7 +9084,7 @@
   "repo": "dubinc/dub.link",
   "meta": {
    "desc": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
-   "stars": 25273,
+   "stars": 25274,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -9112,7 +9112,7 @@
   "repo": "enescingoz/awesome-n8n-templates",
   "meta": {
    "desc": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
-   "stars": 26775,
+   "stars": 26776,
    "license": "NOASSERTION",
    "lang": "",
    "topics": [
@@ -9224,7 +9224,7 @@
   "repo": "plausible/analytics",
   "meta": {
    "desc": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-   "stars": 30069,
+   "stars": 30070,
    "license": "AGPL-3.0",
    "lang": "Elixir",
    "topics": [
@@ -9252,7 +9252,7 @@
   "repo": "PostHog/posthog.com",
   "meta": {
    "desc": "Official docs, website, and handbook for PostHog.",
-   "stars": 1204,
+   "stars": 1205,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -9281,7 +9281,7 @@
   "warning": "1 agent hook file(s): read before installing",
   "meta": {
    "desc": "The open alternative to Salesforce, designed for AI.",
-   "stars": 62126,
+   "stars": 62128,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -9309,7 +9309,7 @@
   "repo": "umami-software/umami",
   "meta": {
    "desc": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
-   "stars": 40721,
+   "stars": 40722,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -9337,7 +9337,7 @@
   "repo": "Zie619/n8n-workflows",
   "meta": {
    "desc": "all of the workflows of n8n i could find (also from the site itself)",
-   "stars": 57443,
+   "stars": 57444,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -9435,7 +9435,7 @@
   "repo": "GoogleChrome/lighthouse",
   "meta": {
    "desc": "Automated auditing, performance metrics, and best practices for the web.",
-   "stars": 31356,
+   "stars": 31358,
    "license": "Apache-2.0",
    "lang": "JavaScript",
    "topics": [
@@ -9508,7 +9508,7 @@
   "repo": "harlan-zw/unlighthouse",
   "meta": {
    "desc": "Run Google Lighthouse on your entire site.",
-   "stars": 4991,
+   "stars": 4992,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -9533,7 +9533,7 @@
   "repo": "marcobiedermann/search-engine-optimization",
   "meta": {
    "desc": "🔍 A helpful checklist/collection of Search Engine Optimization (SEO) tips and techniques.",
-   "stars": 2818,
+   "stars": 2819,
    "license": "MIT",
    "lang": "",
    "topics": [
@@ -9687,7 +9687,7 @@
   "repo": "vercel/satori",
   "meta": {
    "desc": "Enlightened library to convert HTML and CSS to SVG",
-   "stars": 14276,
+   "stars": 14277,
    "license": "MPL-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -9736,7 +9736,7 @@
   "repo": "gitroomhq/postiz-app",
   "meta": {
    "desc": "📨 The ultimate agentic social media scheduling tool 🤖",
-   "stars": 43515,
+   "stars": 43516,
    "license": "AGPL-3.0",
    "lang": "TypeScript",
    "topics": [
@@ -10031,7 +10031,7 @@
   "repo": "activepieces/activepieces",
   "meta": {
    "desc": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
-   "stars": 26015,
+   "stars": 26016,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -10762,7 +10762,7 @@
    "lang": "Ruby",
    "topics": [],
    "archived": false,
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-11",
    "release": "v2026-08",
    "release_date": "2026-08-24",
    "status": "active"
@@ -10806,7 +10806,7 @@
   "repo": "Genymobile/scrcpy",
   "meta": {
    "desc": "Display and control your Android device",
-   "stars": 157078,
+   "stars": 157083,
    "license": "Apache-2.0",
    "lang": "C",
    "topics": [
@@ -10861,7 +10861,7 @@
   "repo": "MuntashirAkon/AppManager",
   "meta": {
    "desc": "A full-featured package manager and viewer for Android",
-   "stars": 9890,
+   "stars": 9892,
    "license": "NOASSERTION",
    "lang": "Java",
    "topics": [
@@ -10914,7 +10914,7 @@
   "warning": "removes system apps from phones over ADB; can soft-brick a device, back up first",
   "meta": {
    "desc": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
-   "stars": 10690,
+   "stars": 10694,
    "license": "GPL-3.0",
    "lang": "Rust",
    "topics": [
@@ -11134,7 +11134,7 @@
   "warning": "removes Windows apps and changes settings as admin; only on PCs you're asked to fix, read first",
   "meta": {
    "desc": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
-   "stars": 65202,
+   "stars": 65207,
    "license": "MIT",
    "lang": "PowerShell",
    "topics": [
@@ -11356,7 +11356,7 @@
   "repo": "MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator",
   "meta": {
    "desc": "AZ-104 Microsoft Azure Administrator",
-   "stars": 4755,
+   "stars": 4756,
    "license": "MIT",
    "lang": "Bicep",
    "topics": [],
@@ -11710,7 +11710,7 @@
   },
   "meta": {
    "desc": "Examples and guides for using the OpenAI API",
-   "stars": 77779,
+   "stars": 77781,
    "license": "MIT",
    "lang": "Jupyter Notebook",
    "topics": [
@@ -11810,7 +11810,7 @@
   },
   "meta": {
    "desc": "Official inference repo for FLUX.1 models",
-   "stars": 26106,
+   "stars": 26105,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [],
@@ -11874,7 +11874,7 @@
   },
   "meta": {
    "desc": "Rembg is a tool to remove images background",
-   "stars": 26099,
+   "stars": 26098,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -12158,7 +12158,7 @@
   },
   "meta": {
    "desc": "Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.",
-   "stars": 38084,
+   "stars": 38085,
    "license": "BSD-3-Clause",
    "lang": "Python",
    "topics": [
@@ -12186,7 +12186,7 @@
   },
   "meta": {
    "desc": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
-   "stars": 54149,
+   "stars": 54151,
    "license": "AGPL-3.0",
    "lang": "TypeScript",
    "topics": [
@@ -12235,7 +12235,7 @@
   },
   "meta": {
    "desc": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-   "stars": 150827,
+   "stars": 150838,
    "license": "GPL-3.0",
    "lang": "Python",
    "topics": [
@@ -12264,7 +12264,7 @@
   },
   "meta": {
    "desc": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.",
-   "stars": 17068,
+   "stars": 17069,
    "license": "GPL-3.0",
    "lang": "Python",
    "topics": [],
@@ -12380,7 +12380,7 @@
   },
   "meta": {
    "desc": "Focus on prompting and generating",
-   "stars": 54096,
+   "stars": 54095,
    "license": "GPL-3.0",
    "lang": "Python",
    "topics": [],
@@ -12834,7 +12834,7 @@
   },
   "meta": {
    "desc": "Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.",
-   "stars": 4009,
+   "stars": 4010,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -13000,7 +13000,7 @@
   },
   "meta": {
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "stars": 344566,
+   "stars": 344604,
    "license": "MIT",
    "lang": "Shell",
    "topics": [],
@@ -13022,7 +13022,7 @@
   },
   "meta": {
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "stars": 143458,
+   "stars": 143470,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -13049,7 +13049,7 @@
   },
   "meta": {
    "desc": "Breakthrough Method for Agile Ai Driven Development",
-   "stars": 56505,
+   "stars": 56508,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -13103,7 +13103,7 @@
   },
   "meta": {
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "stars": 122528,
+   "stars": 122536,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -13131,7 +13131,7 @@
   },
   "meta": {
    "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-   "stars": 239969,
+   "stars": 239976,
    "license": "",
    "lang": "",
    "topics": [],
@@ -13152,7 +13152,7 @@
   },
   "meta": {
    "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-   "stars": 174117,
+   "stars": 174126,
    "license": "MIT",
    "lang": "Shell",
    "topics": [],
@@ -13173,7 +13173,7 @@
   },
   "meta": {
    "desc": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
-   "stars": 28614,
+   "stars": 28615,
    "license": "NOASSERTION",
    "lang": "JavaScript",
    "topics": [
@@ -13201,7 +13201,7 @@
   },
   "meta": {
    "desc": "One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.",
-   "stars": 38563,
+   "stars": 38565,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -13222,7 +13222,7 @@
   },
   "meta": {
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "stars": 96140,
+   "stars": 96207,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -13251,7 +13251,7 @@
   },
   "meta": {
    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-   "stars": 47710,
+   "stars": 47731,
    "license": "MIT",
    "lang": "Go",
    "topics": [
@@ -13264,7 +13264,7 @@
    ],
    "archived": false,
    "pushed": "2026-12-11",
-   "release": "v0.1.6181",
+   "release": "v0.1.6184",
    "release_date": "2026-12-11",
    "status": "active"
   }
@@ -13280,7 +13280,7 @@
   },
   "meta": {
    "desc": "npx ccusage",
-   "stars": 19829,
+   "stars": 19828,
    "license": "MIT",
    "lang": "Rust",
    "topics": [],
@@ -13358,7 +13358,7 @@
   },
   "meta": {
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "stars": 208643,
+   "stars": 208673,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -13387,7 +13387,7 @@
   },
   "meta": {
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-   "stars": 126076,
+   "stars": 126091,
    "license": "Apache-2.0",
    "lang": "Go",
    "topics": [
@@ -13416,7 +13416,7 @@
   },
   "meta": {
    "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "stars": 65998,
+   "stars": 66003,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13445,7 +13445,7 @@
   },
   "meta": {
    "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-   "stars": 81872,
+   "stars": 81875,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -13473,7 +13473,7 @@
   },
   "meta": {
    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "stars": 119448,
+   "stars": 119464,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13502,7 +13502,7 @@
   },
   "meta": {
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-   "stars": 83296,
+   "stars": 83323,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13530,7 +13530,7 @@
   },
   "meta": {
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "stars": 107570,
+   "stars": 107610,
    "license": "Apache-2.0",
    "lang": "JavaScript",
    "topics": [
@@ -13559,7 +13559,7 @@
   },
   "meta": {
    "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-   "stars": 96130,
+   "stars": 96141,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -13588,7 +13588,7 @@
   },
   "meta": {
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-   "stars": 159594,
+   "stars": 159619,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -13616,7 +13616,7 @@
   },
   "meta": {
    "desc": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-   "stars": 32114,
+   "stars": 32115,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -13645,7 +13645,7 @@
   },
   "meta": {
    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "stars": 37419,
+   "stars": 37434,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13673,7 +13673,7 @@
   },
   "meta": {
    "desc": "Agent skill that removes signs of AI-generated writing from text",
-   "stars": 79286,
+   "stars": 79309,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13702,7 +13702,7 @@
   },
   "meta": {
    "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-   "stars": 87860,
+   "stars": 87874,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -13714,7 +13714,7 @@
     "career-ops"
    ],
    "archived": false,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "release": "career-ops-v1.41.0",
    "release_date": "2026-12-01",
    "status": "active"
@@ -13730,7 +13730,7 @@
   },
   "meta": {
    "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-   "stars": 83845,
+   "stars": 83863,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13758,7 +13758,7 @@
   },
   "meta": {
    "desc": "💫 Toolkit to help you get started with SDD or any other process!",
-   "stars": 155014,
+   "stars": 155019,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13786,7 +13786,7 @@
   },
   "meta": {
    "desc": "Python tool for converting files and office documents to Markdown.",
-   "stars": 200844,
+   "stars": 200853,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13814,7 +13814,7 @@
   },
   "meta": {
    "desc": "Context7 Platform -- Up-to-date docs for AI agents",
-   "stars": 66232,
+   "stars": 66236,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -13896,7 +13896,7 @@
   },
   "meta": {
    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "stars": 57982,
+   "stars": 58000,
    "license": "MIT",
    "lang": "Shell",
    "topics": [
@@ -13946,7 +13946,7 @@
   },
   "meta": {
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "stars": 162268,
+   "stars": 162296,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -13974,7 +13974,7 @@
   },
   "meta": {
    "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-   "stars": 128066,
+   "stars": 128083,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -14003,7 +14003,7 @@
   },
   "meta": {
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "stars": 125109,
+   "stars": 125126,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -14030,7 +14030,7 @@
   },
   "meta": {
    "desc": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-   "stars": 69301,
+   "stars": 69317,
    "license": "MIT",
    "lang": "CSS",
    "topics": [],
@@ -14051,7 +14051,7 @@
   },
   "meta": {
    "desc": "Skills for Designers and Engineers.",
-   "stars": 64552,
+   "stars": 64574,
    "license": "MIT",
    "lang": "Markdown",
    "topics": [
@@ -14079,7 +14079,7 @@
   },
   "meta": {
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "stars": 81394,
+   "stars": 81408,
    "license": "MIT",
    "lang": "HTML",
    "topics": [
@@ -14108,7 +14108,7 @@
   },
   "meta": {
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "stars": 98460,
+   "stars": 98484,
    "license": "Apache-2.0",
    "lang": "TypeScript",
    "topics": [
@@ -14136,7 +14136,7 @@
   },
   "meta": {
    "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-   "stars": 86916,
+   "stars": 86929,
    "license": "AGPL-3.0",
    "lang": "Python",
    "topics": [
@@ -14164,7 +14164,7 @@
   },
   "meta": {
    "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-   "stars": 28048,
+   "stars": 28086,
    "license": "NOASSERTION",
    "lang": "JavaScript",
    "topics": [
@@ -14192,7 +14192,7 @@
   },
   "meta": {
    "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-   "stars": 15814,
+   "stars": 15837,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -14220,7 +14220,7 @@
   },
   "meta": {
    "desc": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
-   "stars": 23371,
+   "stars": 23370,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -14247,7 +14247,7 @@
   },
   "meta": {
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-   "stars": 495933,
+   "stars": 496002,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -14275,7 +14275,7 @@
   },
   "meta": {
    "desc": "Production-grade engineering skills for AI coding agents.",
-   "stars": 124054,
+   "stars": 124072,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -14375,7 +14375,7 @@
   },
   "meta": {
    "desc": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!",
-   "stars": 22575,
+   "stars": 22577,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -14458,7 +14458,7 @@
   },
   "meta": {
    "desc": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-   "stars": 31149,
+   "stars": 31154,
    "license": "MIT",
    "lang": "JavaScript",
    "topics": [
@@ -14484,7 +14484,7 @@
   },
   "meta": {
    "desc": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
-   "stars": 7174,
+   "stars": 7176,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -14568,7 +14568,7 @@
   },
   "meta": {
    "desc": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
-   "stars": 23944,
+   "stars": 23949,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -14596,7 +14596,7 @@
   },
   "meta": {
    "desc": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
-   "stars": 4032,
+   "stars": 4031,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -14624,7 +14624,7 @@
   },
   "meta": {
    "desc": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
-   "stars": 3696,
+   "stars": 3697,
    "license": "MIT",
    "lang": "HTML",
    "topics": [],
@@ -14716,7 +14716,7 @@
   },
   "meta": {
    "desc": "Source code for the X Recommendation Algorithm",
-   "stars": 74140,
+   "stars": 74138,
    "license": "AGPL-3.0",
    "lang": "Scala",
    "topics": [],
@@ -14758,7 +14758,7 @@
   },
   "meta": {
    "desc": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-   "stars": 9539,
+   "stars": 9544,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -14779,7 +14779,7 @@
   },
   "meta": {
    "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-   "stars": 12944,
+   "stars": 12947,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -14977,7 +14977,7 @@
   },
   "meta": {
    "desc": "A feature-rich command-line audio/video downloader",
-   "stars": 214547,
+   "stars": 214563,
    "license": "Unlicense",
    "lang": "Python",
    "topics": [
@@ -15005,7 +15005,7 @@
   },
   "meta": {
    "desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-   "stars": 40172,
+   "stars": 40175,
    "license": "MIT",
    "lang": "Python",
    "topics": [
@@ -15034,7 +15034,7 @@
   },
   "meta": {
    "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 108965,
+   "stars": 108968,
    "license": "BSD-3-Clause",
    "lang": "Python",
    "topics": [
@@ -15089,7 +15089,7 @@
   },
   "meta": {
    "desc": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
-   "stars": 22983,
+   "stars": 22982,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [
@@ -15201,7 +15201,7 @@
   },
   "meta": {
    "desc": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-   "stars": 41484,
+   "stars": 41485,
    "license": "NOASSERTION",
    "lang": "Python",
    "topics": [
@@ -15355,7 +15355,7 @@
   },
   "meta": {
    "desc": "The open-source communication infrastructure for agents and products",
-   "stars": 40494,
+   "stars": 40495,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -15383,7 +15383,7 @@
   },
   "meta": {
    "desc": "Scheduling infrastructure for absolutely everyone.",
-   "stars": 50742,
+   "stars": 50743,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -15495,7 +15495,7 @@
   },
   "meta": {
    "desc": "The world's most flexible commerce platform for agents and developers",
-   "stars": 37743,
+   "stars": 37744,
    "license": "NOASSERTION",
    "lang": "TypeScript",
    "topics": [
@@ -15524,7 +15524,7 @@
   },
   "meta": {
    "desc": "OpenAI Plugins",
-   "stars": 8645,
+   "stars": 8644,
    "license": "",
    "lang": "JavaScript",
    "topics": [],
@@ -15575,7 +15575,7 @@
   },
   "meta": {
    "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-   "stars": 89462,
+   "stars": 89467,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [
@@ -15603,7 +15603,7 @@
   },
   "meta": {
    "desc": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-   "stars": 13036,
+   "stars": 13040,
    "license": "MIT",
    "lang": "C++",
    "topics": [
@@ -15631,7 +15631,7 @@
   },
   "meta": {
    "desc": "A high performance, editable terrain system for Godot 4.",
-   "stars": 5187,
+   "stars": 5189,
    "license": "MIT",
    "lang": "C++",
    "topics": [
@@ -15660,7 +15660,7 @@
   },
   "meta": {
    "desc": "",
-   "stars": 2509,
+   "stars": 2512,
    "license": "MIT",
    "lang": "C",
    "topics": [
@@ -15687,7 +15687,7 @@
   },
   "meta": {
    "desc": "Voxel module for Godot Engine",
-   "stars": 4295,
+   "stars": 4296,
    "license": "MIT",
    "lang": "C++",
    "topics": [],
@@ -15708,7 +15708,7 @@
   },
   "meta": {
    "desc": "Industry-standard navigation-mesh toolset for games",
-   "stars": 8628,
+   "stars": 8631,
    "license": "Zlib",
    "lang": "C++",
    "topics": [
@@ -15736,7 +15736,7 @@
   },
   "meta": {
    "desc": "Mesh optimization library that makes meshes smaller and faster to render",
-   "stars": 9445,
+   "stars": 9446,
    "license": "MIT",
    "lang": "C++",
    "topics": [
@@ -15821,7 +15821,7 @@
   },
   "meta": {
    "desc": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
-   "stars": 6461,
+   "stars": 6462,
    "license": "MIT",
    "lang": "GDScript",
    "topics": [
@@ -15874,7 +15874,7 @@
   "warning": "the claude-for-msft-365-install folder has scripts that sideload an Office add-in and change Entra app consent: read before running; skills only otherwise",
   "meta": {
    "desc": "",
-   "stars": 41786,
+   "stars": 41787,
    "license": "Apache-2.0",
    "lang": "Python",
    "topics": [],
@@ -15895,7 +15895,7 @@
   "repo": "heydamir/unslop",
   "meta": {
    "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-   "stars": 28854,
+   "stars": 28872,
    "license": "CC-BY-4.0",
    "lang": "JavaScript",
    "topics": [],
@@ -15917,7 +15917,7 @@
   "warning": "GSAP's own licence (free, but not MIT): check it before shipping in a paid product",
   "meta": {
    "desc": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-   "stars": 32124,
+   "stars": 32125,
    "license": "",
    "lang": "JavaScript",
    "topics": [
@@ -15968,7 +15968,7 @@
   "warning": "drives a real Chrome and can reuse its logged-in profile (reads Local Storage); npm postinstall downloads a native binary; skill templates include an authenticated-session script",
   "meta": {
    "desc": "Browser automation CLI for AI agents",
-   "stars": 56065,
+   "stars": 56071,
    "license": "Apache-2.0",
    "lang": "Rust",
    "topics": [],
@@ -15990,7 +15990,7 @@
   "warning": "the skills CLI (npx skills / find-skills) installs third-party skills from anywhere: vet each skill before installing",
   "meta": {
    "desc": "The open agent skills tool - npx skills",
-   "stars": 43163,
+   "stars": 43167,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [],
@@ -16012,7 +16012,7 @@
   "warning": "needs an Apify API token; scraping runs bill your Apify account",
   "meta": {
    "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
-   "stars": 20292,
+   "stars": 20298,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -16089,7 +16089,7 @@
   "warning": "downloads large model files on first run",
   "meta": {
    "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
-   "stars": 114507,
+   "stars": 114509,
    "license": "MIT",
    "lang": "Python",
    "topics": [],
@@ -16111,7 +16111,7 @@
   "warning": "desktop speech-to-text app: install from its official signed release, not by building this copy",
   "meta": {
    "desc": "A free, open source, and extensible speech-to-text application that works completely offline.",
-   "stars": 42127,
+   "stars": 42133,
    "license": "MIT",
    "lang": "Rust",
    "topics": [
@@ -16138,7 +16138,7 @@
   "warning": "runs Claude Code, Codex and other agents unattended with --dangerously-skip-permissions (claude-local adapter) and installs via pipe-to-shell scripts: only in a sandbox or throwaway VM, never on a machine with real credentials",
   "meta": {
    "desc": "The open-source app everyone uses to manage agents at work",
-   "stars": 120989,
+   "stars": 121002,
    "license": "MIT",
    "lang": "TypeScript",
    "topics": [
@@ -16203,6 +16203,314 @@
    "files": 374,
    "mb": 41,
    "skills": 1
+  }
+ },
+ {
+  "path": "01 AI Skills & Agents/OthmanAdi - planning-with-files",
+  "repo": "OthmanAdi/planning-with-files",
+  "warning": "agent hooks for Claude Code, Codex and Cursor run its scripts on every tool call (Codex ones are base64-encoded PowerShell that call its own pwf-hook.cmd): read them before installing",
+  "local": {
+   "files": 844,
+   "mb": 36,
+   "skills": 19
+  },
+  "meta": {
+   "desc": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+   "stars": 28486,
+   "license": "MIT",
+   "lang": "Shell",
+   "topics": [
+    "agent-skills",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills"
+   ],
+   "archived": false,
+   "pushed": "2026-12-09",
+   "release": "v3.31.0",
+   "release_date": "2026-12-09",
+   "status": "active"
+  }
+ },
+ {
+  "path": "01 AI Skills & Agents/nidhinjs - prompt-master",
+  "repo": "nidhinjs/prompt-master",
+  "local": {
+   "files": 5,
+   "mb": 0,
+   "skills": 1
+  },
+  "meta": {
+   "desc": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
+   "stars": 16808,
+   "license": "MIT",
+   "lang": "",
+   "topics": [
+    "claude-ai",
+    "claude-skills",
+    "llm",
+    "prompt-engineering"
+   ],
+   "archived": false,
+   "pushed": "2026-12-11",
+   "release": "",
+   "release_date": "",
+   "status": "active"
+  }
+ },
+ {
+  "path": "10 Marketing & Growth/SEO/every-app - open-seo",
+  "repo": "every-app/open-seo",
+  "warning": "needs your own paid DataForSEO API key; each rank-grid point is a paid call",
+  "local": {
+   "files": 2728,
+   "mb": 48,
+   "skills": 41
+  },
+  "meta": {
+   "desc": "Open source alternative to Semrush and Ahrefs",
+   "stars": 30327,
+   "license": "MIT",
+   "lang": "TypeScript",
+   "topics": [
+    "backlink-analysis",
+    "google-search-console-mcp",
+    "keyword-research",
+    "mcp",
+    "seo",
+    "seo-agent"
+   ],
+   "archived": false,
+   "pushed": "2026-12-09",
+   "release": "v0.1.35",
+   "release_date": "2026-12-09",
+   "status": "active"
+  }
+ },
+ {
+  "path": "10 Marketing & Growth/Growth Tools/AppFlowy-IO - AppFlowy",
+  "repo": "AppFlowy-IO/AppFlowy",
+  "warning": "AGPL-3.0: shipping a modified version means publishing your source",
+  "local": {
+   "files": 4597,
+   "mb": 41,
+   "skills": 0
+  },
+  "meta": {
+   "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+   "stars": 80254,
+   "license": "AGPL-3.0",
+   "lang": "Dart",
+   "topics": [
+    "blog",
+    "confluence-alternative",
+    "content-management",
+    "content-services",
+    "documentation",
+    "flutter"
+   ],
+   "archived": false,
+   "pushed": "2026-12-07",
+   "release": "0.15.2",
+   "release_date": "2026-12-07",
+   "status": "active"
+  }
+ },
+ {
+  "path": "10 Marketing & Growth/Growth Tools/opf - openproject",
+  "repo": "opf/openproject",
+  "warning": "GPL-3.0; npm postinstall scripts run on install",
+  "local": {
+   "files": 27658,
+   "mb": 489,
+   "skills": 0
+  },
+  "meta": {
+   "desc": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
+   "stars": 18177,
+   "license": "GPL-3.0",
+   "lang": "Ruby",
+   "topics": [
+    "agile-development",
+    "angular",
+    "bcf",
+    "boards",
+    "bug-tracker",
+    "gantt"
+   ],
+   "archived": false,
+   "pushed": "2026-12-11",
+   "release": "v18.0.2",
+   "release_date": "2026-12-09",
+   "status": "active"
+  }
+ },
+ {
+  "path": "09 Popular Stacks/Local AI & Media/OpenWhispr - openwhispr",
+  "repo": "OpenWhispr/openwhispr",
+  "warning": "npm postinstall scripts run on install: read package.json first",
+  "local": {
+   "files": 4863,
+   "mb": 122,
+   "skills": 7
+  },
+  "meta": {
+   "desc": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+   "stars": 13038,
+   "license": "MIT",
+   "lang": "JavaScript",
+   "topics": [
+    "ai",
+    "anthropic",
+    "cross-platform",
+    "gemini",
+    "groq",
+    "linux"
+   ],
+   "archived": false,
+   "pushed": "2026-12-11",
+   "release": "v1.12.5",
+   "release_date": "2026-12-08",
+   "status": "active"
+  }
+ },
+ {
+  "path": "09 Popular Stacks/Local AI & Media/CapSoftware - Cap",
+  "repo": "CapSoftware/Cap",
+  "warning": "mixed licence (AGPL plus commercial parts): read LICENSE before reusing code; its CLI installs with irm | iex, don't run that",
+  "local": {
+   "files": 6344,
+   "mb": 214,
+   "skills": 4
+  },
+  "meta": {
+   "desc": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+   "stars": 26211,
+   "license": "NOASSERTION",
+   "lang": "Rust",
+   "topics": [
+    "app",
+    "cap",
+    "coss",
+    "loom",
+    "mac",
+    "nextjs"
+   ],
+   "archived": false,
+   "pushed": "2026-12-11",
+   "release": "cap-v0.6.3",
+   "release_date": "2026-11-11",
+   "status": "active"
+  }
+ },
+ {
+  "path": "10 Marketing & Growth/Social & Content/alchaincyf - huashu-motion",
+  "repo": "alchaincyf/huashu-motion",
+  "local": {
+   "files": 336,
+   "mb": 55,
+   "skills": 1
+  },
+  "meta": {
+   "desc": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
+   "stars": 3597,
+   "license": "MIT",
+   "lang": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex"
+   ],
+   "archived": false,
+   "pushed": "2026-12-10",
+   "release": "v0.6.1",
+   "release_date": "2026-11-23",
+   "status": "active"
+  }
+ },
+ {
+  "path": "07 Games/Engines & Frameworks/jpcy - xatlas",
+  "repo": "jpcy/xatlas",
+  "local": {
+   "files": 972,
+   "mb": 30,
+   "skills": 0
+  },
+  "meta": {
+   "desc": "Mesh parameterization / UV unwrapping library",
+   "stars": 2651,
+   "license": "MIT",
+   "lang": "C++",
+   "topics": [
+    "lightmap",
+    "mesh",
+    "parameterization",
+    "texture-atlas",
+    "uv"
+   ],
+   "archived": false,
+   "pushed": "2024-06-16",
+   "release": "",
+   "release_date": "",
+   "status": "active"
+  }
+ },
+ {
+  "path": "07 Games/Engines & Frameworks/huxingyi - autoremesher",
+  "repo": "huxingyi/autoremesher",
+  "local": {
+   "files": 3536,
+   "mb": 36,
+   "skills": 0
+  },
+  "meta": {
+   "desc": "Automatic quad remeshing tool",
+   "stars": 3761,
+   "license": "MIT",
+   "lang": "C++",
+   "topics": [
+    "quadremesh",
+    "retopology"
+   ],
+   "archived": false,
+   "pushed": "2026-12-07",
+   "release": "1.2.0",
+   "release_date": "2026-08-23",
+   "status": "active"
+  }
+ },
+ {
+  "path": "07 Games/Agent Skills & Lists/EL4CTEO - blender-skills",
+  "repo": "EL4CTEO/blender-skills",
+  "warning": "skills run Python inside Blender: read each script before running",
+  "local": {
+   "files": 198,
+   "mb": 7,
+   "skills": 28
+  },
+  "meta": {
+   "desc": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+   "stars": 5633,
+   "license": "MIT",
+   "lang": "Python",
+   "topics": [
+    "3d",
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "blender-python",
+    "bpy"
+   ],
+   "archived": false,
+   "pushed": "2026-12-07",
+   "release": "v1.4.3",
+   "release_date": "2026-12-07",
+   "status": "active"
   }
  }
 ]

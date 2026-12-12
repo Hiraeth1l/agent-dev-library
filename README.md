@@ -1,6 +1,6 @@
 # Agent Dev Library
 
-A curated map of 512 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 7,000 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
+A curated map of 514 GitHub repos that make AI coding agents (Claude Code, Codex, Cursor, Copilot and others) better at real work. It covers about 8,400 ready-made agent skills, official guidance and SDKs from the companies that make the tools, starter projects, icons and fonts, design systems, marketing and SEO, business integrations, finance modelling, product data, IT support, certification study and game development.
 
 The repos themselves stay on GitHub. This repo has an index your agent can search, rules that tell it how to use the library safely, and a script that downloads the repos and keeps them up to date. Every repo was checked on GitHub and virus-scanned when it was added. What you download is upstream's newest version, which nobody has scanned yet, so scan it before trusting it (see [SECURITY.md](SECURITY.md)).
 
@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 512 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 514 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 
@@ -67,7 +67,7 @@ Every Monday a GitHub Action re-reads each repo's last push, latest release, sta
 
 | Folder | Repos | What it is |
 |---|---|---|
-| 01 AI Skills & Agents | 105 | Skills, agents, slash commands, MCP servers and prompt guides. `Official Vendors` has skills published by the tool makers (Vercel, Supabase, Stripe, Expo, Microsoft, Google, Cloudflare and more); `Standards & Directories` has the skill and MCP specs and curated lists |
+| 01 AI Skills & Agents | 107 | Skills, agents, slash commands, MCP servers and prompt guides. `Official Vendors` has skills published by the tool makers (Vercel, Supabase, Stripe, Expo, Microsoft, Google, Cloudflare and more); `Standards & Directories` has the skill and MCP specs and curated lists |
 | 02 Starter Kits | 21 | Project templates: SaaS, web and UI, mobile, backend and desktop |
 | 03 Assets | 10 | Icons, fonts, logos and emoji, mostly free for commercial use |
 | 04 Reference Lists | 22 | The big "awesome" lists, free books, system design and roadmaps |

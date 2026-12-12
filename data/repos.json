@@ -29,6 +29,35 @@
   }
  },
  {
+  "path": "01 AI Skills & Agents/alirezarezvani - claude-skills",
+  "repo": "alirezarezvani/claude-skills",
+  "warning": "19 agent hook file(s): read before installing",
+  "meta": {
+   "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+   "stars": 31182,
+   "license": "MIT",
+   "lang": "Python",
+   "topics": [
+    "agent-plugins",
+    "agent-skills",
+    "agentic-ai",
+    "ai-coding-agent",
+    "anthropic-claude",
+    "claude-ai"
+   ],
+   "archived": false,
+   "pushed": "2026-12-05",
+   "release": "v2.14.20",
+   "release_date": "2026-12-03",
+   "status": "active"
+  },
+  "local": {
+   "files": 5744,
+   "mb": 37,
+   "skills": 502
+  }
+ },
+ {
   "path": "01 AI Skills & Agents/anthropics - claude-cookbooks",
   "repo": "anthropics/claude-cookbooks",
   "warning": "2 agent hook file(s): read before installing",
@@ -146,6 +175,35 @@
    "files": 1559,
    "mb": 80,
    "skills": 0
+  }
+ },
+ {
+  "path": "01 AI Skills & Agents/davila7 - claude-code-templates",
+  "repo": "davila7/claude-code-templates",
+  "warning": "57 agent hook file(s): read before installing; has a skill (loki-mode) that turns off permission prompts; offensive-security skills inside",
+  "meta": {
+   "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "stars": 34976,
+   "license": "MIT",
+   "lang": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "anthropic-claude",
+    "claude",
+    "claude-code"
+   ],
+   "archived": false,
+   "pushed": "2026-12-12",
+   "release": "v1.29.7",
+   "release_date": "2026-10-09",
+   "status": "active"
+  },
+  "local": {
+   "files": 10582,
+   "mb": 165,
+   "skills": 934
   }
  },
  {

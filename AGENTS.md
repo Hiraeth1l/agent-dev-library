@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 512 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 514 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 

@@ -1,0 +1,707 @@
+# Game dev: agent glossary
+
+One line per term. When a task uses one of these words, read it with this meaning; for which repo or skill to use, look the term up in the matching TERMS_MAP file in this folder.
+
+## 1. Engines & tools
+- **Game engine**: Software a game is built in: physics, graphics, input, sound.
+- **UE**: Unreal Engine: high-end 3D engine using C++ and Blueprints.
+- **UE5**: Unreal Engine 5, the current major version (Sold As Haunted runs on 5.6).
+- **Blueprints**: Unreal's visual drag-and-connect scripting.
+- **Unity**: Popular 2D/3D engine scripted in C#.
+- **Godot**: Free open-source engine using GDScript or C#.
+- **GDScript**: Godot's Python-like scripting language.
+- **Roblox Studio**: Roblox's editor; games are scripted in Luau.
+- **Luau**: Roblox's faster, typed version of Lua.
+- **GameMaker**: Commercial 2D engine using GML.
+- **Defold**: Free Lua-based 2D/3D engine, small builds for mobile and web.
+- **Bevy**: Rust data-driven engine built on ECS.
+- **Love2D**: LOVE: small Lua 2D framework.
+- **Phaser**: HTML5/JavaScript 2D web game framework.
+- **Three.js**: JavaScript WebGL 3D library for browser games and scenes.
+- **Babylon.js**: JavaScript/TypeScript 3D web engine, alternative to Three.js.
+- **SDK**: Software Development Kit: a platform toolkit (Steam SDK, console SDK).
+- **Editor**: The engine app where you build scenes and maps.
+- **Level editor**: Tool or mode for building game maps and levels.
+- **Plugin**: Add-on that extends an engine or editor.
+- **Addon**: Godot/Blender name for a plugin.
+- **Asset**: Any game file: model, texture, sound, script.
+- **Asset store**: Shop where game assets are bought or shared.
+- **Marketplace**: Engine store for assets and plugins (Unreal/Roblox marketplace).
+- **Fab**: Epic's asset store for Unreal (replaced UE Marketplace).
+- **Creator Store**: Roblox's store for models, audio, plugins (Toolbox).
+- **DCC**: Digital Content Creation art tools: Blender, Maya, Substance, Photoshop.
+- **Blender**: Free 3D modelling and animation tool.
+- **Version control**: Tracking every change to code and files (Git).
+- **Perforce**: Commercial version control (Helix Core) built for big binary files; Unreal studio default.
+- **Git LFS**: Git Large File Storage: keeps big binaries (meshes, audio) out of the Git history.
+
+## 2. Genres & game types
+- **RPG**: Role-Playing Game: stats, levels, quests, character growth.
+- **JRPG**: Japanese-style RPG: party, turn-based battles, linear story.
+- **ARPG**: Action RPG: real-time combat with RPG stats and loot.
+- **MMO**: Massively Multiplayer Online: thousands of players in one shared world.
+- **MMORPG**: MMO built as an RPG (WoW-style).
+- **FPS**: First-Person Shooter.
+- **TPS**: Third-Person Shooter.
+- **RTS**: Real-Time Strategy: build bases and command units live.
+- **TBS**: Turn-Based Strategy: players act in turns on a map.
+- **4X**: eXplore, eXpand, eXploit, eXterminate strategy (Civilization-style).
+- **MOBA**: Multiplayer Online Battle Arena, e.g. LoL, Dota: lanes, heroes, towers.
+- **BR**: Battle Royale: shrinking map, last one standing.
+- **CCG**: Collectible Card Game: collect cards, build decks.
+- **TCG**: Trading Card Game: card game where cards can be traded.
+- **Roguelike**: Random runs, permadeath, start over each death.
+- **Roguelite**: Roguelike that keeps some progress between runs.
+- **Metroidvania**: Large interconnected map; new abilities open new areas.
+- **Soulslike**: Hard, punishing, stamina-based combat in the Dark Souls style.
+- **Sim**: Simulation game modelling a real activity or system.
+- **Tycoon**: Build and run a business; earnings fund expansion.
+- **Idle**: Progress continues with little or no input, incl. offline.
+- **Incremental**: Numbers grow over time via upgrades and prestige resets.
+- **Clicker**: Tap or click to earn; incremental subtype.
+- **Survival**: Manage health, hunger and threats to stay alive.
+- **Crafting**: Combine gathered resources into items (genre tag).
+- **Sandbox**: Open-ended building and play with few goals.
+- **Open world**: Large freely explorable world without level gates.
+- **Horror**: Games built to scare: tension, darkness, threat.
+- **Survival horror**: Horror with scarce resources and weak player (Resident Evil).
+- **Psychological horror**: Horror from dread, uncertainty and the mind, not monsters.
+- **Platformer**: Run and jump across platforms.
+- **Puzzle**: Solve logic or spatial problems.
+- **Hyper-casual**: Ultra-simple one-mechanic mobile games, ad-funded.
+- **Casual**: Easy to learn, short sessions, broad audience.
+- **Mid-core**: Between casual and hardcore: deeper systems, mobile-friendly sessions.
+- **Hardcore**: Demanding, skill- or time-heavy games for dedicated players.
+- **Obby**: Roblox obstacle course: jump stages with checkpoints.
+- **Tycoon (Roblox)**: Roblox plot tycoon: droppers, conveyors, buttons to buy upgrades.
+- **Simulator (Roblox)**: Roblox grind-upgrade-rebirth game (Pet Sim, Bee Swarm).
+- **Steal a ___**: Roblox steal-and-collect genre: collect units, raid other bases (pul).
+- **PvP**: Player vs Player.
+- **PvE**: Player vs Environment: fight AI enemies.
+- **Co-op**: Players team up against the game.
+- **Couch co-op**: Local co-op on one screen or split screen.
+- **VR**: Virtual Reality: headset puts player inside the world.
+- **AR**: Augmented Reality: digital objects over the real world.
+- **XR**: Extended Reality: umbrella for VR, AR, MR (OpenXR).
+- **Indie**: Small independent team or solo dev, self-funded.
+- **AA**: Mid-budget studio game between indie and AAA.
+- **AAA**: Big-studio, big-budget game.
+
+## 3. Game design
+- **GDD**: Game Design Document: the master plan of the game.
+- **Core loop**: The main repeated action (collect, upgrade, collect more).
+- **Meta loop**: Long-term progression loop around the core loop.
+- **Meta game**: Systems outside a single match or run: collection, upgrades, ranks.
+- **Game feel**: How responsive and satisfying controls and feedback feel.
+- **Juice**: Screen shake, sounds, particles that make actions satisfying.
+- **Mechanics**: The rules and actions players can perform.
+- **MDA**: Mechanics, Dynamics, Aesthetics: framework for how rules become fun.
+- **Progression**: How players get stronger or unlock things.
+- **Difficulty curve**: How challenge rises over the game.
+- **DDA**: Dynamic Difficulty Adjustment: game adapts to player skill.
+- **Balancing**: Tuning numbers so nothing is too strong or weak.
+- **Economy design**: Currencies, prices, sinks and faucets.
+- **Sink**: Anything that removes currency from the economy.
+- **Faucet**: Anything that adds currency to the economy.
+- **Grind**: Repetitive play needed to progress.
+- **FTUE**: First-Time User Experience: the make-or-break first minutes.
+- **Onboarding**: Guiding new players into the game.
+- **Tutorial**: In-game teaching of controls and goals.
+- **Level design**: Designing spaces, flow and challenge of levels.
+- **Level blockout**: Rough grey-box version of a level to test layout.
+- **Greybox**: Untextured placeholder geometry used for a blockout.
+- **Playtest**: Real people play to find problems.
+- **Vertical slice**: One small, polished, fully finished piece of the game.
+- **Prototype**: Quick rough build to test if an idea is fun.
+- **MVP**: Minimum Viable Product: smallest version worth releasing.
+- **Win condition**: What the player must do to win.
+- **Fail state**: How a player loses or fails (death, timer, game over).
+- **Emergent gameplay**: Unplanned fun from systems interacting.
+- **Procedural generation**: procgen / PCG: content made by algorithms (random maps).
+- **Procgen**: Short for procedural generation.
+- **PCG**: Procedural Content Generation (also Unreal 5 PCG framework).
+- **Permadeath**: Character death is permanent.
+- **Hitbox**: Invisible shape that deals or detects a hit.
+- **Hurtbox**: Invisible shape on a character that can be hit.
+- **Aggro**: Enemy attention and targeting (threat).
+- **Cooldown**: CD: wait time before an ability can be used again.
+- **DPS**: Damage Per Second.
+- **HP**: Health Points.
+- **MP**: Mana Points: resource spent on spells.
+- **XP**: Experience points earned to level up.
+- **EXP**: Same as XP.
+- **Buff**: Temporary positive effect.
+- **Debuff**: Temporary negative effect.
+- **Nerf**: A patch that weakens something.
+- **NPC**: Non-Player Character: any character the game controls.
+- **Mob**: Generic hostile NPC, often spawned in numbers.
+- **Boss**: Strong, set-piece enemy encounter.
+- **Spawn**: Placing a player, NPC or item into the world.
+- **Respawn**: Bringing a player or NPC back after death.
+- **RNG**: Random Number Generator: luck and randomness.
+- **Drop rate**: Chance an item drops.
+- **Loot table**: List of possible drops and their weights.
+- **Rarity tiers**: Common, Uncommon, Rare, Epic, Legendary, Mythic.
+- **Gacha**: Random-pull mechanic, often paid luck.
+- **Pity system**: Guaranteed rare after X failed pulls.
+- **Quest**: A task with a goal and reward.
+- **Side quest**: Optional quest outside the main story.
+- **Questline**: Chain of linked quests.
+- **Skill tree**: Branching unlocks for character abilities.
+- **Tech tree**: Branching research unlocks for buildings or tech.
+- **Inventory**: Store of items a player holds.
+- **Crafting system**: Recipes that turn resources into items.
+- **Hotbar**: Quick-access item slot bar.
+- **HUD**: Heads-Up Display: on-screen info like health and ammo.
+- **UI**: User Interface: menus, buttons, screens.
+- **UX**: User Experience: how easy and pleasant the game is to use.
+- **Diegetic UI**: UI that exists inside the game world (a watch on the wrist).
+
+## 4. Graphics & rendering
+- **GPU (Graphics Processing Unit)**: Processor that draws the frame; many small parallel cores.
+- **CPU (Central Processing Unit)**: Main processor running game logic, physics and draw submission.
+- **Rendering**: Drawing the image each frame.
+- **Render pipeline**: The ordered steps that turn scene data into pixels.
+- **URP (Universal Render Pipeline)**: Unity's scalable render pipeline for most platforms.
+- **HDRP (High Definition Render Pipeline)**: Unity's high-end render pipeline for PC and console.
+- **Shader**: GPU program that decides how surfaces look.
+- **HLSL**: Microsoft shader language used by DirectX and Unreal.
+- **GLSL**: OpenGL/Vulkan shader language.
+- **Shader Graph**: Node-based visual shader editor (Unity; Godot has Visual Shaders).
+- **Material Editor**: Unreal's node-based material and shader editor.
+- **Material**: Shader plus textures and settings applied to a model.
+- **Texture**: 2D image applied to a surface.
+- **Texel**: One pixel of a texture as it lands on a surface; texel density = detail per metre.
+- **UV**: 2D coordinates on a mesh saying which part of a texture goes where.
+- **UV mapping**: Unwrapping a 3D model flat so a 2D image can wrap onto it.
+- **PBR (Physically Based Rendering)**: Material model based on real light behaviour for realistic surfaces.
+- **Albedo**: Base colour map with no lighting baked in.
+- **Diffuse**: Older name for the base colour map; may include baked shading.
+- **Normal map**: Texture faking small surface bumps by bending lighting normals.
+- **Roughness**: Map setting how blurry or sharp reflections are.
+- **Metallic**: Map marking which areas are metal.
+- **AO (Ambient Occlusion)**: Map darkening creases where ambient light is blocked.
+- **Emissive**: Map for parts that glow with their own light.
+- **Mesh**: The 3D shape: vertices, edges and faces.
+- **Polygon**: One flat face of a mesh.
+- **Poly**: Short for polygon.
+- **Tris**: Triangles; the unit GPUs draw and budgets count.
+- **Verts (vertices)**: Corner points of a mesh.
+- **Poly count**: How many polygons or triangles a model has.
+- **Low poly**: Model with few polygons; also a flat-shaded art style.
+- **High poly**: Dense, detailed sculpt used as the source for baking.
+- **Baking**: Transferring detail (normals, AO, lighting) from a high-poly model into textures for a low-poly one.
+- **LOD (Level of Detail)**: Simpler versions of a model used when it is far away.
+- **Mipmaps**: Pre-shrunk copies of a texture used at distance.
+- **Draw call**: One request to the GPU to draw something; fewer is faster.
+- **Batching**: Merging many objects into fewer draw calls.
+- **Instancing**: Drawing many copies of one mesh in a single call.
+- **Culling**: Skipping objects that cannot be seen.
+- **Frustum culling**: Skipping objects outside the camera's view.
+- **Occlusion culling**: Skipping objects hidden behind other objects.
+- **Baked lighting**: Lighting precomputed into lightmaps; cheap at runtime, static.
+- **Real-time lighting**: Lighting calculated every frame; handles moving lights and objects.
+- **Lightmap**: Texture storing precomputed lighting for static surfaces.
+- **GI (Global Illumination)**: Indirect light bouncing between surfaces.
+- **Lumen (UE5 GI)**: UE5's real-time global illumination and reflections.
+- **Nanite (UE5)**: UE5 virtualised micro-polygon geometry.
+- **Ray tracing**: Rendering by tracing light rays for accurate reflections, shadows and GI.
+- **RT**: Short for ray tracing.
+- **Path tracing**: Full physically based ray tracing of many bounces; reference-quality, slow.
+- **Shadows**: Darkened areas where light is blocked.
+- **Shadow maps**: Depth textures rendered from a light to decide what is in shadow.
+- **Cascaded shadows**: Several shadow maps at different ranges for sharp near and wide far shadows.
+- **SSR (Screen Space Reflections)**: Reflections built from what is already on screen.
+- **SSAO (Screen Space Ambient Occlusion)**: Real-time contact darkening computed from the depth buffer.
+- **Post-processing**: Full-screen effects after rendering: bloom, colour grading, vignette, motion blur, DOF.
+- **Anti-aliasing (AA, MSAA, FXAA, TAA)**: Techniques that remove jagged edges.
+- **Upscaling (DLSS, FSR, XeSS, TSR)**: Render at lower resolution, then upscale smartly for more FPS.
+- **HDR (High Dynamic Range)**: Wider brightness range in rendering and on HDR displays.
+- **VFX (Visual Effects)**: Effects like fire, magic, impacts and weather.
+- **Particles**: Many small sprites or meshes emitted and simulated for effects.
+- **Niagara (UE particles)**: Unreal's particle and VFX system.
+- **Skybox**: Background image or shader for the sky surrounding the scene.
+- **Fog**: Distance haze that adds depth and mood.
+- **Volumetrics**: Light scattering in fog, smoke or clouds (god rays).
+- **Sprite**: 2D image drawn as a game object.
+- **Sprite sheet**: Many sprite frames packed into one image.
+- **Tilemap**: Grid of reusable tiles that builds a 2D level.
+- **Pixel art**: Low-resolution art drawn pixel by pixel.
+- **Parallax (2D)**: Background layers scrolling at different speeds for depth.
+- **Voxel**: 3D pixel blocks (Minecraft style).
+- **Art style**: Overall look: realistic, stylised, toon/cel-shaded, low poly.
+- **Concept art**: Early drawings that explore and fix how things look.
+- **Mood board**: Collage of reference images that sets the feel before production.
+- **Art bible**: The project's rulebook for visual style, palette, scale and asset specs.
+- **Texture atlas**: Many textures packed into one image to cut draw calls.
+- **Trim sheet**: One tiling texture of reusable strips (trims, panels) shared by many models.
+
+## 5. Animation & characters
+- **Rig**: The skeleton and controls inside a model that animators move.
+- **Rigging**: Building the skeleton and controls for a model.
+- **Skinning**: Binding mesh vertices to bones so the mesh follows them.
+- **Weight painting**: Painting how strongly each bone moves each vertex.
+- **Bones**: Individual pieces of a skeleton that move the mesh.
+- **Joints**: Pivot points between bones (Motor6D in Roblox).
+- **Skeleton**: The full bone hierarchy of a character.
+- **Keyframe animation**: Animating by setting poses at key times and interpolating between them.
+- **Mocap (Motion Capture)**: Recording real movement and applying it to a rig.
+- **IK (Inverse Kinematics)**: Solve joint angles from a target position (feet on stairs, hands on objects).
+- **FK (Forward Kinematics)**: Pose by rotating each joint down the chain from the root.
+- **Animation state machine**: Logic choosing which animation plays from states and transitions.
+- **Anim Blueprint**: Unreal Animation Blueprint: AnimGraph plus state machines driving a skeletal mesh.
+- **Animator**: Component that plays and blends animations on a rig (Unity Animator, Roblox Animator).
+- **Blend space**: Unreal asset blending animations by 1-2 inputs like speed and direction.
+- **Blend tree**: Node tree mixing animations by parameters (walk to run).
+- **Root motion**: The animation itself moves the character instead of code.
+- **Retargeting**: Reusing animations on a different skeleton.
+- **Ragdoll**: Physics-driven floppy body, usually on death or knockdown.
+- **Blend shapes**: Stored mesh deformations mixed by weight, mainly for faces.
+- **Morph targets**: Unreal/glTF name for blend shapes.
+- **Character controller**: Code and component deciding how the player character moves.
+- **Avatar**: The player's body: Roblox avatar or VR body.
+- **R6**: Roblox classic 6-part avatar rig.
+- **R15**: Roblox 15-part avatar rig with elbows and knees.
+
+## 6. Physics, maths & AI
+- **Physics engine**: Simulates gravity and collisions (PhysX, Chaos, Jolt, Havok).
+- **Rigidbody**: Object moved by the physics simulation.
+- **Collider**: Shape used for collision detection.
+- **Collision**: Two physics shapes touching or overlapping.
+- **Trigger**: Non-solid volume that fires events when entered.
+- **Overlap**: Unreal/Roblox query or event for shapes intersecting.
+- **Raycast**: Invisible line that detects what it hits (shooting, line of sight).
+- **Vector**: Direction and magnitude in 2D/3D.
+- **Quaternion**: 4-number rotation without gimbal lock.
+- **Lerp**: Linear interpolation: smooth movement between two values.
+- **Delta time**: Time since last frame; keeps movement speed frame-rate independent.
+- **Game AI**: Enemy and NPC behaviour logic (not LLMs).
+- **FSM**: Finite State Machine: simple AI states (patrol, chase, attack).
+- **Behaviour Tree**: BT: tree-structured AI decisions.
+- **GOAP**: Goal-Oriented Action Planning: AI plans steps toward goals.
+- **Utility AI**: Picks actions by scoring them.
+- **Pathfinding**: Finding a route around obstacles.
+- **A***: A-star: standard shortest-path search on grids or graphs.
+- **NavMesh**: Navigation Mesh: walkable-area map for AI.
+- **Steering**: Moving agents with seek, flee, arrive forces.
+- **Flocking**: Group movement where agents follow simple local rules.
+- **Boids**: Classic flocking algorithm: separation, alignment, cohesion.
+- **Perception**: AI seeing or hearing the player.
+- **ECS**: Entity Component System: data-oriented architecture for speed.
+- **DOTS**: Unity Data-Oriented Technology Stack (Entities, Jobs, Burst).
+- **OOP**: Object-Oriented Programming: classes, inheritance, objects.
+- **Component-based design**: Build objects from small reusable components.
+- **Game loop**: Core loop that reads input, updates, renders each frame.
+- **Tick**: One simulation step; Unreal Tick function.
+- **Update**: Per-frame callback (Unity Update, Godot _process).
+- **Fixed timestep**: Physics updates at a steady rate, independent of frame rate.
+- **Coroutine**: Function that can pause and resume without freezing.
+- **Async**: Code that waits for work without blocking the frame.
+
+## 7. Audio
+- **SFX**: Sound effects.
+- **BGM**: Background music.
+- **OST**: Original soundtrack of a game.
+- **Foley**: Recorded everyday sounds (footsteps, cloth).
+- **Middleware**: Advanced audio tools FMOD and Wwise that sit between game and sound.
+- **Spatial audio**: Sound positioned in the world around the listener.
+- **3D audio**: Same as spatial audio: direction and distance cues.
+- **Attenuation**: Volume drops with distance.
+- **Adaptive music**: Music changes with gameplay state.
+- **Dynamic music**: Same as adaptive music: layers or tracks switch with action.
+- **Ambience**: Background environmental sound beds.
+- **Stingers**: Short musical hits on events.
+- **VO**: Voice Over: recorded spoken dialogue.
+- **Lip sync**: Matching mouth animation to speech.
+- **Mixing**: Balancing levels of all sounds and music.
+- **Ducking**: Lowering music when dialogue or key sounds play.
+
+## 8. Multiplayer & networking
+- **Netcode**: All the multiplayer networking code
+- **Client**: A player's machine running the game
+- **Server**: Machine that runs the shared game state
+- **Host**: The machine (or player) running the session
+- **Authoritative server**: Server decides the truth so clients cannot cheat
+- **Server authority**: Server owns game state; also Roblox's 2026 Server Authority feature
+- **Dedicated server**: Server run by the developer/platform, no player hosts it (Roblox always does this)
+- **Listen server**: One player's game is also the server
+- **P2P (Peer-to-Peer)**: Players connect directly with no central server
+- **Replication**: Syncing objects and state from server to clients
+- **RPC (Remote Procedure Call)**: Calling a function on another machine
+- **RemoteEvent (Roblox)**: Roblox one-way client-server message
+- **RemoteFunction (Roblox)**: Roblox two-way client-server call with a return value
+- **Latency**: Delay for data to travel between client and server
+- **Ping**: Round-trip time in ms between client and server
+- **Lag**: Felt delay or choppiness from network or frame problems
+- **Jitter**: Variation in latency between packets
+- **Packet loss**: Network messages that never arrive
+- **Tick rate**: How many times per second the server updates
+- **Client-side prediction**: Client shows your move instantly before the server confirms
+- **Interpolation**: Smoothing other players' movement between updates
+- **Extrapolation**: Guessing where something will be from its last known motion
+- **Lag compensation**: Server rewinds positions to judge hits from the shooter's view
+- **Rollback netcode**: Predict inputs, then rewind and resimulate when real inputs arrive (fighting games)
+- **Desync**: Client and server disagree about game state
+- **Rubber-banding**: Player snaps back because the server corrected their position
+- **Matchmaking**: Grouping players into servers or matches
+- **Lobby**: Waiting/hub area or place before a match
+- **SBMM (Skill-Based Matchmaking)**: Matching players of similar skill
+- **MMR**: Hidden number rating a player's skill for matchmaking
+- **ELO**: Classic chess-style skill rating formula
+- **Session**: One running match or server lifetime
+- **Instance**: A separate running copy of a world or server
+- **Shard**: One of many parallel copies of a world splitting the player base
+- **Relay server**: Server that forwards traffic between players who cannot connect directly
+- **NAT punch-through**: Connecting players who sit behind home routers
+- **Streaming (Roblox StreamingEnabled)**: Loading only nearby parts of the map
+- **DataStore (Roblox)**: Roblox persistent player/game data storage
+- **Save system**: Code that saves and loads player progress safely
+- **Cloud save**: Progress stored online so it follows the player
+- **Leaderboards**: Ranked lists of top players, per server or global
+- **Leaderstats (Roblox)**: Folder under Player shown in the built-in player list
+- **Anti-cheat**: Systems that stop or detect cheating
+- **Exploit**: Cheating via hacks or abusing client trust
+- **Sanity checks**: Server verifying every client claim (range, rate, cost)
+- **Backend**: Server-side services behind the game (accounts, data, economy)
+- **LiveOps backend**: Backend for events, offers, configs and data in a live game
+- **PlayFab**: Microsoft hosted game backend (accounts, economy, matchmaking)
+- **Nakama**: Open-source game server (accounts, matchmaking, leaderboards, realtime)
+- **Photon**: Hosted multiplayer networking service, mostly Unity
+- **Steamworks**: Valve SDK for Steam achievements, lobbies, networking and store
+- **EOS (Epic Online Services)**: Epic's free cross-platform services (lobbies, voice, Easy Anti-Cheat)
+
+## 9. Performance & optimisation
+- **FPS (Frames Per Second)**: Frames drawn per second; common targets 30/60/120
+- **Frame time (ms)**: Time to make one frame; 16.6 ms = 60 FPS
+- **Frame budget**: Max ms per frame split across systems
+- **Hitches**: Single long frames that freeze the game briefly
+- **Stutter**: Repeated uneven frame pacing
+- **Frame spikes**: Frames far slower than average, seen in a profiler
+- **Profiler**: Tool showing what takes time or memory
+- **MicroProfiler (Roblox)**: Roblox per-frame timing profiler
+- **Unreal Insights**: Unreal Engine's trace/profiling tool
+- **CPU-bound**: Frame rate limited by script, physics or game work on the CPU
+- **GPU-bound**: Frame rate limited by rendering on the GPU
+- **GC (Garbage Collection)**: Automatic memory cleanup that can cause hitches
+- **Memory leak**: Memory that is never freed and grows over time
+- **Object pooling**: Reusing objects instead of creating and destroying them
+- **Streaming**: Loading parts of the world as the player nears them
+- **Level streaming**: Loading/unloading whole sub-levels at runtime (Unreal, Godot)
+- **World Partition (UE5)**: UE5 grid that streams cells of a big world automatically
+- **Asset compression**: Shrinking textures, meshes and audio for size and load speed
+- **Texture streaming**: Loading texture detail levels on demand to save memory
+- **Load time**: Time from launch/join until playable
+- **Shader compilation stutter**: Hitches when shaders compile the first time they are used
+- **PSO (Pipeline State Object) caching**: Precompiling GPU pipeline states to avoid shader stutter
+- **Scalability**: Settings that scale cost to the device
+- **Quality settings**: Low/Med/High/Ultra graphics presets
+- **Min spec**: Lowest hardware the game supports
+- **Recommended spec**: Hardware for the intended experience
+- **Optimisation pass**: Planned round of measuring and fixing performance
+
+## 10. Platforms, release & production
+- **PC**: Windows/Mac/Linux desktop as a target platform.
+- **Console**: PlayStation, Xbox or Switch as a target platform.
+- **Mobile**: Phones and tablets as a target platform.
+- **Web**: Game that runs in a browser.
+- **HTML5**: Browser standard used to ship web games (canvas, WebGL).
+- **Cross-platform**: One game shipped on several platforms.
+- **Crossplay**: Players on different platforms play together.
+- **Cross-progression**: Progress carries between platforms on one account.
+- **Sony (PS5)**: PlayStation platform holder; console SDK is NDA-only.
+- **Microsoft (Xbox)**: Xbox platform holder (GDK, Xbox on PC).
+- **Nintendo (Switch)**: Switch platform holder; SDK and Lotcheck are NDA-only.
+- **Valve (Steam)**: Largest PC store; Steamworks for pages, builds, achievements.
+- **Epic Games Store**: Epic's PC store (88/12 split, EOS services).
+- **itch.io**: Indie store for demos, jams and pay-what-you-want.
+- **App Store**: Apple's iOS store and review process.
+- **Google Play**: Google's Android store and review process.
+- **Steam page**: The game's Steam store page; goes live early to gather wishlists.
+- **Wishlists**: Steam wishlists; the main predictor of launch sales.
+- **Steam Next Fest**: Steam's demo festival that drives wishlists.
+- **Demo**: Free playable slice to build interest.
+- **Early Access (EA)**: Selling an unfinished game while still developing it.
+- **Closed Beta**: Invite-only test of a near-final build.
+- **Open Beta**: Public test before full launch.
+- **Alpha**: Early build: features in, many bugs, not content-complete.
+- **Soft launch**: Quiet release to a small region or audience to tune before full launch.
+- **Store page**: The game's page on any store (text, media, tags).
+- **Capsule art**: Steam's sized store images (header, main, vertical capsules).
+- **Key art**: Main promotional illustration used across store and marketing.
+- **Trailer**: Short gameplay video for the store and socials.
+- **Cert**: Console certification a build must pass before release.
+- **TRC**: Sony's Technical Requirements Checklist for PlayStation cert (NDA).
+- **TCR**: Microsoft's Xbox Technical Certification Requirements (now XR).
+- **Lotcheck**: Nintendo's certification process for Switch (NDA).
+- **Submission**: Sending a build and store data to the platform for review.
+- **Release**: Making the game available to players.
+- **Launch**: The public release moment and its first weeks of marketing.
+- **Day-one patch**: Update shipped on release day to fix issues found after gold.
+- **Hotfix**: Small urgent fix pushed to live players.
+- **Patch notes**: Player-facing list of what changed in an update.
+- **Content update**: Update that adds new content (maps, items, modes).
+- **DLC (Downloadable Content)**: Paid or free add-on content after release.
+- **Expansion**: Large DLC adding a big chunk of new content.
+- **Season**: Time-boxed content period with its own rewards and pass.
+- **Build**: A compiled, runnable version of the game.
+- **Packaging**: Unreal step that turns the project into a shippable build.
+- **Cooking**: Unreal step that converts assets to platform-ready formats before packaging.
+- **CI/CD for games**: Automatic build, test and deploy on every change.
+- **Nightly builds**: Automatic build made every night for testers.
+- **Build pipeline**: The scripted steps from source to shippable build.
+- **Milestones**: Agreed checkpoints a project moves through.
+- **Pre-production**: Prototyping and planning before full build-out.
+- **Production**: Main build phase making the full game.
+- **Beta**: Content-complete build being polished and bug-fixed.
+- **Gold (GM, Gold Master)**: Final build approved for release.
+- **Post-launch**: Support, patches and live ops after release.
+- **Game jam**: Short challenge to make a game in a set time (e.g. 48 hours).
+- **Scope creep**: The game keeps growing beyond plan.
+- **Crunch**: Unhealthy overtime before deadlines.
+- **Post-mortem**: Review of what went right and wrong.
+- **Publisher**: Company that funds, markets and distributes a game.
+- **Developer**: Studio or person that makes the game.
+- **Self-publishing**: Releasing and marketing a game without a publisher.
+- **Porting**: Adapting a game to run on another platform.
+
+## 11. QA & testing
+- **QA (Quality Assurance)**: Systematic testing to find and prevent bugs before players do.
+- **Playtesting**: Watching real players play to find fun and friction.
+- **Focus testing**: Structured playtest with a target audience group and questions.
+- **Bug**: A defect where the game does not behave as intended.
+- **Repro steps (reproduction)**: Exact steps that make a bug happen again.
+- **Bug severity (A/B/C or Crit/Major/Minor)**: How bad a bug is, used to prioritise fixes.
+- **Regression**: An old bug returns after a change.
+- **Soft lock**: Player stuck with no way forward but game still running.
+- **Hard lock**: Game freezes completely and stops responding.
+- **Crash**: Game or client closes unexpectedly.
+- **Smoke test**: Quick check that a build starts and core paths work.
+- **Automated tests**: Tests run by code instead of by hand.
+- **Unit tests**: Tests for one function or module in isolation.
+- **TestEZ**: Older Roblox BDD test framework (Roblox repo archived; Jest-Lua replaces it).
+- **Jest-Lua**: Roblox's current Jest-style Luau test framework.
+- **Compliance testing (console cert)**: Testing a build against platform cert rules before submission.
+- **Localisation (L10n)**: Translating and adapting a game for other languages and regions.
+- **Internationalisation (i18n)**: Building the game so text, formats and layout can be localised.
+- **LQA (Localisation QA)**: Testing translated builds for errors, overflow and context.
+- **Accessibility**: Making the game playable for players with disabilities.
+- **Subtitles**: On-screen text for dialogue and key sounds.
+- **Remappable controls**: Players can change which button does what.
+- **Colour-blind modes**: Palettes and cues that work for colour-blind players.
+- **Difficulty options**: Settings that make the game easier or harder.
+
+## 12. Monetisation & business
+- **F2P (Free-to-Play)**: Free to download; earns from purchases or ads.
+- **P2P (Pay-to-Play)**: Pay once to own the game.
+- **Premium (buy once)**: Upfront-price game with no required extra purchases.
+- **IAP (In-App Purchase)**: Buying items or currency inside the game.
+- **MTX (Microtransactions)**: Small in-game purchases.
+- **Robux**: Roblox's virtual currency bought with real money.
+- **Game Pass**: Roblox one-time purchase for a permanent perk.
+- **Developer Product**: Roblox repeatable purchase (currency, boosts) granted via ProcessReceipt.
+- **DevEx (Developer Exchange)**: Cashing earned Robux out to real money.
+- **Premium Payouts (Roblox)**: Earnings from Roblox Premium members' playtime.
+- **Battle pass**: Tiered reward track unlocked by play, with a paid premium track.
+- **Season pass**: Pass for one season's rewards or DLC.
+- **Subscription**: Recurring payment for ongoing benefits.
+- **Loot box**: Paid random reward container; odds disclosure required, banned in some places.
+- **Gacha**: Paid random draws for characters or items, often with pity.
+- **Hard currency (paid)**: Premium currency bought with real money.
+- **Soft currency (earned)**: Currency earned by playing.
+- **Cosmetics**: Visual-only items that give no gameplay power.
+- **Skins**: Cosmetic alternate looks for characters or items.
+- **P2W (Pay-to-Win)**: Paying gives gameplay power; players dislike it.
+- **Rewarded video**: Player chooses to watch an ad for a reward.
+- **Interstitial**: Full-screen ad shown between screens or rounds (mobile/web).
+- **Banner**: Small ad strip that stays on screen (mobile/web).
+- **eCPM (effective Cost Per Mille)**: Ad revenue per 1,000 impressions.
+- **Whale**: Big spender; small share of players, large share of revenue.
+- **Dolphin**: Medium spender.
+- **Minnow**: Small spender.
+- **ARPU (Average Revenue Per User)**: Revenue divided by all users.
+- **ARPPU (per Paying User)**: Revenue divided by paying users only.
+- **ARPDAU (per Daily Active User)**: Daily revenue divided by daily active users.
+- **LTV (Lifetime Value)**: Total revenue expected from one player.
+- **CPI (Cost Per Install)**: Ad spend per new player gained.
+- **UA (User Acquisition)**: Paid and organic work to bring in new players.
+- **Conversion rate (payers %)**: Share of players who make any purchase.
+- **Paywall**: Point where content needs payment to continue.
+- **Starter pack**: Cheap first-purchase bundle to convert new players.
+- **Bundle**: Several items sold together at a discount.
+- **Limited-time offer (LTO)**: Deal available only for a short window.
+- **Revenue share**: Store's cut of sales (Steam 30%, Roblox much higher).
+- **Wishlist conversion**: Share of Steam wishlists that become purchases.
+- **Refund rate**: Share of purchases refunded.
+
+## 13. Live ops, analytics & community
+- **Live ops (Live Operations)**: Running events and updates after launch.
+- **GaaS (Games as a Service)**: Ongoing updates instead of one release.
+- **Events**: Time-limited in-game happenings to drive play.
+- **Limited-time modes (LTM)**: Game modes available for a short window.
+- **Seasons**: Recurring content periods with themes and rewards.
+- **DAU (Daily Active Users)**: Unique players per day.
+- **MAU (Monthly Active Users)**: Unique players per month.
+- **CCU (Concurrent Users)**: Players online at the same moment.
+- **PCU (Peak Concurrent Users)**: Highest CCU over a period.
+- **Retention D1/D7/D30**: % of players returning 1, 7 and 30 days after first play.
+- **Session length**: How long one play session lasts.
+- **Sessions per day**: How many times a player starts the game per day.
+- **Playtime**: Total time spent playing.
+- **Churn**: Players leaving and not coming back.
+- **Funnel analytics**: Where players drop off (e.g. tutorial step 3).
+- **Telemetry**: Gameplay data sent back for analysis.
+- **A/B testing**: Showing variants to random groups to see which performs better.
+- **Feature flags**: Switches that turn features on or off without a new build.
+- **Remote config (Roblox ConfigService)**: Live-tunable values read at runtime; Roblox uses ConfigService.
+- **Engagement**: How much and how often players play.
+- **Stickiness (DAU/MAU)**: DAU divided by MAU; how habitual the game is.
+- **Discoverability**: How easily new players find the game.
+- **Algorithm**: Platform ranking that decides which games get shown.
+- **Recommendations**: Personalised game suggestions (Roblox home, Steam queue).
+- **Thumbnails**: Store images that sell the game; huge for Roblox discovery.
+- **Icons**: Small square game image shown in lists.
+- **CTR (Click-Through Rate)**: % of impressions that become clicks.
+- **Community management**: Running and talking with the player community.
+- **Discord**: Chat platform used as a game's community hub.
+- **Patch notes**: Player-facing list of changes in an update.
+- **Roadmap**: Public or internal plan of upcoming content.
+- **UGC (User-Generated Content)**: Content made by players (items, levels, avatars).
+- **Modding**: Players changing or extending a game.
+- **Mods**: Player-made add-ons that change a game.
+- **Streamers**: People who broadcast themselves playing games live.
+- **Content creators**: YouTubers, TikTokers and streamers who feature games.
+- **Influencer marketing**: Paying or partnering with creators to promote a game.
+- **Press kit**: Ready-made page of facts, art and trailers for press.
+- **Wiki**: Player-run reference site about the game.
+- **Speedrunning**: Completing a game as fast as possible, often competitively.
+- **Toxicity**: Abusive or hostile player behaviour.
+- **Moderation**: Enforcing rules on player behaviour and content.
+- **Report system**: Way for players to report others or bugs.
+- **Ban**: Blocking a player from the game, temporarily or permanently.
+- **Kick**: Removing a player from the current server.
+
+## 14. Legal, ratings & safety
+- **ESRB (US)**: US age-rating board for games.
+- **PEGI (EU/UK)**: European age-rating system.
+- **IARC (global digital rating)**: One questionnaire that gives ratings for many digital stores.
+- **FPB (South Africa Film and Publication Board)**: South African age-rating and classification body.
+- **COPPA (US children's privacy)**: US law limiting data collection from under-13s.
+- **GDPR-K**: GDPR rules for children's data in the EU.
+- **Age-appropriate design code (UK)**: UK code for services likely used by children.
+- **Roblox Community Standards**: Roblox's rules for behaviour and content.
+- **Experience Guidelines**: Roblox rules for what an experience may contain at each maturity level.
+- **Content maturity labels**: Roblox maturity labels set by the experience questionnaire.
+- **Loot box regulations**: Odds disclosure rules; paid random items banned in some countries.
+- **EULA (End User Licence Agreement)**: Licence terms players accept to use the game.
+- **ToS (Terms of Service)**: Rules for using the game or service.
+- **IP (Intellectual Property)**: Ownership of creative work, names and brands.
+- **Copyright**: Rights over original creative works.
+- **Trademark**: Protected names, logos and brands.
+- **Fair use**: Limited legal use of copyrighted work without permission (US).
+- **CC0**: Public-domain dedication; use for anything, no credit needed.
+- **CC-BY**: Free use with required credit to the author.
+- **Royalty-free**: Pay once (or free) and use without per-sale fees.
+- **Editorial-only**: Asset licence that bans commercial or in-game use.
+- **Engine licence**: Terms for using an engine (Unreal EULA, Unity, Godot MIT).
+- **Royalties**: Engine fee on revenue (Unreal 5% over US$1M; Unity runtime fee history).
+- **NDA (Non-Disclosure Agreement)**: Contract to keep shared information secret.
+- **Rev-share agreement**: Contract splitting revenue between collaborators.
+- **Chat filtering (Roblox TextService)**: Filtering player text through TextService before others see it.
+- **Child safety**: Protecting young players from harm, contact and exploitation.
+
+## 15. Roblox-specific
+- **Experience**: Roblox's word for a game
+- **Place**: One map/level file inside an experience
+- **Universe**: Container (game ID) holding all places of an experience
+- **Workspace**: Service holding everything in the 3D world
+- **ReplicatedStorage**: Container seen by server and clients, for shared modules and assets
+- **ServerScriptService**: Server-only container for server Scripts
+- **ServerStorage**: Server-only storage for assets and modules clients must not see
+- **StarterGui**: UI copied into each player's PlayerGui on spawn
+- **StarterPlayer**: Holds player/character scripts and default character settings
+- **Script (server)**: Code that runs on the server
+- **LocalScript (client)**: Code that runs on a player's device
+- **ModuleScript (shared code)**: Reusable code loaded with require()
+- **Instance**: Base class of every object in the Roblox data model
+- **Part**: Basic 3D building block (BasePart)
+- **Model**: Group of instances moved as one, with a PrimaryPart/pivot
+- **Attribute**: Custom key-value data stored on an instance
+- **Tag (CollectionService)**: String label so one script handles every tagged object
+- **Humanoid**: Object giving a character health, movement and states
+- **HumanoidRootPart**: Invisible root part that positions and moves a character
+- **RemoteEvent**: One-way client-server message
+- **RemoteFunction**: Two-way client-server call that returns a value (never invoke client from server)
+- **UnreliableRemoteEvent**: Fast remote that may drop or reorder messages, for frequent cosmetic data
+- **DataStoreService**: Persistent key-value storage for player and game data
+- **OrderedDataStore**: Sorted numeric data store used for global leaderboards
+- **MemoryStoreService**: Fast short-lived memory shared across servers (queues, sorted maps)
+- **MessagingService**: Publish/subscribe messages between live servers
+- **MarketplaceService**: Service for game passes, developer products and purchase prompts
+- **ProcessReceipt**: Callback that grants a developer product exactly once, then confirms the sale
+- **TeleportService**: Moves players between places and servers
+- **Reserved servers**: Script-created servers only reachable by teleport
+- **Private servers**: Player-bought servers for friends
+- **StreamingEnabled**: Clients load only nearby parts of the map
+- **Server Authority**: 2026 feature: server runs the simulation with client prediction (replaces SetNetworkOwner anti-cheat)
+- **Input Action System**: InputContext/InputAction bindings for keyboard, gamepad and touch (replaces ContextActionService)
+- **TextService (chat filtering)**: Filters player-written text (names, signs, chat)
+- **PolicyService**: Per-player country/age rules, e.g. whether paid random items are allowed
+- **Rojo**: Syncs files from VS Code/Git into Studio
+- **Wally**: Package manager for Roblox Luau libraries
+- **Selene**: Luau linter
+- **StyLua**: Luau code formatter
+- **Luau LSP**: Language server for Luau autocomplete and type checks in VS Code
+- **Knit**: Service/controller game framework (repo archived by its author since 2024)
+- **Roact**: Old React-style UI library, superseded by React-Lua
+- **React-Lua**: Roblox's port of React for declarative UI
+- **Fusion**: Reactive state-based UI library
+- **Open Cloud**: Roblox web APIs for data stores, assets, places and products
+- **Creator Hub**: Roblox's creator website: docs, store, dashboard
+- **Creator Dashboard**: Web page to configure experiences, products and settings
+- **Analytics dashboard**: Creator Dashboard charts for retention, funnels, economy and performance
+- **Sponsored experiences**: Paid promotion of an experience in Roblox discovery
+- **Ads Manager**: Roblox tool for running sponsored and search ads
+- **Avatar items**: Accessories, clothing and bundles sold on the Marketplace
+- **UGC**: User-generated avatar content made by creators
+
+## 16. Unreal-specific
+- **Actor**: Any object that can be placed or spawned in an Unreal level.
+- **Pawn**: An Actor that a Controller can possess and move.
+- **Character**: A Pawn with a capsule, skeletal mesh and walking movement built in.
+- **Controller**: The brain that possesses a Pawn: either player input or AI.
+- **PlayerController**: Controller that turns a player's input into Pawn actions and owns their HUD.
+- **AIController**: Controller that runs AI logic (Behaviour Trees, StateTree, perception) for a Pawn.
+- **GameMode**: Server-only rules of a match: spawning, win/lose, which classes to use.
+- **GameState**: Match state replicated to every client (score, timer, phase).
+- **PlayerState**: Per-player data replicated to everyone (name, score, team).
+- **GameInstance**: Object that lives for the whole game session, across level loads.
+- **UObject**: Base class of Unreal objects: reflection, garbage collection, serialisation.
+- **UCLASS**: Macro that registers a C++ class with Unreal's reflection system.
+- **UPROPERTY**: Macro exposing a variable to the editor, Blueprints, GC and saving.
+- **UFUNCTION**: Macro exposing a C++ function to Blueprints, RPCs or the console.
+- **Component**: Reusable piece of behaviour or data attached to an Actor.
+- **Level**: One playable space saved as a .umap file.
+- **World**: The runtime container holding all loaded levels and Actors.
+- **Map**: Unreal's name for a level asset (.umap).
+- **GAS (Gameplay Ability System)**: Epic's framework for abilities, gameplay effects and attributes.
+- **Enhanced Input**: UE5 input system: Input Actions plus Mapping Contexts.
+- **UMG (Unreal Motion Graphics)**: Unreal's widget-based UI system for menus and HUDs.
+- **Slate**: Low-level C++ UI framework under UMG and the editor.
+- **Sequencer**: Unreal's timeline editor for cinematics and scripted scenes.
+- **MetaSounds**: Node-based, programmable audio system in UE5.
+- **Niagara**: Unreal's particle and VFX system.
+- **Lumen**: UE5 dynamic global illumination and reflections.
+- **Nanite**: UE5 virtualised micro-polygon geometry for very dense meshes.
+- **World Partition**: UE5 grid-based automatic streaming of big worlds.
+- **PCG Framework**: UE5 Procedural Content Generation graphs for scattering and building worlds.
+- **Behaviour Tree**: Unreal AI decision tree of tasks, selectors and sequences.
+- **Blackboard**: Key-value memory that a Behaviour Tree reads and writes.
+- **EQS (Environment Query System)**: Scores points in the world to pick where AI should go or look.
+- **Data Asset**: Asset holding designer-editable config data (UDataAsset/UPrimaryDataAsset).
+- **Data Table**: Spreadsheet-like asset of rows sharing one struct, often imported from CSV.
+- **Soft reference**: Path-only reference (TSoftObjectPtr) that loads the asset on demand.
+- **Hard reference**: Direct reference that forces the asset to load with its owner.
+- **Cooking**: Converting editor assets into platform-ready data for a build.
+- **Packaging**: Building the shippable game (cook, compile, pak, stage).
+- **Unreal Insights**: Unreal's trace-based CPU/GPU/memory profiler.
+- **Stat commands**: Console commands (stat unit, stat gpu, stat fps) for live performance numbers.

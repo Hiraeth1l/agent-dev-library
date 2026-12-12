@@ -5,6 +5,7 @@ This is a curated library of 514 public GitHub repos for building software with 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
 ## Find what you need
+0. Glossary first: if the task uses a term or acronym (SEO, GEO, CWV, MRR, OWASP, RLS, GAS, LOD, DataStore...), grep `00 Glossary/AGENT_GLOSSARY.md` (dev, marketing, security) or `00 Glossary/GAMEDEV_AGENT_GLOSSARY.md` (games) for its meaning, then the matching `TERMS_MAP.md` / `GAMEDEV_TERMS_MAP.md` row for the best repo paths and skills.
 1. Search `VAULT_INDEX.md` with 2-4 related words (`stripe|payments|checkout`). Each line is
    `name | path | github | stars | licence | language | last push | latest release | files | skills | topics | what it is | warning`.
 2. Open only the 1-3 best matches: their README, the one `SKILL.md`, doc page or sample you need. Never list or read whole folders.

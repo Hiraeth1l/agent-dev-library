@@ -1,0 +1,658 @@
+# Dev, marketing and security: agent glossary
+
+One line per term. When a task uses one of these words, read it with this meaning; for which repo or skill to use, look the term up in the matching TERMS_MAP file in this folder.
+
+## 1. Search & discovery
+- **SEO (Search Engine Optimization)**: Making pages rank higher in unpaid search results through technical, content and link work.
+- **AEO (Answer Engine Optimization)**: Shaping content so answer engines and assistants quote it directly as the answer.
+- **GEO (Generative Engine Optimization)**: Getting a brand cited in AI-generated answers from ChatGPT, Perplexity, Gemini and AI Overviews.
+- **LLMO (LLM Optimization)**: Another name for GEO: making content easy for large language models to find, trust and cite.
+- **AIO (AI Optimization)**: Umbrella label for optimizing visibility in AI search and assistants; overlaps GEO and AEO.
+- **AISEO**: SEO aimed at AI search surfaces, or SEO done with AI tools; usage varies by vendor.
+- **SXO (Search Experience Optimization)**: Matching the page to search intent and SERP layout so visitors who land also convert.
+- **ASO (App Store Optimization)**: Improving an app's App Store and Google Play listing to rank and convert into installs.
+- **Local SEO**: Ranking for nearby searches and in Google Maps through GBP, citations, reviews and local pages.
+- **VSO (Voice Search Optimization)**: Shaping content for spoken queries on assistants, using short direct answers and speakable markup.
+- **CRO (Conversion Rate Optimization)**: Raising the share of visitors who sign up or buy by testing page, form and offer changes.
+- **SEM (Search Engine Marketing)**: Buying visibility in search results with paid ads such as Google Ads and Microsoft Ads.
+- **Technical SEO**: Making a site crawlable, indexable, fast and correctly rendered so search engines can rank it.
+- **On-page SEO**: Optimizing a page's own content, titles, headings, links, images and markup for its target query.
+- **Off-page SEO**: Building authority outside the site through backlinks, mentions, reviews and PR.
+- **Programmatic SEO**: Generating many useful pages from templates plus data to target long-tail query patterns.
+- **International SEO**: Targeting several countries or languages with hreflang, localized URLs and translated content.
+- **E-commerce SEO**: SEO for online stores: product and category pages, faceted navigation, product schema and feeds.
+- **Video SEO / YouTube SEO**: Ranking videos on YouTube and in Google video results via titles, chapters, thumbnails and VideoObject schema.
+
+## 2. SEO building blocks & tools
+- **SERP (Search Engine Results Page)**: The page of results a search engine shows for a query.
+- **SERP features**: Non-standard result blocks such as snippets, PAA, maps, images, videos and AI Overviews.
+- **PAA (People Also Ask)**: Google's expandable box of related questions with short answers pulled from web pages.
+- **Featured snippet**: A highlighted answer box at the top of results quoting one page's passage, list or table.
+- **AI Overviews (AI Overviews (formerly SGE, Search Generative Experience))**: Google's AI-written summaries at the top of results, citing a few source pages.
+- **Zero-click search**: A search answered on the results page itself, so the user never clicks through to a site.
+- **Rich results**: Enhanced listings such as stars, prices, recipes or breadcrumbs, driven by structured data.
+- **Schema.org**: The shared vocabulary of types and properties search engines read in structured data.
+- **Structured data**: Machine-readable markup describing what a page is about, used for rich results and AI understanding.
+- **JSON-LD (JSON for Linking Data)**: Google's preferred structured data format: a JSON script block in the page head.
+- **Microdata**: Older structured data format written as HTML attributes (itemscope, itemprop) inside the markup.
+- **Meta title**: The title tag text shown as the clickable headline in search results and browser tabs.
+- **Meta description**: A short page summary that search engines may show as the snippet under the title.
+- **H1–H6 headings**: HTML heading levels that give a page its outline; one clear H1 per page is the norm.
+- **URL slug**: The readable last part of a URL that names the page, e.g. /blue-running-shoes.
+- **Canonical tag**: A link rel=canonical telling search engines which URL is the main copy of duplicate pages.
+- **hreflang**: An attribute that maps language or country versions of a page to each other.
+- **noindex / nofollow**: Directives telling search engines not to index a page, or not to pass credit through a link.
+- **robots.txt**: A root file telling crawlers, including AI bots, which paths they may fetch.
+- **sitemap.xml**: An XML list of a site's URLs that helps search engines discover and recrawl pages.
+- **llms.txt**: A proposed Markdown file at the site root giving AI models a curated map of key content.
+- **llms-full.txt**: Companion to llms.txt that holds the full text of the key docs in one file for AI ingestion.
+- **Crawl budget**: How many URLs a search engine will crawl on a site in a given time; matters for big sites.
+- **Indexing**: A search engine storing a crawled page so it can appear in results.
+- **IndexNow**: An open protocol to ping Bing, Yandex and others instantly when URLs are added or changed.
+- **301 / 302 redirects**: HTTP redirects: 301 is permanent and passes ranking signals, 302 is temporary.
+- **404 / soft 404**: 404 means page not found; a soft 404 is an empty or error page wrongly returning 200 OK.
+- **Backlinks**: Links from other sites to yours; a core ranking and trust signal.
+- **Anchor text**: The clickable words of a link, which tell search engines what the target page is about.
+- **DA (Domain Authority)**: Moz's 1 to 100 score predicting how well a whole domain can rank; not a Google metric.
+- **DR (Domain Rating)**: Ahrefs' 0 to 100 score of a domain's backlink profile strength; not a Google metric.
+- **PA (Page Authority)**: Moz's 1 to 100 score predicting how well a single page can rank.
+- **E-E-A-T (Experience, Expertise, Authoritativeness, Trust)**: Google's quality-rater framework for judging whether content and its author deserve trust.
+- **YMYL (Your Money or Your Life)**: Topics affecting health, money, safety or legal rights, held to stricter E-E-A-T standards.
+- **Topical authority**: Being seen as a go-to source on a subject by covering it deeply across many linked pages.
+- **Content clusters / pillar pages**: A broad pillar page linked to many focused subtopic pages that link back to it.
+- **Keyword research**: Finding the queries people search, their volume, difficulty and intent, to choose targets.
+- **Search intent**: The goal behind a query: informational, navigational, commercial or transactional.
+- **Long-tail keywords**: Longer, specific, lower-volume queries that are easier to rank for and often convert better.
+- **KD (Keyword Difficulty)**: A tool score estimating how hard it is to reach page one for a keyword.
+- **NAP (Name, Address, Phone)**: A business's core contact details, which must match exactly everywhere for local rankings.
+- **GBP (Google Business Profile)**: Google's free business listing that powers Maps and the local pack.
+- **Citations**: Mentions of a business's NAP on directories and sites; in GEO, also sources an AI answer quotes.
+- **OG tags (Open Graph tags)**: Meta tags (og:title, og:image) controlling how a link previews on social apps and chats.
+- **Twitter/X Cards**: twitter: meta tags that control the link preview card shown on X.
+- **Alt text**: Text describing an image for screen readers and search engines.
+- **GSC (Google Search Console)**: Google's free tool showing a site's queries, clicks, indexing status and errors.
+- **Bing Webmaster Tools**: Microsoft's Search Console equivalent for Bing, which also feeds Copilot and ChatGPT search.
+- **GA4 (Google Analytics 4)**: Google's event-based web and app analytics product.
+- **GTM (Google Tag Manager)**: A container that loads and manages tracking tags and pixels without code deploys.
+
+## 3. Performance / web vitals
+- **CWV (Core Web Vitals)**: Google's three user-experience metrics (LCP, INP, CLS) used as a ranking signal.
+- **LCP (Largest Contentful Paint)**: Time until the largest visible image or text block renders; good is 2.5 s or less.
+- **INP (Interaction to Next Paint)**: Delay between a user's tap or click and the next screen update; good is 200 ms or less.
+- **CLS (Cumulative Layout Shift)**: How much visible content jumps around while loading; good is 0.1 or less.
+- **FCP (First Contentful Paint)**: Time until the first text or image appears on screen.
+- **TTFB (Time To First Byte)**: Time from request until the browser receives the first byte of the response; reflects server and CDN speed.
+- **TBT (Total Blocking Time)**: Lab metric summing main-thread time blocked by long tasks; a stand-in for INP in Lighthouse.
+- **TTI (Time To Interactive)**: Old lab metric for when a page became reliably interactive; dropped from Lighthouse 10.
+- **FID (First Input Delay (deprecated))**: Former Core Web Vital measuring delay on the first interaction; replaced by INP in March 2024.
+- **SI (Speed Index)**: Lab metric for how quickly the visible page fills in during load.
+- **Lighthouse**: Google's open-source auditor scoring performance, accessibility, SEO and best practices.
+- **PSI (PageSpeed Insights)**: Google's web tool and API combining a Lighthouse lab run with real CrUX field data.
+- **CrUX (Chrome UX Report)**: Google's public dataset of real Chrome users' Core Web Vitals per site and URL.
+- **RUM (Real User Monitoring)**: Measuring speed and errors from real visitors' browsers instead of lab tests.
+- **Lazy loading**: Deferring off-screen images, iframes or code until they are about to be needed.
+- **Code splitting**: Breaking a JavaScript bundle into chunks loaded only when a route or feature needs them.
+- **Tree shaking**: A bundler step that removes unused exports so dead code never ships.
+- **Minification**: Stripping whitespace, comments and long names from JS, CSS and HTML to shrink files.
+- **Image optimization (WebP/AVIF)**: Resizing and converting images to modern compressed formats and serving responsive sizes.
+- **Caching**: Storing responses in the browser, CDN or server memory so repeat requests are fast.
+- **Bundle size**: Total JavaScript and CSS shipped to the browser; larger bundles slow load and interaction.
+
+## 4. UX / UI / design
+- **UX (User Experience)**: How it feels to use a product end to end: ease, clarity, speed, trust
+- **UI (User Interface)**: The screens, controls and visuals a person interacts with
+- **CX (Customer Experience)**: The whole relationship a customer has with a business, across product, support, billing and marketing
+- **IA (Information Architecture)**: How content and navigation are organised and labelled so people can find things
+- **HCI (Human-Computer Interaction)**: The research field studying how people use computers; the science behind UX rules
+- **JTBD (Jobs To Be Done)**: Framework: people hire a product to get a job done; design around that job, not demographics
+- **Persona**: A fictional profile of a typical user built from research, used to guide design decisions
+- **User journey map**: A visual timeline of a user's steps, feelings and pain points across a whole experience
+- **User flow**: The step-by-step path a user takes through screens to finish one task
+- **Funnel**: The series of steps users pass through toward a goal, measured by drop-off at each step
+- **Wireframe**: A bare layout sketch showing structure and content placement, no styling
+- **Mockup**: A static, styled picture of what a screen will look like, not clickable
+- **Prototype**: A clickable or working draft of a product used to test ideas before full build
+- **Lo-fi / Hi-fi (Low fidelity / High fidelity)**: Rough quick drafts (lo-fi) versus polished, near-final designs (hi-fi)
+- **Design system**: A shared set of rules, tokens, components and docs that keeps a product consistent
+- **Design tokens**: Named values for colour, spacing, type and radius shared between design and code
+- **Atomic design**: Brad Frost's method of building UI from atoms to molecules, organisms, templates and pages
+- **Component library**: A reusable set of coded UI parts like buttons, inputs and dialogs
+- **CTA (Call To Action)**: The button or link that asks the user to take the main next step, like Sign up
+- **Above the fold**: What shows on screen before any scrolling; where the key message and CTA go
+- **Visual hierarchy**: Using size, weight, colour and position so the most important thing is seen first
+- **F-pattern / Z-pattern**: Common eye-scan paths: F on text-heavy pages, Z on sparse pages; place key items on them
+- **Whitespace (Whitespace (negative space))**: Empty space around elements that groups content, adds calm and improves readability
+- **Grid system**: Columns, gutters and margins that align layout consistently across screens
+- **8pt grid (8-point grid)**: Sizing and spacing everything in multiples of 8 (or 4) pixels for consistent rhythm
+- **Typography scale (Typography scale (type scale))**: A fixed set of font sizes stepping up by a ratio, used for all text
+- **Responsive design**: Layouts that adapt to any screen size using fluid grids and media or container queries
+- **Mobile-first**: Design and code for the smallest screen first, then add for larger screens
+- **Breakpoints**: Screen widths where the layout changes, e.g. phone, tablet and desktop
+- **A11y (Accessibility (a, 11 letters, y))**: Making products usable by people with disabilities: sight, hearing, motor and cognitive
+- **WCAG (Web Content Accessibility Guidelines (levels A / AA / AAA))**: W3C accessibility standard; A is minimum, AA is the usual legal target, AAA is strictest
+- **ARIA (Accessible Rich Internet Applications)**: HTML attributes (role, aria-*) that tell assistive tech what custom widgets are and do
+- **Screen reader**: Software that reads the screen aloud for blind users, e.g. NVDA, VoiceOver, TalkBack
+- **Contrast ratio**: Brightness difference between text and background; WCAG AA needs 4.5:1 for body text
+- **Focus states**: Visible outline showing which element has keyboard focus; never remove it
+- **Touch targets**: Tappable areas big enough for fingers: about 44 to 48 px; WCAG 2.2 minimum 24 px
+- **Empty state**: What a screen shows when there is no data yet; should explain and offer a next step
+- **Skeleton loader**: Grey placeholder shapes shown while content loads, so the layout does not jump
+- **Microcopy**: Small UI text like button labels, hints, errors and tooltips that guide users
+- **Microinteractions**: Small animated responses to an action, like a toggle sliding or a like heart pulsing
+- **Onboarding flow**: The first-run steps that get a new user to their first success quickly
+- **Dark patterns (Dark patterns (deceptive design))**: UI tricks that push users into choices against their interest, e.g. hidden cancel or fake urgency
+- **Heuristic evaluation (Heuristic evaluation (Nielsen's 10 usability heuristics))**: Expert review of a UI against 10 rules like visibility of status and error prevention
+- **Usability testing**: Watching real users try tasks to find where they struggle
+- **Card sorting**: Users group topic cards into categories to inform menus and site structure
+- **Tree testing**: Users find items in a text-only menu tree to test navigation without visual design
+- **Heatmaps**: Colour overlays showing where users click, move or scroll on a page
+- **Session replay**: Recorded playback of real user sessions to see exactly what they did and where it broke
+- **HIG (Apple Human Interface Guidelines)**: Apple's official design rules for iOS, iPadOS, macOS, watchOS and visionOS apps
+- **Material Design (Material Design (Google))**: Google's design system for Android and web, currently Material 3
+- **Dark mode**: A dark colour theme, usually following the OS setting via prefers-color-scheme
+
+## 5. Web & app architecture
+- **PWA (Progressive Web App)**: A website that installs like an app, works offline and can send notifications
+- **SPA (Single Page App)**: One HTML page; JavaScript swaps views without full page reloads
+- **MPA (Multi Page App)**: Classic site where each link loads a new HTML page from the server
+- **SSR (Server-Side Rendering)**: The server builds the HTML for each request, so pages load fast and are SEO-friendly
+- **SSG (Static Site Generation)**: Pages are built to static HTML at build time and served from a CDN
+- **ISR (Incremental Static Regeneration)**: Next.js feature that rebuilds static pages in the background after a set time or on demand
+- **CSR (Client-Side Rendering)**: The browser downloads JavaScript and builds the page itself; slower first load
+- **Hydration**: Client JavaScript attaching interactivity to server-rendered HTML; mismatches cause errors
+- **RSC (React Server Components)**: React components that run only on the server and send no JavaScript to the browser
+- **Edge rendering / Edge functions**: Code that runs on CDN servers near the user for low latency, e.g. Cloudflare Workers
+- **Jamstack (Jamstack (JavaScript, APIs, Markup))**: Architecture of prebuilt static pages on a CDN plus APIs for dynamic parts
+- **Headless CMS (Headless Content Management System)**: A CMS that stores content and serves it by API, leaving the front end free
+- **CMS (Content Management System)**: Software that lets non-developers create and edit site content, e.g. WordPress, Ghost
+- **BaaS (Backend as a Service)**: Hosted backend with auth, database, storage and functions ready-made, e.g. Supabase, Firebase
+- **Native app**: An app built with the platform's own language and SDK: Swift for iOS, Kotlin for Android
+- **Cross-platform app**: One codebase that ships to iOS, Android and often web or desktop
+- **Hybrid app**: A web app wrapped in a native shell (WebView), e.g. Capacitor or Ionic
+- **Flutter**: Google's UI toolkit using Dart to build one app for mobile, web and desktop
+- **React Native**: Meta's framework for building native mobile apps with React and JavaScript or TypeScript
+- **Expo**: Toolkit and services on top of React Native that simplify building, running and shipping apps
+- **EAS (Expo Application Services)**: Expo's cloud for builds, store submissions and OTA updates
+- **OTA updates (Over-The-Air updates)**: Pushing JavaScript and asset fixes to installed apps without a new store release
+- **APK / AAB (Android Package / Android App Bundle)**: APK installs directly on a device; AAB is the bundle format Google Play requires for upload
+- **IPA (iOS App Store Package)**: The packaged iOS app file uploaded to TestFlight and the App Store
+- **TestFlight**: Apple's beta testing service for sending iOS builds to testers before release
+- **Play Console (Google Play Console)**: Google's dashboard to publish, test and manage Android apps on Google Play
+- **App Store Connect**: Apple's portal to manage iOS app listings, builds, TestFlight and releases
+- **Deep link**: A link that opens a specific screen inside an app instead of its home screen
+- **Universal links / App links (Universal links (iOS) / App links (Android))**: Verified https links that open the app if installed, otherwise the website
+- **Push notifications**: Messages sent from a server that appear on a device even when the app is closed
+- **APNs (Apple Push Notification service)**: Apple's service that delivers push notifications to iPhones, iPads and Macs
+- **FCM (Firebase Cloud Messaging)**: Google's free service for sending push messages to Android, iOS and web
+- **Offline-first**: Design where the app works without a connection and syncs when back online
+- **Service worker**: Background browser script that caches files and enables offline use and web push
+- **Web manifest (Web app manifest)**: A JSON file giving a web app its name, icons and colours so it can be installed
+
+## 6. SaaS business & product
+- **SaaS (Software as a Service)**: Software customers rent online by subscription instead of installing and owning it.
+- **PaaS (Platform as a Service)**: Hosted platform that runs your code and manages servers, e.g. Vercel, Render, Heroku.
+- **IaaS (Infrastructure as a Service)**: Rented raw compute, storage and networking (VMs, disks) that you manage yourself, e.g. AWS EC2.
+- **FaaS (Function as a Service)**: Serverless: you deploy single functions that run on demand and bill per call.
+- **MRR (Monthly Recurring Revenue)**: Predictable subscription revenue per month, split into new, expansion, contraction and churned.
+- **ARR (Annual Recurring Revenue)**: MRR times 12; the headline size metric for subscription businesses.
+- **CMRR (Committed Monthly Recurring Revenue)**: MRR plus signed upcoming contracts minus known cancellations; a forward-looking MRR.
+- **Churn (customer / revenue) (Churn (customer churn / revenue churn))**: Share of customers, or of recurring revenue, lost in a period; the key SaaS leak.
+- **NRR / NDR (Net Revenue Retention / Net Dollar Retention)**: Revenue kept from an existing cohort after a year including upsells; above 100% means growth without new customers.
+- **GRR (Gross Revenue Retention)**: Revenue kept from existing customers excluding upsells; capped at 100%, shows pure churn.
+- **CAC (Customer Acquisition Cost)**: Total sales and marketing spend divided by new customers won in the period.
+- **CAC payback period**: Months of gross-margin revenue from a customer needed to earn back their CAC.
+- **LTV / CLV (Lifetime Value / Customer Lifetime Value)**: Total gross profit expected from a customer over their whole subscription life.
+- **LTV:CAC ratio (Lifetime Value to Customer Acquisition Cost ratio)**: How many times a customer repays their acquisition cost; about 3:1 is the usual healthy target.
+- **ARPU (Average Revenue Per User)**: Recurring revenue divided by active users or customers in a period.
+- **ARPA (Average Revenue Per Account)**: Recurring revenue divided by paying accounts; used when one account has many seats.
+- **ACV (Annual Contract Value)**: Average yearly value of a customer contract, excluding one-off fees.
+- **TCV (Total Contract Value)**: Full value of a contract over its whole term including one-off fees.
+- **Rule of 40**: Growth rate plus profit margin should be at least 40% for a healthy SaaS.
+- **MAU / DAU / WAU (Monthly / Daily / Weekly Active Users)**: Unique users who did a meaningful action in the month, day or week.
+- **Stickiness (DAU/MAU) (Stickiness (DAU divided by MAU))**: Share of monthly users who come back daily; shows habit strength.
+- **MVP (Minimum Viable Product)**: Smallest version that tests the core value with real users.
+- **MLP (Minimum Lovable Product)**: Smallest version users enjoy enough to keep using and recommend, not just tolerate.
+- **PMF (Product-Market Fit)**: Point where a clear market wants the product enough to retain and pull in users.
+- **PLG (Product-Led Growth)**: Growth driven by the product itself (self-serve signup, free tier, in-app upgrades).
+- **SLG (Sales-Led Growth)**: Growth driven by a sales team running demos and closing deals, typical for larger contracts.
+- **GTM (Go-To-Market)**: Plan for launching and selling a product: target buyer, pricing, channels and messaging (not Google Tag Manager).
+- **ICP (Ideal Customer Profile)**: Description of the company or person who gets most value and is best to sell to.
+- **TAM / SAM / SOM (Total / Serviceable Available / Serviceable Obtainable Market)**: Market size layers: everyone, those you can serve, and the share you can realistically win.
+- **Freemium**: Free plan forever with paid upgrades for more features or usage.
+- **Free trial**: Full or paid-tier access for a limited time, then pay or lose access.
+- **Reverse trial**: New users get the paid tier free for a period, then drop to the free plan unless they pay.
+- **Seat-based pricing (Seat-based (per-user) pricing)**: Price scales with the number of user licences on an account.
+- **Usage-based pricing (Usage-based (metered) pricing)**: Customer pays for what they consume (API calls, messages, GB) measured each period.
+- **Tiered pricing**: Fixed plans (e.g. Basic, Pro, Business) with rising features and limits.
+- **Proration**: Charging or crediting only the used part of a billing period when a plan changes mid-cycle.
+- **Dunning**: Automated retries and reminder emails to recover failed subscription payments before cancelling.
+- **MoR (Merchant of Record)**: Seller that legally sells to the customer and handles tax/VAT and refunds, e.g. Paddle; PayFast is only a gateway.
+- **Activation**: Moment a new user first completes the key action that shows the product's value.
+- **Aha moment**: Instant a user first feels the product's core value; activation aims to get them there fast.
+- **Time to value (Time to value (TTV))**: How long a new customer takes to get their first real benefit.
+- **Onboarding**: First-run flow and emails that guide new users to activation.
+- **Retention cohort**: Group of users who started in the same period, tracked over time to see who stays.
+- **NPS (Net Promoter Score)**: Percent promoters minus percent detractors from a 0 to 10 would-you-recommend question.
+- **CSAT (Customer Satisfaction Score)**: Share of customers rating an interaction as satisfied, usually 4 or 5 out of 5.
+- **CES (Customer Effort Score)**: How easy customers found a task or support interaction; lower effort predicts loyalty.
+- **B2B / B2C / D2C / B2B2C (Business-to-Business / Business-to-Consumer / Direct-to-Consumer / Business-to-Business-to-Consumer)**: Who the buyer is: companies, consumers, consumers bought direct from the brand, or consumers via a business partner.
+- **Multi-tenant (Multi-tenant architecture)**: One app and database serve many customer organisations with each tenant's data kept isolated.
+- **White-label**: Product rebranded and resold by a partner under their own name and domain.
+- **SLA (Service Level Agreement)**: Contract promise on uptime or response times, with credits or penalties if missed.
+- **SLO (Service Level Objective)**: Internal reliability target, e.g. 99.9% of requests succeed, with an error budget.
+- **SLI (Service Level Indicator)**: The measured number behind an SLO, such as success rate or p95 latency.
+- **SSO (Single Sign-On)**: One login (SAML or OIDC via Google, Microsoft, Okta) gives access to many apps.
+- **RBAC (Role-Based Access Control)**: Permissions granted by role (owner, admin, member) rather than to each user.
+- **OKR (Objectives and Key Results)**: Goal framework: a qualitative objective plus 2 to 5 measurable key results per quarter.
+- **KPI (Key Performance Indicator)**: A chosen number that tracks whether a goal or process is on track.
+- **QBR (Quarterly Business Review)**: Quarterly meeting with a key customer to review results, value delivered and next goals.
+- **CSM (Customer Success Manager)**: Person who keeps customers successful after sale to drive retention and expansion.
+- **CRM (Customer Relationship Management)**: System holding contacts, deals and interactions, e.g. HubSpot, Pipedrive, Twenty.
+- **ERP (Enterprise Resource Planning)**: Integrated system running a company's finance, inventory, purchasing and HR in one place.
+- **POS (Point of Sale)**: Till system where in-person sales are rung up and paid, often synced to stock and accounts.
+- **Roadmap (Product roadmap)**: Shared plan of what will be built and roughly when, ordered by priority.
+- **Changelog**: Dated public list of product changes and fixes per release.
+- **Feature flags**: Switches that turn features on per user or percentage without redeploying; enable gradual rollouts.
+
+## 7. Marketing, ads & analytics
+- **CTR (Click-Through Rate)**: Clicks divided by impressions, as a percentage.
+- **CR / CVR (Conversion Rate)**: Share of visitors or clicks that complete the goal action (signup, purchase).
+- **ROI (Return On Investment)**: Profit from an activity divided by its cost.
+- **ROAS (Return On Ad Spend)**: Revenue attributed to ads divided by ad spend, e.g. 4x.
+- **CPC (Cost Per Click)**: Average amount paid for each ad click.
+- **CPM (Cost Per Mille (1,000 impressions))**: Price paid for every thousand ad views.
+- **CPA (Cost Per Acquisition)**: Ad spend divided by conversions (customers or purchases) won.
+- **CPL (Cost Per Lead)**: Spend divided by leads captured (form fills, signups).
+- **CPI (Cost Per Install)**: Spend divided by app installs from a campaign.
+- **AOV (Average Order Value)**: Revenue divided by number of orders.
+- **PPC (Pay Per Click)**: Ad model where you pay only when someone clicks, e.g. Google Search ads.
+- **PMax (Google Performance Max)**: Google's automated campaign type that serves ads across Search, YouTube, Display, Gmail and Maps.
+- **DPA (Dynamic Product Ads (Meta Advantage+ catalog ads))**: Meta ads auto-built from a product catalogue, showing people items they viewed or may like.
+- **CAPI (Meta Conversions API)**: Server-to-server events sent to Meta so conversions are tracked despite ad blockers and cookie loss.
+- **Pixel (Tracking pixel (e.g. Meta Pixel, TikTok Pixel))**: Browser script that reports page views and conversions to an ad platform.
+- **Lookalike audience**: Ad audience the platform builds of people similar to your customers or a seed list.
+- **Retargeting / Remarketing**: Showing ads to people who already visited your site or app.
+- **UTM parameters (Urchin Tracking Module parameters)**: Tags added to links (utm_source, utm_medium, utm_campaign) so analytics knows where traffic came from.
+- **Attribution (first-touch / last-touch / multi-touch) (Attribution models)**: Rules for crediting a conversion to the first, last or several touchpoints in the journey.
+- **A/B test (A/B test (split test))**: Showing two variants to random users and comparing a metric to pick the winner.
+- **Multivariate test**: Testing several page elements and their combinations at once to find the best mix.
+- **Bounce rate**: Share of sessions that leave after one page or, in GA4, without engagement.
+- **Engagement rate**: Interactions (likes, comments, shares, saves) divided by reach or followers; in GA4, engaged sessions share.
+- **Exit rate**: Share of views of a page that were the last page in the session.
+- **Lead magnet**: Free resource (checklist, template, tool) offered in exchange for an email address.
+- **Landing page**: Single focused page where ad or campaign traffic lands, built around one call to action.
+- **Squeeze page**: Bare landing page whose only goal is capturing an email, usually for a lead magnet.
+- **MQL (Marketing Qualified Lead)**: Lead whose engagement shows enough interest for marketing to pass to sales.
+- **SQL (Sales Qualified Lead)**: Lead that sales has vetted as a real buying opportunity (not the database language).
+- **PQL (Product Qualified Lead)**: User whose in-product behaviour (usage, team invites) signals readiness to buy.
+- **TOFU / MOFU / BOFU (Top / Middle / Bottom of Funnel)**: Funnel stages: awareness content, consideration content, and decision or purchase content.
+- **AIDA (Attention, Interest, Desire, Action)**: Classic copy structure that moves a reader from noticing to acting.
+- **USP (Unique Selling Proposition)**: The one thing that makes your offer different from competitors.
+- **UVP (Unique Value Proposition)**: Clear statement of the specific benefit a customer gets and why it beats alternatives.
+- **UGC (User-Generated Content)**: Photos, videos and reviews made by customers rather than the brand.
+- **KOL / Influencer (Key Opinion Leader / Influencer)**: Person whose audience trusts them, paid or gifted to promote a product.
+- **SMM (Social Media Marketing)**: Growing a brand and sales through organic and paid social posts.
+- **ESP (Email Service Provider)**: Platform that sends and tracks email at scale, e.g. Resend, Mailchimp, Klaviyo.
+- **EDM (Electronic Direct Mail)**: Marketing email blast to a list (term common in Asia and Australia).
+- **Drip campaign**: Pre-written emails sent automatically on a schedule after a trigger like signup.
+- **Nurture sequence**: Series of value-giving messages that warm a lead until they are ready to buy.
+- **Open rate**: Share of delivered emails that are opened; inflated by Apple Mail privacy, so use with care.
+- **Deliverability (Email deliverability)**: Whether emails reach the inbox rather than spam; depends on SPF, DKIM, DMARC, list hygiene and reputation.
+- **BIMI (Brand Indicators for Message Identification)**: DNS standard that shows your verified logo next to emails in Gmail and others; needs DMARC enforcement.
+- **Copywriting**: Writing persuasive words for pages, ads and emails that drive an action.
+- **Social proof**: Reviews, testimonials, logos and user counts that show others trust you.
+- **Hook**: First line or first 1 to 3 seconds of content built to stop the scroll.
+- **Reels / Shorts algorithm basics**: Short-video feeds rank by watch time, rewatches, shares and saves; first seconds decide reach.
+
+## 8. Dev & engineering
+- **API (Application Programming Interface)**: A defined way for one program to ask another for data or actions.
+- **REST (Representational State Transfer)**: API style using URLs as resources and HTTP verbs like GET, POST, PUT, DELETE.
+- **GraphQL**: Query language where the client asks for exactly the fields it needs from one endpoint.
+- **gRPC (gRPC Remote Procedure Calls)**: Fast binary RPC framework using Protocol Buffers, mainly for service-to-service calls.
+- **Webhook**: An HTTP call a service sends to your URL when an event happens.
+- **SDK (Software Development Kit)**: A packaged library and tools for building against a platform or API.
+- **CLI (Command Line Interface)**: A text-based program you run by typing commands in a terminal.
+- **IDE (Integrated Development Environment)**: An editor with built-in build, debug and code-intelligence tools, like VS Code.
+- **Frontend / Backend / Full-stack**: Frontend runs in the browser, backend on the server; full-stack covers both.
+- **ORM (Object-Relational Mapping)**: Library that maps database tables to code objects so you write less raw SQL.
+- **CRUD (Create, Read, Update, Delete)**: The four basic operations on stored data.
+- **DB (Database)**: An organised store of data that apps read and write.
+- **SQL / NoSQL (Structured Query Language / Not Only SQL)**: SQL databases use tables and joins; NoSQL uses documents, key-value or other models.
+- **Postgres (PostgreSQL)**: Popular open-source relational database, used by Supabase and Neon.
+- **RLS (Row Level Security)**: Postgres rules that limit which rows each user can see or change.
+- **Migration**: A versioned script that changes database schema or data in a controlled way.
+- **Index**: A database structure that makes lookups on certain columns much faster.
+- **Cache**: A fast temporary copy of data kept to avoid slow repeat work.
+- **Redis**: In-memory key-value store used for caching, queues, sessions and rate limits.
+- **Queue**: A list of jobs processed in order by background workers.
+- **Cron**: A schedule that runs a job automatically at set times.
+- **CDN (Content Delivery Network)**: Servers worldwide that cache and serve your files close to users.
+- **DNS (Domain Name System)**: The internet phonebook that turns domain names into server addresses.
+- **VPS (Virtual Private Server)**: A rented virtual machine you manage yourself in a data centre.
+- **Serverless**: Code runs on demand on the provider's servers; you never manage machines.
+- **Edge (Edge computing)**: Running code on servers near the user for lower latency.
+- **Container**: A packaged app with everything it needs, running isolated on any host.
+- **Docker**: The most common tool for building and running containers.
+- **K8s (Kubernetes)**: System that runs and scales many containers across a cluster of machines.
+- **IaC (Infrastructure as Code)**: Defining servers and cloud resources in code files, for example Terraform.
+- **CI/CD (Continuous Integration / Delivery / Deployment)**: Automatically build, test and ship code on every change.
+- **Git**: Version control system that tracks every change to code.
+- **PR (Pull Request)**: A proposed code change submitted for review before merging.
+- **Monorepo**: One repository holding many related apps and packages.
+- **Env vars (Environment variables)**: Settings and secrets passed to an app outside its code.
+- **Staging / Production**: Staging is a safe copy for testing; production is the live system users hit.
+- **Blue-green deploy (Blue-green deployment)**: Run two identical environments and switch traffic to the new one at once.
+- **Canary release**: Ship a change to a small share of users first, then widen if healthy.
+- **Rollback**: Reverting to the last working version after a bad release.
+- **QA (Quality Assurance)**: Checking that software works as intended before and after release.
+- **TDD (Test-Driven Development)**: Write a failing test first, then the code that makes it pass.
+- **BDD (Behaviour-Driven Development)**: Tests written as plain-language Given/When/Then scenarios agreed with the business.
+- **Unit test**: A test that checks one small piece of code in isolation.
+- **Integration test**: A test that checks several parts working together, such as code plus database.
+- **E2E test (End-to-End test)**: A test that drives the whole app like a real user, usually in a browser.
+- **UAT (User Acceptance Testing)**: Real users or the client confirm the software meets their needs before sign-off.
+- **Regression test**: Re-running tests to make sure old features still work after a change.
+- **Smoke test**: A quick check that the main paths work right after a build or deploy.
+- **Linting**: Automated checks for code style and likely bugs without running the code.
+- **SemVer (Semantic Versioning)**: Version numbers as MAJOR.MINOR.PATCH, signalling breaking, new and fix changes.
+- **LTS (Long-Term Support)**: A release line that gets security and bug fixes for years.
+- **Tech debt (Technical debt)**: Shortcuts in code that make future changes slower or riskier.
+- **Refactor**: Restructuring code without changing what it does.
+- **Observability**: Being able to see what a running system is doing via logs, metrics and traces.
+- **Logging**: Recording events and errors from a running app for later inspection.
+- **Monitoring**: Watching metrics and health over time and alerting when something breaks.
+- **Tracing (Distributed tracing)**: Following one request across services to see where time is spent.
+- **APM (Application Performance Monitoring)**: Tools that measure app speed, errors and slow transactions in production.
+- **Uptime**: The share of time a service is up and reachable.
+- **Latency**: How long one request takes to get a response.
+- **Throughput**: How many requests or jobs a system handles per second.
+- **Rate limiting**: Capping how many requests a client can make in a time window.
+- **Idempotency**: Repeating the same request has the same effect as doing it once.
+- **Pagination**: Returning large result lists in pages using offsets or cursors.
+- **MTTR (Mean Time To Recovery)**: Average time to restore service after an incident.
+
+## 9. AI / agent terms
+- **AI (Artificial Intelligence)**: Software that performs tasks that normally need human judgement.
+- **ML (Machine Learning)**: Systems that learn patterns from data instead of hand-written rules.
+- **LLM (Large Language Model)**: A model trained on huge text corpora to read and generate language, like Claude.
+- **GenAI (Generative AI)**: AI that creates new text, images, audio or code.
+- **Prompt engineering**: Writing and refining model instructions to get reliable outputs.
+- **System prompt**: Standing instructions that set a model's role and rules for a conversation.
+- **Context window**: The maximum amount of text a model can consider at once.
+- **Tokens**: The word pieces models read and bill by; roughly four characters each.
+- **Temperature**: A setting that controls how random or predictable model output is.
+- **Hallucination**: When a model states something false or invented as if it were fact.
+- **RAG (Retrieval-Augmented Generation)**: Fetching relevant documents and feeding them to the model before it answers.
+- **Embeddings**: Number vectors that capture the meaning of text for similarity comparison.
+- **Vector DB (Vector database)**: A database that stores embeddings and finds the nearest matches fast.
+- **Semantic search**: Search by meaning rather than exact keyword match.
+- **Fine-tuning**: Further training a base model on your own examples to specialise it.
+- **LoRA (Low-Rank Adaptation)**: A cheap fine-tuning method that trains small add-on weights instead of the whole model.
+- **RLHF (Reinforcement Learning from Human Feedback)**: Training a model using human ratings of its answers to shape behaviour.
+- **Agent (AI agent)**: An LLM that plans and takes actions with tools in a loop to reach a goal.
+- **Agentic workflow**: A process where AI agents carry out multi-step work with little human input.
+- **Tool calling / Function calling**: The model requests a named function with arguments, and your code runs it.
+- **MCP (Model Context Protocol)**: Open standard for connecting AI apps to tools and data sources.
+- **A2A (Agent-to-Agent protocol)**: Open protocol letting agents from different vendors discover and talk to each other.
+- **Multi-agent (Multi-agent system)**: Several specialised agents working together on one task.
+- **Orchestration (Agent orchestration)**: Coordinating which agent or step runs when, and passing results between them.
+- **Evals (Evaluations)**: Test suites that measure how well a model or prompt performs on set tasks.
+- **Guardrails**: Checks that block unsafe, off-topic or wrong inputs and outputs of a model.
+- **Prompt caching**: Reusing a processed prompt prefix to cut cost and latency on repeat calls.
+- **Multimodal**: A model that handles several input types such as text, images and audio.
+- **OCR (Optical Character Recognition)**: Turning text in images or scanned documents into machine-readable text.
+- **TTS (Text-to-Speech)**: Converting written text into spoken audio.
+- **STT / ASR (Speech-to-Text / Automatic Speech Recognition)**: Converting spoken audio into written text.
+- **CV (Computer Vision)**: AI that understands images and video, such as detection or segmentation.
+- **Skills (Claude/agent skills) (Agent skills)**: Folders of instructions and scripts an agent loads on demand for a task.
+- **Subagents**: Separate agent instances a main agent spawns to do focused work in parallel.
+- **Memory / Context management**: Deciding what an agent remembers between sessions and keeps in its context window.
+
+## 10a. Security: frameworks, standards & compliance
+- **OWASP (Open Worldwide Application Security Project)**: Nonprofit that publishes free app security standards, Top 10 lists, cheat sheets and testing guides.
+- **OWASP Top 10 (web) (OWASP Top 10 Web Application Security Risks)**: The ten most critical web app risk categories, updated every few years (latest 2025).
+- **OWASP API Security Top 10**: The ten biggest API risks, such as broken object level authorization and excessive data exposure.
+- **OWASP Mobile Top 10**: The ten biggest mobile app risks, such as insecure storage and weak authentication.
+- **OWASP Top 10 for LLM Applications (OWASP Top 10 for Large Language Model Applications)**: The ten biggest risks in LLM apps, such as prompt injection, data leakage and excessive agency.
+- **OWASP ASVS (Application Security Verification Standard)**: Detailed checklist of security requirements to build and verify a web app against, in three levels.
+- **OWASP MASVS / MASTG (Mobile Application Security Verification Standard / Mobile Application Security Testing Guide)**: Mobile app security requirements (MASVS) and the matching hands-on test guide (MASTG).
+- **OWASP SAMM (Software Assurance Maturity Model)**: Model for measuring and improving how mature a team's secure software practices are.
+- **NIST CSF (NIST Cybersecurity Framework)**: US framework organising security work into Govern, Identify, Protect, Detect, Respond and Recover.
+- **NIST SSDF (NIST Secure Software Development Framework (SP 800-218))**: NIST list of secure development practices that software makers are expected to follow.
+- **NIST 800-53 (NIST Special Publication 800-53 Security and Privacy Controls)**: Large US catalogue of security and privacy controls used for audits and government systems.
+- **NIST AI RMF (NIST AI Risk Management Framework)**: NIST guidance for finding and managing risks of AI systems: Govern, Map, Measure, Manage.
+- **CIS Controls (Center for Internet Security Critical Security Controls)**: Prioritised list of 18 practical security controls for organisations of any size.
+- **CIS Benchmarks (Center for Internet Security Benchmarks)**: Step-by-step secure configuration guides for operating systems, clouds and tools.
+- **ISO 27001 (ISO/IEC 27001 Information Security Management)**: International certifiable standard for running an information security management system (ISMS).
+- **ISO 27701 (ISO/IEC 27701 Privacy Information Management)**: Privacy extension to ISO 27001 for managing personal data as controller or processor.
+- **ISO 42001 (ISO/IEC 42001 AI Management System)**: Certifiable standard for governing how an organisation builds and uses AI responsibly.
+- **SOC 2 (Type I / Type II) (System and Organization Controls 2)**: US audit report on a service's security controls; Type I is one point in time, Type II covers months.
+- **PCI DSS (Payment Card Industry Data Security Standard)**: Card industry rules for any system that stores, processes or transmits card data.
+- **GDPR (EU General Data Protection Regulation)**: EU law on handling personal data: lawful basis, consent, data subject rights, breach reporting.
+- **POPIA (Protection of Personal Information Act (South Africa))**: South African privacy law, close to GDPR, enforced by the Information Regulator; needs an Information Officer.
+- **PAIA (Promotion of Access to Information Act (South Africa))**: South African law letting people request records; businesses must publish a PAIA manual.
+- **CCPA / CPRA (California Consumer Privacy Act / California Privacy Rights Act)**: California privacy laws giving consumers rights to know, delete and opt out of data sale or sharing.
+- **HIPAA (Health Insurance Portability and Accountability Act (US))**: US law protecting health information handled by healthcare providers, insurers and their vendors.
+- **EU AI Act (European Union Artificial Intelligence Act)**: EU law that classes AI systems by risk and sets duties for providers and deployers.
+- **Cyber Essentials (Cyber Essentials (UK))**: UK government-backed certification covering five basic technical security controls.
+- **DPA (Data Processing Agreement)**: Contract between a data controller and a processor setting how personal data is handled.
+- **DPIA (Data Protection Impact Assessment)**: Risk assessment required before high-risk processing of personal data.
+- **ROPA (Record of Processing Activities)**: Required register of what personal data you process, why, where it goes and how long you keep it.
+- **PII (Personally Identifiable Information)**: Any data that can identify a person, such as name, ID number, email or phone number.
+- **PHI (Protected Health Information)**: Health data linked to a person, protected under HIPAA.
+- **Data retention**: Rules for how long each type of data is kept and when it is deleted.
+- **Right to erasure (Right to erasure (right to be forgotten))**: A person's right to have their personal data deleted on request, under GDPR and POPIA.
+- **Consent management / cookie banner (Consent management platform / cookie banner)**: Asking for, recording and honouring user consent for cookies and tracking before they run.
+
+## 10b. Security: secure development & testing
+- **SSDLC / SDLC (Secure Software Development Life Cycle)**: Building security into every stage of development: requirements, design, code, test, release, operate.
+- **DevSecOps (Development, Security and Operations)**: Putting automated security checks into the CI/CD pipeline so security moves at delivery speed.
+- **Shift-left (Shift-left security)**: Catching security problems earlier, in design, code and pull requests, not after release.
+- **Threat modeling**: Mapping a system to find what could go wrong, who would attack it and how to stop them.
+- **STRIDE (Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege)**: Microsoft checklist of six threat types used during threat modeling.
+- **DREAD (Damage, Reproducibility, Exploitability, Affected users, Discoverability)**: Older scoring scheme for ranking threats by those five factors; largely replaced by CVSS.
+- **PASTA (Process for Attack Simulation and Threat Analysis)**: Seven-stage, risk-centred threat modeling method that ties threats to business impact.
+- **LINDDUN (Linking, Identifying, Non-repudiation, Detecting, Data disclosure, Unawareness, Non-compliance)**: Privacy threat modeling method, the privacy counterpart to STRIDE.
+- **Attack surface**: All the entry points an attacker could use: endpoints, inputs, ports, dependencies, people.
+- **SAST (Static Application Security Testing)**: Scanning source code for vulnerabilities without running it, e.g. Semgrep or CodeQL.
+- **DAST (Dynamic Application Security Testing)**: Attacking a running app from outside to find vulnerabilities, e.g. OWASP ZAP.
+- **IAST (Interactive Application Security Testing)**: Agent inside the running app watches real requests during tests to spot vulnerabilities.
+- **RASP (Runtime Application Self-Protection)**: Security built into the running app that detects and blocks attacks in production.
+- **SCA (Software Composition Analysis)**: Scanning third-party dependencies for known vulnerabilities and licence issues.
+- **SBOM (Software Bill of Materials)**: Machine-readable list of every component and version in a piece of software (CycloneDX, SPDX).
+- **Secrets scanning**: Finding API keys, passwords and tokens committed to code or history, e.g. gitleaks.
+- **IaC scanning (Infrastructure as Code scanning)**: Checking Terraform, Kubernetes or Docker config files for insecure settings before deploy.
+- **Container scanning (Container image scanning)**: Scanning container images for vulnerable packages and bad configuration.
+- **Fuzzing (Fuzz testing)**: Feeding huge numbers of random or mutated inputs to code to find crashes and bugs.
+- **Code review (Secure code review)**: A person or tool reading changes to catch security bugs before merge.
+- **Pentest (Penetration Testing)**: Authorised simulated attack on a system to find exploitable weaknesses.
+- **VAPT (Vulnerability Assessment and Penetration Testing)**: Combined service: scan for weaknesses broadly, then prove the serious ones by exploiting them.
+- **Red team / Blue team / Purple team**: Attackers (red) versus defenders (blue); purple means both working together to improve detection.
+- **Bug bounty (Bug bounty program)**: Paying outside researchers for valid security bugs they report.
+- **VDP (Vulnerability Disclosure Program)**: Published policy telling researchers how to report security bugs safely, usually without payment.
+- **security.txt (security.txt (RFC 9116))**: File at /.well-known/security.txt telling researchers how to contact you about vulnerabilities.
+- **Responsible disclosure (Responsible (coordinated) disclosure)**: Reporting a vulnerability privately and giving the vendor time to fix it before going public.
+
+## 10c. Security: vulnerability tracking & scoring
+- **CVE (Common Vulnerabilities and Exposures)**: Public ID for one known vulnerability, like CVE-2024-3094.
+- **CWE (Common Weakness Enumeration)**: Catalogue of weakness types, like CWE-79 for cross-site scripting; CVEs map to CWEs.
+- **CVSS (Common Vulnerability Scoring System)**: 0 to 10 severity score for a vulnerability based on how it is exploited and its impact.
+- **EPSS (Exploit Prediction Scoring System)**: Daily probability that a CVE will be exploited in the next 30 days; helps prioritise patching.
+- **CISA KEV (CISA Known Exploited Vulnerabilities catalog)**: US government list of CVEs confirmed as exploited in the wild; patch these first.
+- **NVD (National Vulnerability Database)**: US NIST database that enriches CVEs with CVSS scores, CWEs and affected products.
+- **GHSA (GitHub Security Advisory)**: GitHub's advisory database and IDs (GHSA-xxxx) that power Dependabot alerts.
+- **OSV (Open Source Vulnerabilities)**: Google-run open database and schema of vulnerabilities by package ecosystem; queried by osv-scanner.
+- **Zero-day (Zero-day vulnerability)**: A flaw attackers know about before the vendor has a fix available.
+- **Patch management**: Tracking, testing and applying updates to fix vulnerabilities on a set schedule.
+- **Dependabot / Renovate**: Bots that open pull requests to update vulnerable or outdated dependencies automatically.
+
+## 10d. Security: attacks & vulnerability types
+- **XSS (Cross-Site Scripting (stored / reflected / DOM))**: Attacker script runs in a victim browser via unescaped input; stored, reflected or DOM-based.
+- **CSRF (Cross-Site Request Forgery)**: Tricks a logged-in browser into sending an unwanted state-changing request to your site.
+- **SSRF (Server-Side Request Forgery)**: Makes your server fetch attacker-chosen URLs, often reaching internal services or cloud metadata.
+- **SQLi (SQL Injection)**: Untrusted input changes a SQL query, letting attackers read or modify the database.
+- **NoSQLi (NoSQL Injection)**: Injected operators or JSON change NoSQL queries (e.g. MongoDB $ne) to bypass checks.
+- **Command injection (OS Command Injection)**: Input reaches a shell command, letting attackers run their own OS commands.
+- **RCE (Remote Code Execution)**: Attacker runs arbitrary code on your server or device from afar; the worst-case outcome.
+- **IDOR (Insecure Direct Object Reference)**: Changing an ID in a request returns another user's record because ownership is not checked.
+- **BOLA (Broken Object Level Authorization)**: API version of IDOR: endpoints fail to check the caller owns the requested object.
+- **BFLA (Broken Function Level Authorization)**: Ordinary users can call admin or privileged API functions because role checks are missing.
+- **Mass assignment**: Binding request bodies straight to models lets users set fields like isAdmin or price.
+- **XXE (XML External Entity)**: XML parser resolves external entities, leaking files or making server requests.
+- **LFI / RFI (Local / Remote File Inclusion)**: App includes a file path from input, loading local secrets or remote attacker code.
+- **Path traversal**: ../ sequences in file paths escape the intended folder to read or write other files.
+- **Open redirect**: A redirect parameter sends users to any attacker site, aiding phishing and token theft.
+- **Clickjacking**: Your page is framed invisibly so users click hidden buttons; stopped by frame-ancestors headers.
+- **Prototype pollution**: JavaScript input sets __proto__ keys, changing behaviour of every object in the app.
+- **Deserialization attacks (Insecure deserialization)**: Untrusted serialized data is turned back into objects, often leading to code execution.
+- **Race condition / TOCTOU (Race condition / Time-Of-Check to Time-Of-Use)**: Parallel requests slip between a check and its use, e.g. redeeming a coupon twice.
+- **MITM / AitM (Man / Adversary-in-the-Middle)**: Attacker sits between client and server to read or change traffic, or steal session cookies.
+- **Session hijacking**: Attacker steals or fixes a session token and acts as the logged-in user.
+- **Credential stuffing**: Leaked username/password pairs from other sites are replayed in bulk against your login.
+- **Brute force**: Trying many passwords or codes until one works; countered by rate limits and lockouts.
+- **Password spraying**: Trying a few common passwords across many accounts to dodge per-account lockouts.
+- **Phishing / Spear phishing / Smishing / Vishing (Phishing (email) / Spear phishing (targeted) / Smishing (SMS) / Vishing (voice))**: Fake messages or calls that trick people into giving credentials, money or access.
+- **BEC (Business Email Compromise)**: Fraudster poses as an executive or supplier by email to redirect payments or data.
+- **Social engineering**: Manipulating people, not systems, into breaking security procedures.
+- **DoS / DDoS (Denial of Service / Distributed Denial of Service)**: Flooding or exhausting a service so real users cannot reach it; distributed uses many sources.
+- **Bot attacks / Scraping**: Automated clients abuse signups, checkouts or content; scraping copies data at scale.
+- **Account takeover (ATO)**: Attacker gains control of a real user account via stolen creds, reset flaws or session theft.
+- **Supply chain attack (Software supply chain attack)**: Compromising a dependency, build tool or vendor to reach everyone who uses it.
+- **Typosquatting**: Malicious packages or domains named like popular ones (reqeusts) catch mistyped installs.
+- **Dependency confusion**: A public package with your private package's name gets installed in its place.
+- **Malware / Ransomware**: Malicious software; ransomware encrypts data and demands payment for the key.
+- **APT (Advanced Persistent Threat)**: Well-funded, often state-backed group that quietly stays in a network for a long time.
+- **Prompt injection (direct / indirect)**: Text typed by a user, or hidden in fetched content, overrides an LLM's instructions.
+- **Jailbreaking (Jailbreaking (LLM))**: Prompts crafted to make a model ignore its safety rules and produce banned output.
+- **Data poisoning**: Tampering with training or RAG data so a model learns or retrieves attacker-chosen behaviour.
+- **Model extraction (Model extraction / model stealing)**: Querying a model at scale to copy its behaviour or weights without permission.
+- **Tool / MCP poisoning**: Malicious tool descriptions or MCP servers hide instructions that hijack an AI agent.
+- **Excessive agency (AI agents)**: An AI agent has more tools, permissions or autonomy than needed, so mistakes cause real damage.
+- **Sensitive data leakage via LLM (Sensitive information disclosure via LLM)**: Model reveals secrets, PII or system prompts from its context, training data or tools.
+
+## 10e. Security: identity & access
+- **IAM (Identity & Access Management)**: Systems and policies that control who someone is and what they can access.
+- **AuthN (Authentication)**: Proving who a user or service is (password, passkey, token).
+- **AuthZ (Authorization)**: Deciding what an authenticated identity is allowed to do.
+- **MFA / 2FA (Multi-Factor / Two-Factor Authentication)**: Login needs two or more proof types: something you know, have or are.
+- **TOTP (Time-based One-Time Password)**: Authenticator-app code derived from a shared secret and the current 30-second window.
+- **OTP (One-Time Password)**: A code valid for one login or action, sent by SMS/email or generated by an app.
+- **Passkeys**: Phishing-resistant passwordless login using device-held keys synced across a user's devices.
+- **WebAuthn (Web Authentication API)**: W3C browser API that lets sites register and verify public-key credentials like passkeys.
+- **FIDO2**: FIDO Alliance standard (WebAuthn plus CTAP) for hardware keys and passkeys.
+- **OAuth 2.0**: Delegation protocol letting an app get limited access tokens to an API on a user's behalf.
+- **OAuth 2.1**: Consolidated OAuth draft that mandates PKCE and drops implicit and password grants.
+- **PKCE (Proof Key for Code Exchange)**: Per-login secret that stops stolen authorization codes being redeemed by another app.
+- **OIDC (OpenID Connect)**: Identity layer on OAuth 2.0 that returns an ID token saying who logged in.
+- **SAML (Security Assertion Markup Language)**: XML-based enterprise SSO standard where an identity provider signs login assertions.
+- **SSO (Single Sign-On)**: One login at an identity provider grants access to many apps.
+- **SCIM (System for Cross-domain Identity Management)**: Standard API for auto-creating, updating and removing user accounts from an identity provider.
+- **JWT (JSON Web Token)**: Signed, base64 JSON token carrying claims; must verify signature, algorithm and expiry.
+- **Session cookies (HttpOnly / Secure / SameSite)**: Cookie flags that hide the session from JS, require HTTPS and limit cross-site sending.
+- **Refresh tokens**: Long-lived token swapped for new short-lived access tokens; should rotate and be revocable.
+- **API keys**: Static secret strings identifying a calling app; scope, rotate and never ship to clients.
+- **RBAC (Role-Based Access Control)**: Permissions are grouped into roles (admin, editor) and users get roles.
+- **ABAC (Attribute-Based Access Control)**: Access decided by rules over attributes of user, resource and context (dept, time, owner).
+- **ReBAC (Relationship-Based Access Control)**: Access follows relationships in a graph (member of team that owns doc), Zanzibar style.
+- **PoLP (Principle of Least Privilege)**: Give every user, service and token only the minimum access it needs.
+- **PAM (Privileged Access Management)**: Controls, vaults and monitors admin and root accounts and their sessions.
+- **JIT (Just-In-Time) access (Just-In-Time access)**: Elevated rights are granted only on request for a short time, then removed.
+- **Zero Trust**: Never trust by network location; verify every request explicitly and assume breach.
+- **ZTNA (Zero Trust Network Access)**: Per-app access through an identity-aware broker instead of a network-wide VPN.
+- **RLS (Row Level Security)**: Postgres policies that filter which rows each user can read or write, used heavily by Supabase.
+- **Multi-tenant isolation**: Keeping each customer's data and actions separate in a shared app and database.
+- **Password hashing (bcrypt / Argon2 / scrypt)**: Store passwords with slow, salted, memory-hard hashes; Argon2id is the current first choice.
+
+## 10f. Security: web & network hardening
+- **TLS / SSL (Transport Layer Security / Secure Sockets Layer)**: Encrypts network connections; SSL is the obsolete predecessor, use TLS 1.2+ only.
+- **HTTPS (HTTP Secure)**: HTTP over TLS; required for every page, cookie and API.
+- **mTLS (mutual TLS)**: Both client and server present certificates, so each side proves its identity.
+- **HSTS (HTTP Strict Transport Security)**: Header telling browsers to only ever use HTTPS for your domain, optionally preloaded.
+- **CSP (Content Security Policy)**: Header listing allowed script, style and frame sources; main browser defence against XSS.
+- **CORS (Cross-Origin Resource Sharing)**: Headers that let a server allow specific other origins to read its responses in browsers.
+- **SRI (Subresource Integrity)**: integrity hash on script/link tags so browsers refuse tampered CDN files.
+- **Security headers (X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy)**: Response headers that block framing, MIME sniffing, referrer leaks and unwanted browser features.
+- **WAF (Web Application Firewall)**: Filters HTTP traffic against attack patterns and custom rules before it reaches your app.
+- **Rate limiting**: Caps how many requests a client can make per time window to stop abuse.
+- **CAPTCHA / Turnstile / Bot protection (CAPTCHA / Cloudflare Turnstile / Bot protection)**: Challenges or invisible checks that tell humans from bots on forms and logins.
+- **DNSSEC (DNS Security Extensions)**: Signs DNS records so resolvers can detect forged answers.
+- **SPF (Sender Policy Framework)**: DNS record listing which servers may send email for your domain.
+- **DKIM (DomainKeys Identified Mail)**: Cryptographic signature on outgoing mail, verified via a DNS public key.
+- **DMARC (Domain-based Message Authentication, Reporting & Conformance)**: DNS policy telling receivers what to do when SPF/DKIM fail, plus reports.
+- **MTA-STS (Mail Transfer Agent Strict Transport Security)**: Policy forcing other mail servers to deliver to you only over valid TLS.
+- **VPN (Virtual Private Network)**: Encrypted tunnel connecting a device or site into a private network.
+- **Firewall**: Allows or blocks network traffic by rules on address, port and protocol.
+- **IDS / IPS (Intrusion Detection / Prevention System)**: Watches traffic for attack signatures; IDS alerts, IPS also blocks.
+- **DMZ (Demilitarized Zone)**: Network segment holding public-facing servers, isolated from the internal network.
+- **Network segmentation**: Splitting a network into zones so a breach in one cannot spread freely.
+- **Input validation**: Check type, length, format and range of all untrusted input at the trust boundary.
+- **Output encoding**: Escape data for the context it is written into (HTML, JS, URL, SQL) to stop injection.
+- **Parameterized queries**: Send SQL and values separately so input can never change the query structure.
+- **Secure file upload**: Validate type and size, rename, scan and store uploads outside the web root.
+
+## 10g. Security: crypto & secrets
+- **Encryption at rest / in transit**: Encrypt stored data (disks, DB, backups) and data moving over networks (TLS).
+- **E2EE (End-to-End Encryption)**: Only the communicating users hold keys; the server cannot read the content.
+- **AES (Advanced Encryption Standard)**: Standard symmetric cipher; use AES-256-GCM for authenticated encryption.
+- **RSA (Rivest-Shamir-Adleman)**: Older public-key algorithm for encryption and signatures; needs 2048+ bit keys.
+- **ECC (Elliptic Curve Cryptography)**: Public-key crypto with smaller, faster keys than RSA (Ed25519, P-256).
+- **SHA-256 (Secure Hash Algorithm 256-bit)**: Standard hash for integrity checks and signatures; not for storing passwords.
+- **HMAC (Hash-based Message Authentication Code)**: Keyed hash proving a message came from someone with the secret, e.g. webhook signatures.
+- **PKI (Public Key Infrastructure)**: The CAs, certificates and processes that bind public keys to identities.
+- **CA (Certificate Authority)**: Trusted party that signs certificates, like Let's Encrypt for TLS.
+- **KMS (Key Management Service)**: Cloud service that creates, stores and uses encryption keys without exposing them.
+- **HSM (Hardware Security Module)**: Tamper-resistant hardware that holds keys and performs crypto inside the device.
+- **Key rotation**: Regularly replacing keys and secrets so a leak has limited lifetime.
+- **Secrets manager / Vault (Secrets manager / HashiCorp Vault)**: Central store that hands secrets to apps at runtime instead of hardcoding them.
+- **Salting**: Adding a unique random value to each password before hashing to defeat precomputed tables.
+- **Signing (code signing, commit signing, Sigstore)**: Digital signatures proving who built code or commits and that it was not altered.
+- **Post-quantum crypto (PQC) (Post-quantum cryptography)**: New algorithms (ML-KEM, ML-DSA) designed to resist future quantum computers.
+
+## 10h. Security: detection, response & operations
+- **SOC (Security Operations Centre)**: Team and tooling that monitors, triages and responds to security alerts around the clock.
+- **SIEM (Security Information & Event Management)**: Collects and correlates logs from many systems to raise security alerts.
+- **SOAR (Security Orchestration, Automation & Response)**: Playbooks that automatically enrich and respond to alerts across tools.
+- **EDR (Endpoint Detection & Response)**: Agent on laptops and servers that records activity and blocks or isolates threats.
+- **XDR (Extended Detection & Response)**: EDR widened to correlate endpoint, email, identity and cloud signals in one place.
+- **MDR (Managed Detection & Response)**: An outsourced team runs detection and response for you, usually on EDR/XDR tools.
+- **NDR (Network Detection & Response)**: Analyses network traffic for threats and lateral movement.
+- **DLP (Data Loss Prevention)**: Detects and blocks sensitive data leaving via email, uploads or devices.
+- **UEBA (User & Entity Behaviour Analytics)**: Baselines normal behaviour and flags anomalies like odd login times or data pulls.
+- **IOC (Indicator of Compromise)**: Evidence a breach happened: bad IPs, hashes, domains, odd files.
+- **IOA (Indicator of Attack)**: Behaviour showing an attack in progress, regardless of the specific tool used.
+- **TTPs (Tactics, Techniques & Procedures)**: How an attacker operates, described at goal, method and step level.
+- **MITRE ATT&CK**: Public knowledge base of adversary tactics and techniques used to map detections.
+- **MITRE ATLAS (MITRE ATLAS (Adversarial Threat Landscape for AI Systems))**: ATT&CK-style knowledge base of attacks against AI and ML systems.
+- **CTI (Cyber Threat Intelligence)**: Collected knowledge about attackers, campaigns and indicators used to guide defence.
+- **OSINT (Open Source Intelligence)**: Intelligence gathered from public sources: DNS, social media, code, records.
+- **Threat hunting**: Proactively searching logs and systems for attackers that alerts missed.
+- **IR (Incident Response)**: Process of detecting, containing, eradicating and recovering from a security incident.
+- **IRP (Incident Response Plan)**: Written playbook of roles, contacts and steps to follow when an incident happens.
+- **Forensics (Digital forensics)**: Collecting and analysing evidence after an incident without tampering with it.
+- **Audit logs**: Tamper-resistant record of who did what and when, for investigation and compliance.
+- **MTTD (Mean Time To Detect)**: Average time between an incident starting and the team noticing it.
+- **MTTR (Mean Time To Respond / Recover)**: Average time to contain or recover once an incident is detected.
+- **BCP (Business Continuity Plan)**: How the business keeps critical operations running during and after a disruption.
+- **DR (Disaster Recovery)**: Restoring IT systems and data after a major outage or loss.
+- **RTO (Recovery Time Objective)**: Maximum acceptable downtime before a system must be back.
+- **RPO (Recovery Point Objective)**: Maximum acceptable data loss, measured as time since the last good backup.
+- **3-2-1 backups (3-2-1 backup rule)**: Three copies of data, on two media types, with one copy off-site.
+- **Immutable backups**: Backups that cannot be changed or deleted for a set period, so ransomware cannot wipe them.
+
+## 10i. Security: cloud, supply chain & mobile
+- **CSPM (Cloud Security Posture Management)**: Continuously scans cloud accounts for misconfigurations against best practice.
+- **CNAPP (Cloud-Native Application Protection Platform)**: One platform combining CSPM, CWPP and more across code to cloud.
+- **CWPP (Cloud Workload Protection Platform)**: Protects running workloads (VMs, containers, serverless) from threats.
+- **CASB (Cloud Access Security Broker)**: Sits between users and SaaS apps to enforce policies and spot shadow IT.
+- **SASE (Secure Access Service Edge)**: Networking plus security (ZTNA, SWG, CASB, firewall) delivered from the cloud edge.
+- **SSPM (SaaS Security Posture Management)**: Checks SaaS apps (M365, Google, Slack) for risky settings.
+- **Shared responsibility model**: Cloud provider secures the platform; the customer secures their data, config and access.
+- **SLSA (Supply-chain Levels for Software Artifacts)**: Framework of levels for build integrity and provenance of software artifacts.
+- **Sigstore / Cosign**: Free keyless signing and transparency log for containers and packages; Cosign is its CLI.
+- **Pinned dependencies / lockfiles**: Lock exact dependency versions and hashes so builds cannot silently pull new code.
+- **GitHub Actions hardening (pinned SHAs, least-privilege GITHUB_TOKEN, OIDC)**: Pin actions to commit SHAs, minimise token permissions, use OIDC instead of stored cloud keys.
+- **Mobile: Certificate pinning**: App only trusts specific certificates or keys for its API, blocking interception proxies.
+- **Root / jailbreak detection**: App checks whether the device is rooted or jailbroken and limits features if so.
+- **Code obfuscation**: Making shipped code hard to read or reverse engineer (R8/ProGuard, JS obfuscators).
+- **Secure storage (Keychain / Keystore) (Secure storage (iOS Keychain / Android Keystore))**: Keep tokens and keys in OS-backed secure stores, never plain prefs or AsyncStorage.
+- **App attestation (Play Integrity / App Attest) (App attestation (Google Play Integrity / Apple App Attest))**: Server verifies requests come from your genuine, unmodified app on a real device.

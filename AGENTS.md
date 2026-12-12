@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 514 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 523 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
@@ -39,7 +39,7 @@ Then the tools, by stage (folders are under `10 Marketing & Growth` unless noted
 | Email, SMS, follow-up | `knadh/listmonk`, `mautic/mautic`, `novuhq/novu`, `klaviyo/klaviyo-api-node`, Twilio and WhatsApp in `11 Business Integrations` | marketingskills `emails`, `sms` |
 | CRM and sales | `twentyhq/twenty`, `pipedrive/client-nodejs` | marketingskills `sales-enablement`, `revops` |
 | Store | `medusajs/medusa`, WooCommerce and Shopify in `11 Business Integrations` | |
-| Measuring what sells | `googleanalytics/google-analytics-mcp`, `PostHog/posthog` (funnels, session replay), `microsoft/clarity-mcp-server`, `plausible/analytics`, `umami-software/umami`, `dubinc/dub.link` (link attribution) | `google/meridian` (which channel actually drives sales), claude-ads `ads-attribution` |
+| Measuring what sells | `googleanalytics/google-analytics-mcp`, `PostHog/posthog.com` (PostHog docs: funnels, session replay), `microsoft/clarity-mcp-server`, `umami-software/umami`, `dubinc/dub.link` (link attribution) | `google/meridian` (which channel actually drives sales), claude-ads `ads-attribution` |
 
 Rules: never change budgets, bids or campaign status, send messages to customers, or launch anything without the user's OK in that conversation; read and report first. Prefer official MCPs and SDKs over community ones, and skip tools that route an ad account through a third-party paid service. Always check tracking (conversions firing, attribution) before judging results.
 

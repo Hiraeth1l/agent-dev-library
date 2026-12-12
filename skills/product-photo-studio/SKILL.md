@@ -12,12 +12,12 @@ The product must stay the real product: same shape, label text, logo, colours an
 
 ## Pipeline (pick the steps the photo needs)
 1. **Assess**: lighting, blur, reflections, clutter, resolution. If the photo is too blurry or too small, say so: no tool fixes a missing label.
-2. **Cut out** the product: BiRefNet (`09 Popular Stacks/Local AI & Media/ZhengPeng7 - BiRefNet`), rembg, transparent-background or DIS. Remove the backdrop and any mirror reflection under the product; keep everything else in frame (swirls, swatches, printed logos). A defect is surviving background or eaten product (white items lost on white, comb teeth merged, bristles smoothed).
-3. **Clean**: remove dust, stickers or price tags with LaMa or IOPaint (mask only the blemish).
+2. **Cut out** the product: rembg (`14 Product Images/Background Removal/danielgatis - rembg`; pick its BiRefNet model for fine edges). Remove the backdrop and any mirror reflection under the product; keep everything else in frame (swirls, swatches, printed logos). A defect is surviving background or eaten product (white items lost on white, comb teeth merged, bristles smoothed).
+3. **Clean**: remove dust, stickers or price tags with IOPaint (it includes the LaMa model) (mask only the blemish).
 4. **Place**: either pure white (#FFFFFF) for marketplaces, or a generated scene. For scenes, send the cutout to gpt-image or Gemini as an edit with "keep the product exactly as provided", or relight with IC-Light so the product's lighting matches the new background. For many products in one look, use a ComfyUI workflow so every image gets the same light and angle.
 5. **Shadow**: a soft contact shadow under the product (libcom shadow generation, IC-Light, or a drawn shadow layer). Floating products look fake.
-6. **Upscale** only if needed: Real-ESRGAN or Upscayl (Upscayl uses Vulkan, so it runs on AMD GPUs). Check that text stayed sharp and wasn't invented.
-7. **Export** with sharp or squoosh: square canvas, product filling about 85% of the frame, sRGB, 2048 x 2048 for Shopify-style stores (at least 1600 px on the long side so zoom works), WebP or AVIF for the site plus a JPEG fallback, white background for marketplace main images.
+6. **Upscale** only if needed: Upscayl (runs the Real-ESRGAN models on Vulkan, so it works on AMD GPUs). Check that text stayed sharp and wasn't invented.
+7. **Export** with sharp: square canvas, product filling about 85% of the frame, sRGB, 2048 x 2048 for Shopify-style stores (at least 1600 px on the long side so zoom works), WebP or AVIF for the site plus a JPEG fallback, white background for marketplace main images.
 
 ## Prompts for ChatGPT image gen / gpt-image / Gemini
 Always attach the cutout or original photo and say what must not change:

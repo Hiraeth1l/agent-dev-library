@@ -1,6 +1,6 @@
 # Dev, marketing and security: terms map
 
-619 terms. Fully covered 555 (90%), partly covered 57, not covered 7. Library paths are relative to `E:\Software Dev Libraries` unless they start with a drive letter. Gap: `no` = covered, `partial` = only loosely covered, `yes` = nothing yet. Candidate repos are proposals waiting for Jacques; nothing marked WARNING is added without his OK. Generated 2026-12-12.
+619 terms. Fully covered 555 (90%), partly covered 57, not covered 7. Library paths are relative to `E:\Software Dev Libraries` unless they start with a drive letter. Gap: `no` = covered, `partial` = only loosely covered, `yes` = nothing yet. Candidate repos are proposals waiting for maintainer review; nothing marked WARNING is added without approval. Generated 2026-12-12.
 
 ## 1. Search & discovery
 

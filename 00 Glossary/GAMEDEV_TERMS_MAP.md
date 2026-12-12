@@ -1,6 +1,6 @@
 # Game dev: terms map
 
-672 terms. Fully covered 544 (81%), partly covered 118, not covered 10. Library paths are relative to `E:\Software Dev Libraries` unless they start with a drive letter. Gap: `no` = covered, `partial` = only loosely covered, `yes` = nothing yet. Candidate repos are proposals waiting for Jacques; nothing marked WARNING is added without his OK. Generated 2026-12-12.
+672 terms. Fully covered 544 (81%), partly covered 118, not covered 10. Library paths are relative to `E:\Software Dev Libraries` unless they start with a drive letter. Gap: `no` = covered, `partial` = only loosely covered, `yes` = nothing yet. Candidate repos are proposals waiting for maintainer review; nothing marked WARNING is added without approval. Generated 2026-12-12.
 
 ## 1. Engines & tools
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | Game engine | Software a game is built in: physics, graphics, input, sound. | `07 Games/Learning & Design/dawdle-deer - awesome-learn-gamedev`<br>`07 Games/Agent Skills & Lists/ellisonleao - magictools`<br>`07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/router` | `game-dev-studio`, `game-engine-coding`, `game-dev-tool-catalog` | no | - |
 | UE | Unreal Engine: high-end 3D engine using C++ and Blueprints. | `07 Games/Unreal/insthync - awesome-unreal`<br>`07 Games/Unreal/tomlooman - ActionRoguelike`<br>`07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay` | `unreal-cpp-game`, `game-engine-coding` | no | - |
-| UE5 | Unreal Engine 5, the current major version (Sold As Haunted runs on 5.6). | `07 Games/Unreal/insthync - awesome-unreal`<br>`07 Games/Unreal/tomlooman - ActionRoguelike`<br>`07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay` | `unreal-cpp-game`, `game-engine-coding` | no | - |
+| UE5 | Unreal Engine 5, the current major version. | `07 Games/Unreal/insthync - awesome-unreal`<br>`07 Games/Unreal/tomlooman - ActionRoguelike`<br>`07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay` | `unreal-cpp-game`, `game-engine-coding` | no | - |
 | Blueprints | Unreal's visual drag-and-connect scripting. | `07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/skills/unreal/unreal-blueprints`<br>`07 Games/Unreal/insthync - awesome-unreal`<br>`07 Games/Unreal/Allar - ue5-style-guide` | `unreal-cpp-game`, `game-engine-coding` | no | - |
 | Unity | Popular 2D/3D engine scripted in C#. | `07 Games/Unity/Unity-Technologies - UnityCsReference`<br>`07 Games/Agent Skills & Lists/gamedev-skills - awesome-gamedev-agent-skills/skills/unity/unity-csharp-scripting`<br>`07 Games/Agent Skills & Lists/CoplayDev - unity-mcp` | `game-dev-studio`, `game-engine-coding` | no | - |
 | Godot | Free open-source engine using GDScript or C#. | `07 Games/Godot/godotengine - godot-docs`<br>`07 Games/Godot/godotengine - godot-demo-projects`<br>`07 Games/Agent Skills & Lists/Coding-Solo - godot-mcp` | `game-dev-studio`, `game-engine-coding` | no | - |

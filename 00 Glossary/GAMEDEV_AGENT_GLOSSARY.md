@@ -5,7 +5,7 @@ One line per term. When a task uses one of these words, read it with this meanin
 ## 1. Engines & tools
 - **Game engine**: Software a game is built in: physics, graphics, input, sound.
 - **UE**: Unreal Engine: high-end 3D engine using C++ and Blueprints.
-- **UE5**: Unreal Engine 5, the current major version (Sold As Haunted runs on 5.6).
+- **UE5**: Unreal Engine 5, the current major version.
 - **Blueprints**: Unreal's visual drag-and-connect scripting.
 - **Unity**: Popular 2D/3D engine scripted in C#.
 - **Godot**: Free open-source engine using GDScript or C#.

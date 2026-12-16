@@ -10,7 +10,7 @@ The repos themselves stay on GitHub. This repo has an index your agent can searc
 git clone https://github.com/Hiraeth1l/agent-dev-library.git
 ```
 
-That's about 1 MB. You don't download the 531 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). You need Python 3.12+ and git.
+That's about 1 MB. You don't download the 531 repos up front: your agent searches the index and fetches only what a task needs, either by reading files on GitHub or by downloading a single repo (`python tools/library.py restore --filter "owner/repo"`). If you want whole folders offline anyway, `restore --filter "Business Integrations"` grabs a folder and plain `restore` grabs everything (about 50 GB). After a big restore, `python tools/library.py dedupe` hides the identical copies of files that several repos share (about 9% of files) and records where the kept copy is in `data/duplicates.json`. You need Python 3.12+ and git.
 
 Then paste this at the start of a task, with `<folder>` set to where you cloned it:
 

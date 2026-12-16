@@ -23,9 +23,9 @@
    "status": "active"
   },
   "local": {
-   "files": 4994,
-   "mb": 66,
-   "skills": 1092
+   "files": 4664,
+   "mb": 62,
+   "skills": 947
   }
  },
  {
@@ -52,9 +52,9 @@
    "status": "active"
   },
   "local": {
-   "files": 5744,
-   "mb": 37,
-   "skills": 502
+   "files": 5393,
+   "mb": 35,
+   "skills": 474
   }
  },
  {
@@ -74,8 +74,8 @@
    "status": "active"
   },
   "local": {
-   "files": 726,
-   "mb": 247,
+   "files": 709,
+   "mb": 244,
    "skills": 4
   }
  },
@@ -100,9 +100,9 @@
    "status": "active"
   },
   "local": {
-   "files": 974,
-   "mb": 21,
-   "skills": 62
+   "files": 954,
+   "mb": 20,
+   "skills": 60
   }
  },
  {
@@ -121,7 +121,7 @@
    "status": "active"
   },
   "local": {
-   "files": 51,
+   "files": 49,
    "mb": 1,
    "skills": 0
   }
@@ -144,8 +144,8 @@
    "status": "active"
   },
   "local": {
-   "files": 469,
-   "mb": 13,
+   "files": 368,
+   "mb": 11,
    "skills": 20
   }
  },
@@ -172,7 +172,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1559,
+   "files": 1262,
    "mb": 80,
    "skills": 0
   }
@@ -201,9 +201,9 @@
    "status": "active"
   },
   "local": {
-   "files": 10647,
-   "mb": 169,
-   "skills": 934
+   "files": 9463,
+   "mb": 134,
+   "skills": 912
   }
  },
  {
@@ -230,9 +230,9 @@
    "status": "active"
   },
   "local": {
-   "files": 4455,
-   "mb": 160,
-   "skills": 495
+   "files": 4405,
+   "mb": 154,
+   "skills": 494
   }
  },
  {
@@ -286,8 +286,8 @@
    "status": "active"
   },
   "local": {
-   "files": 10367,
-   "mb": 543,
+   "files": 10116,
+   "mb": 517,
    "skills": 336
   }
  },
@@ -308,7 +308,7 @@
    "status": "active"
   },
   "local": {
-   "files": 495,
+   "files": 490,
    "mb": 7,
    "skills": 11
   }
@@ -415,7 +415,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2158,
+   "files": 2044,
    "mb": 84,
    "skills": 17
   }
@@ -441,7 +441,7 @@
    "status": "active"
   },
   "local": {
-   "files": 61,
+   "files": 24,
    "mb": 0,
    "skills": 2
   }
@@ -465,7 +465,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1663,
+   "files": 1564,
    "mb": 10,
    "skills": 100
   }
@@ -486,7 +486,7 @@
    "status": "active"
   },
   "local": {
-   "files": 445,
+   "files": 366,
    "mb": 8,
    "skills": 9
   }
@@ -515,7 +515,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1245,
+   "files": 1231,
    "mb": 9,
    "skills": 186
   }
@@ -543,7 +543,7 @@
    "status": "active"
   },
   "local": {
-   "files": 241,
+   "files": 237,
    "mb": 3,
    "skills": 1
   }
@@ -613,7 +613,7 @@
    "status": "active"
   },
   "local": {
-   "files": 449,
+   "files": 448,
    "mb": 11,
    "skills": 8
   }
@@ -634,7 +634,7 @@
    "status": "active"
   },
   "local": {
-   "files": 201,
+   "files": 197,
    "mb": 1,
    "skills": 24
   }
@@ -655,7 +655,7 @@
    "status": "active"
   },
   "local": {
-   "files": 636,
+   "files": 634,
    "mb": 4,
    "skills": 2
   }
@@ -732,8 +732,8 @@
    "status": "active"
   },
   "local": {
-   "files": 4093,
-   "mb": 23,
+   "files": 3191,
+   "mb": 20,
    "skills": 99
   }
  },
@@ -754,7 +754,7 @@
    "status": "active"
   },
   "local": {
-   "files": 207,
+   "files": 190,
    "mb": 5,
    "skills": 25
   }
@@ -775,9 +775,9 @@
    "status": "active"
   },
   "local": {
-   "files": 141,
+   "files": 103,
    "mb": 2,
-   "skills": 20
+   "skills": 18
   }
  },
  {
@@ -796,7 +796,7 @@
    "status": "active"
   },
   "local": {
-   "files": 132,
+   "files": 131,
    "mb": 1,
    "skills": 15
   }
@@ -824,7 +824,7 @@
    "status": "active"
   },
   "local": {
-   "files": 327,
+   "files": 323,
    "mb": 1,
    "skills": 289
   }
@@ -847,9 +847,9 @@
    "status": "active"
   },
   "local": {
-   "files": 173,
+   "files": 172,
    "mb": 1,
-   "skills": 32
+   "skills": 31
   }
  },
  {
@@ -872,7 +872,7 @@
    "status": "active"
   },
   "local": {
-   "files": 764,
+   "files": 762,
    "mb": 8,
    "skills": 18
   }
@@ -897,9 +897,9 @@
    "status": "active"
   },
   "local": {
-   "files": 1807,
-   "mb": 18,
-   "skills": 246
+   "files": 1775,
+   "mb": 17,
+   "skills": 239
   }
  },
  {
@@ -922,7 +922,7 @@
    "status": "active"
   },
   "local": {
-   "files": 20,
+   "files": 19,
    "mb": 0,
    "skills": 5
   }
@@ -964,7 +964,7 @@
    "status": "active"
   },
   "local": {
-   "files": 110,
+   "files": 108,
    "mb": 1,
    "skills": 16
   }
@@ -985,7 +985,7 @@
    "status": "active"
   },
   "local": {
-   "files": 273,
+   "files": 270,
    "mb": 3,
    "skills": 2
   }
@@ -1029,7 +1029,7 @@
    "status": "active"
   },
   "local": {
-   "files": 167,
+   "files": 165,
    "mb": 1,
    "skills": 28
   }
@@ -1116,7 +1116,7 @@
    "status": "active"
   },
   "local": {
-   "files": 45,
+   "files": 37,
    "mb": 0,
    "skills": 0
   }
@@ -1145,9 +1145,9 @@
    "status": "active"
   },
   "local": {
-   "files": 2893,
-   "mb": 38,
-   "skills": 216
+   "files": 2673,
+   "mb": 34,
+   "skills": 215
   }
  },
  {
@@ -1166,9 +1166,9 @@
    "status": "active"
   },
   "local": {
-   "files": 420,
-   "mb": 3,
-   "skills": 30
+   "files": 271,
+   "mb": 2,
+   "skills": 9
   }
  },
  {
@@ -1194,8 +1194,8 @@
    "status": "active"
   },
   "local": {
-   "files": 626,
-   "mb": 14,
+   "files": 637,
+   "mb": 15,
    "skills": 34
   }
  },
@@ -1215,9 +1215,9 @@
    "status": "active"
   },
   "local": {
-   "files": 783,
-   "mb": 5,
-   "skills": 44
+   "files": 384,
+   "mb": 3,
+   "skills": 40
   }
  },
  {
@@ -1237,7 +1237,7 @@
    "status": "active"
   },
   "local": {
-   "files": 100,
+   "files": 97,
    "mb": 1,
    "skills": 13
   }
@@ -1279,8 +1279,8 @@
    "status": "active"
   },
   "local": {
-   "files": 264,
-   "mb": 1,
+   "files": 125,
+   "mb": 0,
    "skills": 14
   }
  },
@@ -1300,9 +1300,9 @@
    "status": "active"
   },
   "local": {
-   "files": 83,
-   "mb": 1,
-   "skills": 5
+   "files": 72,
+   "mb": 0,
+   "skills": 4
   }
  },
  {
@@ -1322,9 +1322,9 @@
    "status": "active"
   },
   "local": {
-   "files": 25197,
-   "mb": 530,
-   "skills": 30
+   "files": 11262,
+   "mb": 298,
+   "skills": 27
   }
  },
  {
@@ -1351,9 +1351,9 @@
    "status": "active"
   },
   "local": {
-   "files": 363,
-   "mb": 4,
-   "skills": 77
+   "files": 107,
+   "mb": 1,
+   "skills": 11
   }
  },
  {
@@ -1372,9 +1372,9 @@
    "status": "active"
   },
   "local": {
-   "files": 250,
+   "files": 198,
    "mb": 1,
-   "skills": 13
+   "skills": 5
   }
  },
  {
@@ -1400,9 +1400,9 @@
    "status": "active"
   },
   "local": {
-   "files": 295,
-   "mb": 2,
-   "skills": 29
+   "files": 138,
+   "mb": 1,
+   "skills": 15
   }
  },
  {
@@ -1423,7 +1423,7 @@
   "local": {
    "files": 242,
    "mb": 2,
-   "skills": 5
+   "skills": 4
   },
   "warning": "the skills CLI (npx skills / find-skills) installs third-party skills from anywhere: vet each skill before installing"
  },
@@ -1446,8 +1446,8 @@
    "status": "active"
   },
   "local": {
-   "files": 142,
-   "mb": 2,
+   "files": 138,
+   "mb": 1,
    "skills": 0
   }
  },
@@ -1467,7 +1467,7 @@
    "status": "active"
   },
   "local": {
-   "files": 62,
+   "files": 61,
    "mb": 1,
    "skills": 0
   }
@@ -1551,7 +1551,7 @@
    "status": "active"
   },
   "local": {
-   "files": 575,
+   "files": 558,
    "mb": 9,
    "skills": 0
   }
@@ -1572,8 +1572,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1111,
-   "mb": 18,
+   "files": 1049,
+   "mb": 17,
    "skills": 2
   }
  },
@@ -1600,9 +1600,9 @@
    "status": "active"
   },
   "local": {
-   "files": 254,
+   "files": 246,
    "mb": 2,
-   "skills": 2
+   "skills": 1
   }
  },
  {
@@ -1653,8 +1653,8 @@
    "status": "active"
   },
   "local": {
-   "files": 795,
-   "mb": 21,
+   "files": 701,
+   "mb": 12,
    "skills": 0
   }
  },
@@ -1674,8 +1674,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2887,
-   "mb": 29,
+   "files": 1194,
+   "mb": 23,
    "skills": 0
   }
  },
@@ -1702,7 +1702,7 @@
    "status": "active"
   },
   "local": {
-   "files": 384,
+   "files": 383,
    "mb": 2,
    "skills": 0
   }
@@ -1730,7 +1730,7 @@
    "status": "active"
   },
   "local": {
-   "files": 367,
+   "files": 361,
    "mb": 8,
    "skills": 0
   }
@@ -1758,7 +1758,7 @@
    "status": "active"
   },
   "local": {
-   "files": 118,
+   "files": 117,
    "mb": 2,
    "skills": 0
   }
@@ -1784,7 +1784,7 @@
    "status": "active"
   },
   "local": {
-   "files": 55,
+   "files": 52,
    "mb": 0,
    "skills": 0
   }
@@ -1812,7 +1812,7 @@
    "status": "active"
   },
   "local": {
-   "files": 544,
+   "files": 527,
    "mb": 3,
    "skills": 0
   }
@@ -1840,8 +1840,8 @@
    "status": "active"
   },
   "local": {
-   "files": 704,
-   "mb": 99,
+   "files": 619,
+   "mb": 88,
    "skills": 3
   }
  },
@@ -1868,8 +1868,8 @@
    "status": "active"
   },
   "local": {
-   "files": 535,
-   "mb": 3,
+   "files": 314,
+   "mb": 2,
    "skills": 0
   }
  },
@@ -1896,7 +1896,7 @@
    "status": "active"
   },
   "local": {
-   "files": 287,
+   "files": 283,
    "mb": 11,
    "skills": 0
   }
@@ -1924,9 +1924,9 @@
    "status": "active"
   },
   "local": {
-   "files": 612,
+   "files": 490,
    "mb": 4,
-   "skills": 13
+   "skills": 9
   }
  },
  {
@@ -1952,7 +1952,7 @@
    "status": "active"
   },
   "local": {
-   "files": 974,
+   "files": 959,
    "mb": 16,
    "skills": 1
   }
@@ -1980,9 +1980,9 @@
    "status": "active"
   },
   "local": {
-   "files": 896,
+   "files": 894,
    "mb": 5,
-   "skills": 4
+   "skills": 3
   }
  },
  {
@@ -2008,7 +2008,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1048,
+   "files": 1035,
    "mb": 21,
    "skills": 7
   }
@@ -2036,8 +2036,8 @@
    "status": "active"
   },
   "local": {
-   "files": 566,
-   "mb": 13,
+   "files": 547,
+   "mb": 12,
    "skills": 0
   }
  },
@@ -2063,7 +2063,7 @@
    "status": "active"
   },
   "local": {
-   "files": 266,
+   "files": 263,
    "mb": 2,
    "skills": 0
   }
@@ -2091,8 +2091,8 @@
    "status": "active"
   },
   "local": {
-   "files": 6580,
-   "mb": 54,
+   "files": 6076,
+   "mb": 48,
    "skills": 2
   }
  },
@@ -2116,9 +2116,9 @@
    "status": "active"
   },
   "local": {
-   "files": 5603,
-   "mb": 67,
-   "skills": 1
+   "files": 4233,
+   "mb": 58,
+   "skills": 0
   }
  },
  {
@@ -2137,7 +2137,7 @@
    "status": "active"
   },
   "local": {
-   "files": 8057,
+   "files": 7992,
    "mb": 15,
    "skills": 1
   }
@@ -2160,7 +2160,7 @@
    "status": "active"
   },
   "local": {
-   "files": 12637,
+   "files": 12617,
    "mb": 268,
    "skills": 0
   }
@@ -2187,8 +2187,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1533,
-   "mb": 2333,
+   "files": 1532,
+   "mb": 2313,
    "skills": 0
   }
  },
@@ -2208,8 +2208,8 @@
    "status": "active"
   },
   "local": {
-   "files": 20176,
-   "mb": 3040,
+   "files": 18524,
+   "mb": 2882,
    "skills": 0
   }
  },
@@ -2257,7 +2257,7 @@
    "status": "active"
   },
   "local": {
-   "files": 6609,
+   "files": 6417,
    "mb": 10,
    "skills": 0
   }
@@ -2285,8 +2285,8 @@
    "status": "active"
   },
   "local": {
-   "files": 121784,
-   "mb": 252,
+   "files": 98232,
+   "mb": 220,
    "skills": 1
   }
  },
@@ -2313,8 +2313,8 @@
    "status": "active"
   },
   "local": {
-   "files": 8144,
-   "mb": 59,
+   "files": 7040,
+   "mb": 58,
    "skills": 2
   }
  },
@@ -2337,7 +2337,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2104,
+   "files": 2095,
    "mb": 18,
    "skills": 0
   }
@@ -2365,8 +2365,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3563,
-   "mb": 6,
+   "files": 119,
+   "mb": 1,
    "skills": 0
   }
  },
@@ -2393,7 +2393,7 @@
    "status": "active"
   },
   "local": {
-   "files": 5,
+   "files": 4,
    "mb": 0,
    "skills": 0
   }
@@ -2560,7 +2560,7 @@
    "status": "active"
   },
   "local": {
-   "files": 101,
+   "files": 100,
    "mb": 0,
    "skills": 0
   }
@@ -2588,7 +2588,7 @@
    "status": "active"
   },
   "local": {
-   "files": 757,
+   "files": 744,
    "mb": 13,
    "skills": 0
   }
@@ -2670,7 +2670,7 @@
    "status": "active"
   },
   "local": {
-   "files": 11499,
+   "files": 11261,
    "mb": 8,
    "skills": 0
   }
@@ -2698,8 +2698,8 @@
    "status": "active"
   },
   "local": {
-   "files": 13909,
-   "mb": 571,
+   "files": 9833,
+   "mb": 529,
    "skills": 0
   }
  },
@@ -2833,7 +2833,7 @@
    "status": "active"
   },
   "local": {
-   "files": 10,
+   "files": 9,
    "mb": 0,
    "skills": 0
   }
@@ -2994,7 +2994,7 @@
    "status": "active"
   },
   "local": {
-   "files": 119,
+   "files": 117,
    "mb": 3,
    "skills": 0
   }
@@ -3019,8 +3019,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1016,
-   "mb": 112,
+   "files": 827,
+   "mb": 101,
    "skills": 0
   }
  },
@@ -3045,7 +3045,7 @@
    "status": "active"
   },
   "local": {
-   "files": 715,
+   "files": 650,
    "mb": 34,
    "skills": 0
   }
@@ -3071,8 +3071,8 @@
    "status": "active"
   },
   "local": {
-   "files": 941,
-   "mb": 75,
+   "files": 892,
+   "mb": 74,
    "skills": 0
   }
  },
@@ -3094,8 +3094,8 @@
    "status": "active"
   },
   "local": {
-   "files": 506,
-   "mb": 6,
+   "files": 498,
+   "mb": 5,
    "skills": 44
   }
  },
@@ -3117,7 +3117,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1598,
+   "files": 1375,
    "mb": 16,
    "skills": 0
   }
@@ -3145,8 +3145,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2870,
-   "mb": 59,
+   "files": 2430,
+   "mb": 55,
    "skills": 0
   }
  },
@@ -3200,7 +3200,7 @@
    "status": "active"
   },
   "local": {
-   "files": 73,
+   "files": 49,
    "mb": 1,
    "skills": 0
   }
@@ -3250,7 +3250,7 @@
    "status": "active"
   },
   "local": {
-   "files": 8,
+   "files": 7,
    "mb": 0,
    "skills": 0
   }
@@ -3275,8 +3275,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1511,
-   "mb": 12,
+   "files": 1105,
+   "mb": 8,
    "skills": 0
   }
  },
@@ -3303,8 +3303,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1120,
-   "mb": 24,
+   "files": 1025,
+   "mb": 22,
    "skills": 0
   }
  },
@@ -3351,7 +3351,7 @@
    "status": "active"
   },
   "local": {
-   "files": 76,
+   "files": 75,
    "mb": 1,
    "skills": 2
   }
@@ -3407,8 +3407,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1086,
-   "mb": 29,
+   "files": 983,
+   "mb": 28,
    "skills": 0
   }
  },
@@ -3435,7 +3435,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1239,
+   "files": 1237,
    "mb": 25,
    "skills": 0
   }
@@ -3456,7 +3456,7 @@
    "status": "active"
   },
   "local": {
-   "files": 639,
+   "files": 638,
    "mb": 13,
    "skills": 0
   }
@@ -3477,8 +3477,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1734,
-   "mb": 188,
+   "files": 889,
+   "mb": 99,
    "skills": 0
   }
  },
@@ -3533,8 +3533,8 @@
    "status": "active"
   },
   "local": {
-   "files": 625,
-   "mb": 47,
+   "files": 595,
+   "mb": 44,
    "skills": 0
   }
  },
@@ -3589,7 +3589,7 @@
    "status": "active"
   },
   "local": {
-   "files": 465,
+   "files": 463,
    "mb": 4,
    "skills": 0
   }
@@ -3617,7 +3617,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1316,
+   "files": 1225,
    "mb": 7,
    "skills": 1
   }
@@ -3645,8 +3645,8 @@
    "status": "active"
   },
   "local": {
-   "files": 15054,
-   "mb": 330,
+   "files": 7378,
+   "mb": 131,
    "skills": 0
   }
  },
@@ -3673,8 +3673,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1247,
-   "mb": 35,
+   "files": 1164,
+   "mb": 33,
    "skills": 0
   }
  },
@@ -3701,8 +3701,8 @@
    "status": "active"
   },
   "local": {
-   "files": 10048,
-   "mb": 243,
+   "files": 9540,
+   "mb": 236,
    "skills": 12
   }
  },
@@ -3729,8 +3729,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2904,
-   "mb": 117,
+   "files": 2149,
+   "mb": 109,
    "skills": 0
   }
  },
@@ -3757,8 +3757,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1409,
-   "mb": 23,
+   "files": 1233,
+   "mb": 21,
    "skills": 1
   }
  },
@@ -3778,8 +3778,8 @@
    "status": "active"
   },
   "local": {
-   "files": 4353,
-   "mb": 48,
+   "files": 3561,
+   "mb": 37,
    "skills": 0
   }
  },
@@ -3823,8 +3823,8 @@
    "status": "active"
   },
   "local": {
-   "files": 36740,
-   "mb": 179,
+   "files": 33829,
+   "mb": 169,
    "skills": 3
   }
  },
@@ -3851,8 +3851,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3826,
-   "mb": 49,
+   "files": 3552,
+   "mb": 36,
    "skills": 0
   }
  },
@@ -3875,8 +3875,8 @@
    "status": "active"
   },
   "local": {
-   "files": 637,
-   "mb": 6,
+   "files": 421,
+   "mb": 3,
    "skills": 1
   }
  },
@@ -3896,7 +3896,7 @@
    "status": "active"
   },
   "local": {
-   "files": 134,
+   "files": 122,
    "mb": 1,
    "skills": 0
   }
@@ -4004,9 +4004,9 @@
    "status": "active"
   },
   "local": {
-   "files": 2372,
-   "mb": 28,
-   "skills": 4
+   "files": 2353,
+   "mb": 22,
+   "skills": 3
   }
  },
  {
@@ -4032,7 +4032,7 @@
    "status": "active"
   },
   "local": {
-   "files": 9,
+   "files": 8,
    "mb": 0,
    "skills": 0
   }
@@ -4060,8 +4060,8 @@
    "status": "active"
   },
   "local": {
-   "files": 355,
-   "mb": 9,
+   "files": 342,
+   "mb": 8,
    "skills": 83
   }
  },
@@ -4088,7 +4088,7 @@
    "status": "active"
   },
   "local": {
-   "files": 208,
+   "files": 207,
    "mb": 10,
    "skills": 0
   }
@@ -4110,8 +4110,8 @@
    "status": "active"
   },
   "local": {
-   "files": 6129,
-   "mb": 21,
+   "files": 6074,
+   "mb": 19,
    "skills": 0
   }
  },
@@ -4136,8 +4136,8 @@
    "status": "active"
   },
   "local": {
-   "files": 647,
-   "mb": 116,
+   "files": 646,
+   "mb": 114,
    "skills": 0
   }
  },
@@ -4163,7 +4163,7 @@
    "status": "active"
   },
   "local": {
-   "files": 220,
+   "files": 214,
    "mb": 1,
    "skills": 0
   }
@@ -4190,7 +4190,7 @@
    "status": "active"
   },
   "local": {
-   "files": 528,
+   "files": 469,
    "mb": 12,
    "skills": 0
   }
@@ -4267,7 +4267,7 @@
    "status": "active"
   },
   "local": {
-   "files": 4539,
+   "files": 4483,
    "mb": 54,
    "skills": 0
   }
@@ -4295,8 +4295,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3337,
-   "mb": 91,
+   "files": 3155,
+   "mb": 90,
    "skills": 0
   }
  },
@@ -4351,8 +4351,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3859,
-   "mb": 73,
+   "files": 3812,
+   "mb": 70,
    "skills": 0
   }
  },
@@ -4372,8 +4372,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3143,
-   "mb": 2440,
+   "files": 2355,
+   "mb": 1389,
    "skills": 0
   }
  },
@@ -4400,8 +4400,8 @@
    "status": "active"
   },
   "local": {
-   "files": 7308,
-   "mb": 2362,
+   "files": 5240,
+   "mb": 2191,
    "skills": 0
   }
  },
@@ -4421,8 +4421,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1196,
-   "mb": 22,
+   "files": 1156,
+   "mb": 17,
    "skills": 0
   }
  },
@@ -4449,7 +4449,7 @@
    "status": "active"
   },
   "local": {
-   "files": 300,
+   "files": 288,
    "mb": 9,
    "skills": 0
   }
@@ -4477,8 +4477,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1401,
-   "mb": 100,
+   "files": 1378,
+   "mb": 95,
    "skills": 0
   }
  },
@@ -4498,8 +4498,8 @@
    "status": "active"
   },
   "local": {
-   "files": 4104,
-   "mb": 315,
+   "files": 3927,
+   "mb": 290,
    "skills": 0
   }
  },
@@ -4526,7 +4526,7 @@
    "status": "active"
   },
   "local": {
-   "files": 3592,
+   "files": 3579,
    "mb": 253,
    "skills": 0
   }
@@ -4554,7 +4554,7 @@
    "status": "active"
   },
   "local": {
-   "files": 15,
+   "files": 14,
    "mb": 3,
    "skills": 0
   }
@@ -4634,8 +4634,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3217,
-   "mb": 8,
+   "files": 2956,
+   "mb": 7,
    "skills": 0
   }
  },
@@ -4655,8 +4655,8 @@
    "status": "active"
   },
   "local": {
-   "files": 8472,
-   "mb": 140,
+   "files": 5621,
+   "mb": 133,
    "skills": 0
   }
  },
@@ -4678,7 +4678,7 @@
    "status": "active"
   },
   "local": {
-   "files": 20,
+   "files": 16,
    "mb": 0,
    "skills": 0
   }
@@ -4701,8 +4701,8 @@
    "status": "active"
   },
   "local": {
-   "files": 23159,
-   "mb": 330,
+   "files": 21938,
+   "mb": 322,
    "skills": 0
   }
  },
@@ -4724,7 +4724,7 @@
    "status": "active"
   },
   "local": {
-   "files": 87,
+   "files": 85,
    "mb": 0,
    "skills": 0
   }
@@ -4747,7 +4747,7 @@
    "status": "active"
   },
   "local": {
-   "files": 192,
+   "files": 188,
    "mb": 1,
    "skills": 0
   }
@@ -4773,8 +4773,8 @@
    "status": "active"
   },
   "local": {
-   "files": 906,
-   "mb": 11,
+   "files": 601,
+   "mb": 9,
    "skills": 0
   }
  },
@@ -4800,7 +4800,7 @@
    "status": "active"
   },
   "local": {
-   "files": 4214,
+   "files": 3697,
    "mb": 11,
    "skills": 0
   }
@@ -4827,7 +4827,7 @@
    "status": "active"
   },
   "local": {
-   "files": 17,
+   "files": 14,
    "mb": 0,
    "skills": 0
   }
@@ -4850,7 +4850,7 @@
    "status": "active"
   },
   "local": {
-   "files": 422,
+   "files": 415,
    "mb": 92,
    "skills": 0
   }
@@ -4878,7 +4878,7 @@
    "status": "active"
   },
   "local": {
-   "files": 4926,
+   "files": 4916,
    "mb": 24,
    "skills": 0
   }
@@ -4905,7 +4905,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2063,
+   "files": 2046,
    "mb": 43,
    "skills": 0
   }
@@ -4933,7 +4933,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2674,
+   "files": 2657,
    "mb": 12,
    "skills": 0
   }
@@ -4958,8 +4958,8 @@
    "status": "active"
   },
   "local": {
-   "files": 505,
-   "mb": 4,
+   "files": 431,
+   "mb": 0,
    "skills": 0
   }
  },
@@ -4983,7 +4983,7 @@
    "status": "active"
   },
   "local": {
-   "files": 527,
+   "files": 520,
    "mb": 4,
    "skills": 0
   }
@@ -5009,8 +5009,8 @@
    "status": "archived"
   },
   "local": {
-   "files": 6076,
-   "mb": 87,
+   "files": 5780,
+   "mb": 83,
    "skills": 0
   }
  },
@@ -5035,7 +5035,7 @@
    "status": "archived"
   },
   "local": {
-   "files": 1331,
+   "files": 1238,
    "mb": 38,
    "skills": 0
   }
@@ -5077,8 +5077,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2156,
-   "mb": 35,
+   "files": 1995,
+   "mb": 33,
    "skills": 0
   }
  },
@@ -5098,8 +5098,8 @@
    "status": "active"
   },
   "local": {
-   "files": 626,
-   "mb": 12,
+   "files": 550,
+   "mb": 10,
    "skills": 0
   }
  },
@@ -5119,8 +5119,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1409,
-   "mb": 24,
+   "files": 1231,
+   "mb": 23,
    "skills": 0
   }
  },
@@ -5140,7 +5140,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1158,
+   "files": 1129,
    "mb": 38,
    "skills": 0
   }
@@ -5161,8 +5161,8 @@
    "status": "active"
   },
   "local": {
-   "files": 7542,
-   "mb": 492,
+   "files": 7485,
+   "mb": 490,
    "skills": 0
   }
  },
@@ -5182,8 +5182,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1376,
-   "mb": 41,
+   "files": 1332,
+   "mb": 40,
    "skills": 0
   }
  },
@@ -5210,8 +5210,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2704,
-   "mb": 42,
+   "files": 2623,
+   "mb": 40,
    "skills": 0
   }
  },
@@ -5238,8 +5238,8 @@
    "status": "active"
   },
   "local": {
-   "files": 8423,
-   "mb": 611,
+   "files": 7975,
+   "mb": 586,
    "skills": 0
   }
  },
@@ -5262,8 +5262,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1992,
-   "mb": 72,
+   "files": 1881,
+   "mb": 66,
    "skills": 0
   }
  },
@@ -5290,8 +5290,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2223,
-   "mb": 168,
+   "files": 2115,
+   "mb": 153,
    "skills": 0
   }
  },
@@ -5314,7 +5314,7 @@
    "status": "active"
   },
   "local": {
-   "files": 186,
+   "files": 179,
    "mb": 0,
    "skills": 0
   }
@@ -5335,7 +5335,7 @@
    "status": "active"
   },
   "local": {
-   "files": 9122,
+   "files": 9126,
    "mb": 111,
    "skills": 0
   }
@@ -5439,7 +5439,7 @@
    "status": "active"
   },
   "local": {
-   "files": 575,
+   "files": 572,
    "mb": 23,
    "skills": 0
   }
@@ -5468,8 +5468,8 @@
    "status": "active"
   },
   "local": {
-   "files": 10417,
-   "mb": 214,
+   "files": 9996,
+   "mb": 145,
    "skills": 2
   }
  },
@@ -5524,7 +5524,7 @@
    "status": "active"
   },
   "local": {
-   "files": 5081,
+   "files": 4968,
    "mb": 65,
    "skills": 9
   }
@@ -5545,7 +5545,7 @@
    "status": "active"
   },
   "local": {
-   "files": 11,
+   "files": 10,
    "mb": 1,
    "skills": 0
   }
@@ -5572,7 +5572,7 @@
    "status": "active"
   },
   "local": {
-   "files": 10314,
+   "files": 10150,
    "mb": 53,
    "skills": 0
   }
@@ -5600,7 +5600,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1591,
+   "files": 1560,
    "mb": 19,
    "skills": 0
   }
@@ -5628,8 +5628,8 @@
    "status": "active"
   },
   "local": {
-   "files": 20466,
-   "mb": 141,
+   "files": 18721,
+   "mb": 138,
    "skills": 26
   }
  },
@@ -5650,7 +5650,7 @@
    "status": "active"
   },
   "local": {
-   "files": 714,
+   "files": 703,
    "mb": 5,
    "skills": 0
   }
@@ -5678,8 +5678,8 @@
    "status": "active"
   },
   "local": {
-   "files": 23799,
-   "mb": 387,
+   "files": 22549,
+   "mb": 376,
    "skills": 15
   }
  },
@@ -5699,8 +5699,8 @@
    "status": "active"
   },
   "local": {
-   "files": 584,
-   "mb": 15,
+   "files": 519,
+   "mb": 14,
    "skills": 0
   }
  },
@@ -5723,7 +5723,7 @@
    "status": "active"
   },
   "local": {
-   "files": 21964,
+   "files": 21956,
    "mb": 225,
    "skills": 0
   }
@@ -5744,8 +5744,8 @@
    "status": "active"
   },
   "local": {
-   "files": 979,
-   "mb": 35,
+   "files": 839,
+   "mb": 33,
    "skills": 0
   }
  },
@@ -5772,7 +5772,7 @@
    "status": "active"
   },
   "local": {
-   "files": 559,
+   "files": 532,
    "mb": 5,
    "skills": 0
   }
@@ -5794,7 +5794,7 @@
    "status": "active"
   },
   "local": {
-   "files": 113,
+   "files": 112,
    "mb": 1,
    "skills": 31
   }
@@ -5815,7 +5815,7 @@
    "status": "active"
   },
   "local": {
-   "files": 108,
+   "files": 105,
    "mb": 29,
    "skills": 0
   }
@@ -5843,8 +5843,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1264,
-   "mb": 279,
+   "files": 1263,
+   "mb": 278,
    "skills": 0
   }
  },
@@ -5871,7 +5871,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1972,
+   "files": 1969,
    "mb": 54,
    "skills": 0
   }
@@ -5920,7 +5920,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2833,
+   "files": 2411,
    "mb": 11,
    "skills": 0
   }
@@ -5948,8 +5948,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1596,
-   "mb": 93,
+   "files": 1201,
+   "mb": 92,
    "skills": 0
   }
  },
@@ -5976,7 +5976,7 @@
    "status": "active"
   },
   "local": {
-   "files": 123,
+   "files": 121,
    "mb": 1,
    "skills": 0
   }
@@ -6004,7 +6004,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1269,
+   "files": 1258,
    "mb": 14,
    "skills": 0
   }
@@ -6032,7 +6032,7 @@
    "status": "active"
   },
   "local": {
-   "files": 3303,
+   "files": 3294,
    "mb": 36,
    "skills": 1
   }
@@ -6060,7 +6060,7 @@
    "status": "active"
   },
   "local": {
-   "files": 8051,
+   "files": 7812,
    "mb": 447,
    "skills": 29
   }
@@ -6088,7 +6088,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1655,
+   "files": 1631,
    "mb": 84,
    "skills": 3
   }
@@ -6140,7 +6140,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1140,
+   "files": 1127,
    "mb": 20,
    "skills": 0
   }
@@ -6166,7 +6166,7 @@
    "status": "active"
   },
   "local": {
-   "files": 110,
+   "files": 100,
    "mb": 1,
    "skills": 0
   }
@@ -6194,8 +6194,8 @@
    "status": "active"
   },
   "local": {
-   "files": 5112,
-   "mb": 112,
+   "files": 4918,
+   "mb": 110,
    "skills": 0
   }
  },
@@ -6220,8 +6220,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2654,
-   "mb": 10,
+   "files": 1502,
+   "mb": 9,
    "skills": 0
   }
  },
@@ -6269,7 +6269,7 @@
    "status": "active"
   },
   "local": {
-   "files": 332,
+   "files": 259,
    "mb": 1,
    "skills": 0
   }
@@ -6294,7 +6294,7 @@
    "status": "active"
   },
   "local": {
-   "files": 516,
+   "files": 503,
    "mb": 2,
    "skills": 0
   }
@@ -6322,7 +6322,7 @@
    "status": "active"
   },
   "local": {
-   "files": 715,
+   "files": 664,
    "mb": 4,
    "skills": 0
   }
@@ -6343,7 +6343,7 @@
    "status": "active"
   },
   "local": {
-   "files": 488,
+   "files": 478,
    "mb": 168,
    "skills": 0
   }
@@ -6364,8 +6364,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1140,
-   "mb": 293,
+   "files": 936,
+   "mb": 245,
    "skills": 0
   }
  },
@@ -6392,7 +6392,7 @@
    "status": "active"
   },
   "local": {
-   "files": 366,
+   "files": 364,
    "mb": 15,
    "skills": 0
   }
@@ -6420,7 +6420,7 @@
    "status": "active"
   },
   "local": {
-   "files": 66,
+   "files": 64,
    "mb": 10,
    "skills": 0
   }
@@ -6448,8 +6448,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3130,
-   "mb": 71,
+   "files": 2934,
+   "mb": 63,
    "skills": 12
   }
  },
@@ -6497,8 +6497,8 @@
    "status": "active"
   },
   "local": {
-   "files": 293,
-   "mb": 49,
+   "files": 279,
+   "mb": 31,
    "skills": 0
   }
  },
@@ -6518,7 +6518,7 @@
    "status": "active"
   },
   "local": {
-   "files": 349,
+   "files": 347,
    "mb": 25,
    "skills": 5
   }
@@ -6546,7 +6546,7 @@
    "status": "active"
   },
   "local": {
-   "files": 70,
+   "files": 58,
    "mb": 3,
    "skills": 0
   }
@@ -6601,7 +6601,7 @@
    "status": "active"
   },
   "local": {
-   "files": 55,
+   "files": 52,
    "mb": 3,
    "skills": 0
   }
@@ -6622,7 +6622,7 @@
    "status": "active"
   },
   "local": {
-   "files": 73,
+   "files": 71,
    "mb": 1,
    "skills": 0
   }
@@ -6643,8 +6643,8 @@
    "status": "active"
   },
   "local": {
-   "files": 7542,
-   "mb": 74,
+   "files": 7062,
+   "mb": 73,
    "skills": 0
   }
  },
@@ -6671,7 +6671,7 @@
    "status": "active"
   },
   "local": {
-   "files": 46,
+   "files": 44,
    "mb": 0,
    "skills": 0
   }
@@ -6692,7 +6692,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1464,
+   "files": 1459,
    "mb": 6,
    "skills": 0
   }
@@ -6716,7 +6716,7 @@
    "status": "active"
   },
   "local": {
-   "files": 56,
+   "files": 53,
    "mb": 1,
    "skills": 0
   }
@@ -6761,7 +6761,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2508,
+   "files": 2471,
    "mb": 15,
    "skills": 0
   }
@@ -6790,7 +6790,7 @@
    "status": "active"
   },
   "local": {
-   "files": 439,
+   "files": 437,
    "mb": 4,
    "skills": 34
   }
@@ -6819,7 +6819,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1059,
+   "files": 1035,
    "mb": 11,
    "skills": 33
   }
@@ -6848,9 +6848,9 @@
    "status": "active"
   },
   "local": {
-   "files": 646,
+   "files": 633,
    "mb": 10,
-   "skills": 38
+   "skills": 34
   }
  },
  {
@@ -6870,7 +6870,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1288,
+   "files": 1284,
    "mb": 8,
    "skills": 256
   }
@@ -6898,7 +6898,7 @@
    "status": "active"
   },
   "local": {
-   "files": 955,
+   "files": 953,
    "mb": 8,
    "skills": 53
   }
@@ -6923,8 +6923,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3746,
-   "mb": 78,
+   "files": 3587,
+   "mb": 77,
    "skills": 28
   }
  },
@@ -6993,7 +6993,7 @@
    "status": "active"
   },
   "local": {
-   "files": 26,
+   "files": 25,
    "mb": 3,
    "skills": 0
   }
@@ -7014,7 +7014,7 @@
    "status": "active"
   },
   "local": {
-   "files": 136,
+   "files": 70,
    "mb": 1,
    "skills": 0
   }
@@ -7042,7 +7042,7 @@
    "status": "active"
   },
   "local": {
-   "files": 587,
+   "files": 581,
    "mb": 6,
    "skills": 0
   }
@@ -7070,8 +7070,8 @@
    "status": "active"
   },
   "local": {
-   "files": 7489,
-   "mb": 78,
+   "files": 7182,
+   "mb": 61,
    "skills": 1
   }
  },
@@ -7122,8 +7122,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1834,
-   "mb": 151,
+   "files": 1726,
+   "mb": 136,
    "skills": 1
   }
  },
@@ -7150,8 +7150,8 @@
    "status": "active"
   },
   "local": {
-   "files": 10345,
-   "mb": 219,
+   "files": 9832,
+   "mb": 218,
    "skills": 0
   }
  },
@@ -7178,7 +7178,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2376,
+   "files": 2370,
    "mb": 9,
    "skills": 2
   }
@@ -7206,8 +7206,8 @@
    "status": "active"
   },
   "local": {
-   "files": 11409,
-   "mb": 168,
+   "files": 11347,
+   "mb": 167,
    "skills": 14
   }
  },
@@ -7262,8 +7262,8 @@
    "status": "active"
   },
   "local": {
-   "files": 7408,
-   "mb": 182,
+   "files": 7380,
+   "mb": 176,
    "skills": 0
   }
  },
@@ -7290,8 +7290,8 @@
    "status": "active"
   },
   "local": {
-   "files": 8343,
-   "mb": 255,
+   "files": 8239,
+   "mb": 250,
    "skills": 32
   }
  },
@@ -7319,8 +7319,8 @@
    "status": "active"
   },
   "local": {
-   "files": 50753,
-   "mb": 443,
+   "files": 50255,
+   "mb": 440,
    "skills": 8
   }
  },
@@ -7347,7 +7347,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2204,
+   "files": 2180,
    "mb": 11,
    "skills": 0
   }
@@ -7375,7 +7375,7 @@
    "status": "active"
   },
   "local": {
-   "files": 295,
+   "files": 283,
    "mb": 3,
    "skills": 0
   }
@@ -7452,7 +7452,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1517,
+   "files": 1504,
    "mb": 221,
    "skills": 3
   }
@@ -7476,7 +7476,7 @@
    "status": "active"
   },
   "local": {
-   "files": 486,
+   "files": 472,
    "mb": 76,
    "skills": 0
   }
@@ -7497,7 +7497,7 @@
    "status": "active"
   },
   "local": {
-   "files": 103,
+   "files": 102,
    "mb": 1,
    "skills": 0
   }
@@ -7522,7 +7522,7 @@
    "status": "active"
   },
   "local": {
-   "files": 985,
+   "files": 973,
    "mb": 9,
    "skills": 1
   }
@@ -7547,8 +7547,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2751,
-   "mb": 2108,
+   "files": 2480,
+   "mb": 2082,
    "skills": 0
   }
  },
@@ -7575,7 +7575,7 @@
    "status": "active"
   },
   "local": {
-   "files": 381,
+   "files": 380,
    "mb": 2,
    "skills": 0
   }
@@ -7596,7 +7596,7 @@
    "status": "active"
   },
   "local": {
-   "files": 161,
+   "files": 159,
    "mb": 1,
    "skills": 0
   }
@@ -7624,7 +7624,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1149,
+   "files": 1103,
    "mb": 16,
    "skills": 0
   }
@@ -7645,7 +7645,7 @@
    "status": "active"
   },
   "local": {
-   "files": 561,
+   "files": 427,
    "mb": 6,
    "skills": 0
   }
@@ -7673,7 +7673,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1101,
+   "files": 1087,
    "mb": 20,
    "skills": 0
   }
@@ -7702,8 +7702,8 @@
    "status": "active"
   },
   "local": {
-   "files": 10216,
-   "mb": 95,
+   "files": 9939,
+   "mb": 92,
    "skills": 31
   }
  },
@@ -7749,8 +7749,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1340,
-   "mb": 48,
+   "files": 1261,
+   "mb": 41,
    "skills": 0
   }
  },
@@ -7770,7 +7770,7 @@
    "status": "active"
   },
   "local": {
-   "files": 151,
+   "files": 150,
    "mb": 0,
    "skills": 0
   }
@@ -7791,7 +7791,7 @@
    "status": "active"
   },
   "local": {
-   "files": 913,
+   "files": 908,
    "mb": 21,
    "skills": 0
   }
@@ -7819,7 +7819,7 @@
    "status": "active"
   },
   "local": {
-   "files": 660,
+   "files": 592,
    "mb": 14,
    "skills": 0
   }
@@ -7844,7 +7844,7 @@
    "status": "active"
   },
   "local": {
-   "files": 40,
+   "files": 39,
    "mb": 3,
    "skills": 0
   }
@@ -7891,7 +7891,7 @@
    "status": "active"
   },
   "local": {
-   "files": 1280,
+   "files": 1194,
    "mb": 18,
    "skills": 0
   }
@@ -7919,9 +7919,9 @@
    "status": "active"
   },
   "local": {
-   "files": 39013,
-   "mb": 289,
-   "skills": 16
+   "files": 36118,
+   "mb": 286,
+   "skills": 15
   }
  },
  {
@@ -7972,7 +7972,7 @@
    "status": "active"
   },
   "local": {
-   "files": 883,
+   "files": 793,
    "mb": 4,
    "skills": 0
   }
@@ -7993,7 +7993,7 @@
    "status": "active"
   },
   "local": {
-   "files": 2317,
+   "files": 2150,
    "mb": 23,
    "skills": 6
   }
@@ -8042,7 +8042,7 @@
    "status": "active"
   },
   "local": {
-   "files": 532,
+   "files": 500,
    "mb": 4,
    "skills": 0
   }
@@ -8068,7 +8068,7 @@
    "status": "active"
   },
   "local": {
-   "files": 293,
+   "files": 257,
    "mb": 10,
    "skills": 0
   }
@@ -8094,8 +8094,8 @@
    "status": "active"
   },
   "local": {
-   "files": 344,
-   "mb": 3,
+   "files": 301,
+   "mb": 2,
    "skills": 0
   }
  },
@@ -8115,7 +8115,7 @@
    "status": "active"
   },
   "local": {
-   "files": 148,
+   "files": 130,
    "mb": 0,
    "skills": 0
   }
@@ -8167,7 +8167,7 @@
    "status": "active"
   },
   "local": {
-   "files": 65,
+   "files": 44,
    "mb": 1,
    "skills": 0
   }
@@ -8188,7 +8188,7 @@
    "status": "active"
   },
   "local": {
-   "files": 7153,
+   "files": 7021,
    "mb": 75,
    "skills": 7
   }
@@ -8215,7 +8215,7 @@
    "status": "active"
   },
   "local": {
-   "files": 231,
+   "files": 230,
    "mb": 5,
    "skills": 0
   }
@@ -8238,8 +8238,8 @@
    "status": "active"
   },
   "local": {
-   "files": 17190,
-   "mb": 135,
+   "files": 16433,
+   "mb": 133,
    "skills": 0
   }
  },
@@ -8266,7 +8266,7 @@
    "status": "active"
   },
   "local": {
-   "files": 3341,
+   "files": 3335,
    "mb": 26,
    "skills": 12
   }
@@ -8312,7 +8312,7 @@
    "status": "active"
   },
   "local": {
-   "files": 719,
+   "files": 603,
    "mb": 6,
    "skills": 0
   }
@@ -8336,7 +8336,7 @@
    "status": "active"
   },
   "local": {
-   "files": 294,
+   "files": 243,
    "mb": 2,
    "skills": 0
   }
@@ -8401,8 +8401,8 @@
    "status": "active"
   },
   "local": {
-   "files": 15549,
-   "mb": 840,
+   "files": 6492,
+   "mb": 537,
    "skills": 0
   }
  },
@@ -8429,8 +8429,8 @@
    "status": "active"
   },
   "local": {
-   "files": 16025,
-   "mb": 139,
+   "files": 15548,
+   "mb": 105,
    "skills": 0
   }
  },
@@ -8450,7 +8450,7 @@
    "status": "active"
   },
   "local": {
-   "files": 486,
+   "files": 456,
    "mb": 8,
    "skills": 0
   }
@@ -8492,8 +8492,8 @@
    "status": "active"
   },
   "local": {
-   "files": 918,
-   "mb": 7716,
+   "files": 842,
+   "mb": 7370,
    "skills": 1
   }
  },
@@ -8520,9 +8520,9 @@
    "status": "active"
   },
   "local": {
-   "files": 621,
+   "files": 613,
    "mb": 9,
-   "skills": 4
+   "skills": 3
   }
  },
  {
@@ -8575,8 +8575,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2127,
-   "mb": 58,
+   "files": 2041,
+   "mb": 57,
    "skills": 0
   }
  },
@@ -8629,7 +8629,7 @@
    "status": "active"
   },
   "local": {
-   "files": 73,
+   "files": 72,
    "mb": 4,
    "skills": 0
   }
@@ -8657,7 +8657,7 @@
    "status": "active"
   },
   "local": {
-   "files": 646,
+   "files": 639,
    "mb": 29,
    "skills": 0
   }
@@ -8686,8 +8686,8 @@
    "status": "active"
   },
   "local": {
-   "files": 1761,
-   "mb": 70,
+   "files": 1661,
+   "mb": 68,
    "skills": 0
   }
  },
@@ -8714,8 +8714,8 @@
    "status": "active"
   },
   "local": {
-   "files": 479,
-   "mb": 77,
+   "files": 474,
+   "mb": 71,
    "skills": 0
   }
  },
@@ -8742,7 +8742,7 @@
    "status": "active"
   },
   "local": {
-   "files": 456,
+   "files": 452,
    "mb": 165,
    "skills": 0
   }
@@ -8770,8 +8770,8 @@
    "status": "active"
   },
   "local": {
-   "files": 4406,
-   "mb": 189,
+   "files": 4401,
+   "mb": 188,
    "skills": 0
   }
  },
@@ -8791,8 +8791,8 @@
    "status": "active"
   },
   "local": {
-   "files": 14660,
-   "mb": 603,
+   "files": 14461,
+   "mb": 593,
    "skills": 0
   }
  },
@@ -8820,8 +8820,8 @@
    "status": "active"
   },
   "local": {
-   "files": 2270,
-   "mb": 53,
+   "files": 2149,
+   "mb": 51,
    "skills": 3
   }
  },
@@ -8849,7 +8849,7 @@
    "status": "active"
   },
   "local": {
-   "files": 499,
+   "files": 466,
    "mb": 3,
    "skills": 0
   }
@@ -8931,7 +8931,7 @@
    "status": "active"
   },
   "local": {
-   "files": 429,
+   "files": 422,
    "mb": 7,
    "skills": 0
   }
@@ -9043,8 +9043,8 @@
    "status": "active"
   },
   "local": {
-   "files": 3748,
-   "mb": 263,
+   "files": 3609,
+   "mb": 250,
    "skills": 0
   }
  },
@@ -9064,7 +9064,7 @@
    "status": "active"
   },
   "local": {
-   "files": 95,
+   "files": 94,
    "mb": 4,
    "skills": 0
   }
@@ -9085,7 +9085,7 @@
    "status": "active"
   },
   "local": {
-   "files": 33,
+   "files": 27,
    "mb": 1,
    "skills": 0
   }
@@ -9106,7 +9106,7 @@
    "status": "active"
   },
   "local": {
-   "files": 127,
+   "files": 124,
    "mb": 6,
    "skills": 0
   }
@@ -9127,8 +9127,8 @@
    "status": "active"
   },
   "local": {
-   "files": 47,
-   "mb": 1,
+   "files": 39,
+   "mb": 0,
    "skills": 0
   }
  },
@@ -9173,7 +9173,7 @@
    "status": "active"
   },
   "local": {
-   "files": 117,
+   "files": 97,
    "mb": 10,
    "skills": 0
   }
@@ -9211,7 +9211,7 @@
   "path": "07 Games/Minecraft Modding/SkyHanniStudios - SkyHanni-REPO",
   "repo": "SkyHanniStudios/SkyHanni-REPO",
   "local": {
-   "files": 113,
+   "files": 112,
    "mb": 6,
    "skills": 0
   },
@@ -9281,7 +9281,7 @@
   "path": "07 Games/Minecraft Modding/NotEnoughUpdates - NotEnoughUpdates-REPO",
   "repo": "NotEnoughUpdates/NotEnoughUpdates-REPO",
   "local": {
-   "files": 19013,
+   "files": 19005,
    "mb": 37,
    "skills": 0
   },
@@ -9305,7 +9305,7 @@
   "path": "05 Platforms/Android/Kotlin - kotlinx.serialization",
   "repo": "Kotlin/kotlinx.serialization",
   "local": {
-   "files": 1107,
+   "files": 1086,
    "mb": 7,
    "skills": 0
   },
@@ -9353,8 +9353,8 @@
   "path": "14 Product Images/AI Image Generation & Editing/openai - openai-cookbook",
   "repo": "openai/openai-cookbook",
   "local": {
-   "files": 3922,
-   "mb": 1296,
+   "files": 3795,
+   "mb": 1174,
    "skills": 3
   },
   "meta": {
@@ -9380,7 +9380,7 @@
   "repo": "google-gemini/cookbook",
   "local": {
    "files": 263,
-   "mb": 148,
+   "mb": 133,
    "skills": 0
   },
   "meta": {
@@ -9403,8 +9403,8 @@
   "path": "14 Product Images/AI Image Generation & Editing/GoogleCloudPlatform - genmedia-creative-studio",
   "repo": "GoogleCloudPlatform/genmedia-creative-studio",
   "local": {
-   "files": 1410,
-   "mb": 192,
+   "files": 1332,
+   "mb": 153,
    "skills": 13
   },
   "meta": {
@@ -9474,8 +9474,8 @@
   "path": "14 Product Images/Background Removal/danielgatis - rembg",
   "repo": "danielgatis/rembg",
   "local": {
-   "files": 143,
-   "mb": 26,
+   "files": 140,
+   "mb": 24,
    "skills": 0
   },
   "meta": {
@@ -9549,8 +9549,8 @@
   "path": "14 Product Images/Relighting & Compositing/bcmi - libcom",
   "repo": "bcmi/libcom",
   "local": {
-   "files": 550,
-   "mb": 67,
+   "files": 457,
+   "mb": 48,
    "skills": 0
   },
   "meta": {
@@ -9577,7 +9577,7 @@
   "path": "14 Product Images/Relighting & Compositing/kijai - ComfyUI-IC-Light",
   "repo": "kijai/ComfyUI-IC-Light",
   "local": {
-   "files": 18,
+   "files": 15,
    "mb": 10,
    "skills": 0
   },
@@ -9598,7 +9598,7 @@
   "path": "14 Product Images/Cleanup & Upscaling/Sanster - IOPaint",
   "repo": "Sanster/IOPaint",
   "local": {
-   "files": 332,
+   "files": 316,
    "mb": 9,
    "skills": 0
   },
@@ -9626,8 +9626,8 @@
   "path": "14 Product Images/Cleanup & Upscaling/upscayl - upscayl",
   "repo": "upscayl/upscayl",
   "local": {
-   "files": 283,
-   "mb": 242,
+   "files": 254,
+   "mb": 238,
    "skills": 0
   },
   "meta": {
@@ -9654,7 +9654,7 @@
   "path": "14 Product Images/Cleanup & Upscaling/chaiNNer-org - chaiNNer",
   "repo": "chaiNNer-org/chaiNNer",
   "local": {
-   "files": 805,
+   "files": 803,
    "mb": 16,
    "skills": 0
   },
@@ -9675,7 +9675,7 @@
   "path": "14 Product Images/Workflows & Apps/Comfy-Org - ComfyUI",
   "repo": "Comfy-Org/ComfyUI",
   "local": {
-   "files": 1408,
+   "files": 1406,
    "mb": 53,
    "skills": 0
   },
@@ -9704,8 +9704,8 @@
   "repo": "Comfy-Org/ComfyUI-Manager",
   "warning": "installs ComfyUI custom nodes, which run arbitrary Python; only install nodes you have checked",
   "local": {
-   "files": 224,
-   "mb": 15,
+   "files": 218,
+   "mb": 12,
    "skills": 0
   },
   "meta": {
@@ -9746,7 +9746,7 @@
   "path": "14 Product Images/Workflows & Apps/Fannovel16 - comfyui_controlnet_aux",
   "repo": "Fannovel16/comfyui_controlnet_aux",
   "local": {
-   "files": 746,
+   "files": 735,
    "mb": 49,
    "skills": 0
   },
@@ -9767,7 +9767,7 @@
   "path": "14 Product Images/Workflows & Apps/Acly - krita-ai-diffusion",
   "repo": "Acly/krita-ai-diffusion",
   "local": {
-   "files": 667,
+   "files": 662,
    "mb": 32,
    "skills": 0
   },
@@ -9792,7 +9792,7 @@
   "path": "14 Product Images/Workflows & Apps/huggingface - diffusers",
   "repo": "huggingface/diffusers",
   "local": {
-   "files": 3106,
+   "files": 3094,
    "mb": 57,
    "skills": 4
   },
@@ -9820,8 +9820,8 @@
   "path": "14 Product Images/Web-Ready Output/lovell - sharp",
   "repo": "lovell/sharp",
   "local": {
-   "files": 804,
-   "mb": 51,
+   "files": 758,
+   "mb": 40,
    "skills": 0
   },
   "meta": {
@@ -9876,8 +9876,8 @@
   "path": "14 Product Images/Web-Ready Output/ImageMagick - ImageMagick",
   "repo": "ImageMagick/ImageMagick",
   "local": {
-   "files": 1751,
-   "mb": 53,
+   "files": 1617,
+   "mb": 49,
    "skills": 0
   },
   "meta": {
@@ -9904,7 +9904,7 @@
   "path": "10 Marketing & Growth/Ads & Analytics/meta - facebook-nodejs-business-sdk",
   "repo": "meta/facebook-nodejs-business-sdk",
   "local": {
-   "files": 1398,
+   "files": 1395,
    "mb": 3,
    "skills": 0
   },
@@ -9946,8 +9946,8 @@
   "path": "10 Marketing & Growth/Ads & Analytics/meta - capi-param-builder",
   "repo": "meta/capi-param-builder",
   "local": {
-   "files": 295,
-   "mb": 3,
+   "files": 270,
+   "mb": 2,
    "skills": 0
   },
   "meta": {
@@ -9967,7 +9967,7 @@
   "path": "10 Marketing & Growth/Ads & Analytics/fbsamples - messenger-platform-samples",
   "repo": "fbsamples/messenger-platform-samples",
   "local": {
-   "files": 75,
+   "files": 73,
    "mb": 8,
    "skills": 0
   },
@@ -10009,7 +10009,7 @@
   "path": "10 Marketing & Growth/Ads & Analytics/GoogleCloudPlatform - marketing-analytics-jumpstart",
   "repo": "GoogleCloudPlatform/marketing-analytics-jumpstart",
   "local": {
-   "files": 390,
+   "files": 358,
    "mb": 30,
    "skills": 0
   },
@@ -10030,7 +10030,7 @@
   "path": "10 Marketing & Growth/Sales & CRM/pipedrive - client-nodejs",
   "repo": "pipedrive/client-nodejs",
   "local": {
-   "files": 1041,
+   "files": 1038,
    "mb": 5,
    "skills": 0
   },
@@ -10113,7 +10113,7 @@
   "path": "10 Marketing & Growth/Landing Pages/cruip - tailwind-landing-page-template",
   "repo": "cruip/tailwind-landing-page-template",
   "local": {
-   "files": 58,
+   "files": 53,
    "mb": 0,
    "skills": 0
   },
@@ -10142,9 +10142,9 @@
   "repo": "garrytan/gstack",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 5867,
-   "mb": 110,
-   "skills": 75
+   "files": 5836,
+   "mb": 111,
+   "skills": 76
   },
   "meta": {
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
@@ -10169,7 +10169,7 @@
   "path": "01 AI Skills & Agents/bmad-code-org - BMAD-METHOD",
   "repo": "bmad-code-org/BMAD-METHOD",
   "local": {
-   "files": 1104,
+   "files": 1076,
    "mb": 10,
    "skills": 57
   },
@@ -10197,9 +10197,9 @@
   "repo": "thedotmack/claude-mem",
   "warning": "records everything the agent does across sessions; 4 agent hook file(s): read before installing",
   "local": {
-   "files": 4788,
-   "mb": 95,
-   "skills": 55
+   "files": 4621,
+   "mb": 93,
+   "skills": 48
   },
   "meta": {
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
@@ -10246,7 +10246,7 @@
   "path": "01 AI Skills & Agents/eyaltoledano - claude-task-master",
   "repo": "eyaltoledano/claude-task-master",
   "local": {
-   "files": 1254,
+   "files": 1234,
    "mb": 14,
    "skills": 0
   },
@@ -10274,8 +10274,8 @@
   "path": "01 AI Skills & Agents/musistudio - claude-code-router",
   "repo": "musistudio/claude-code-router",
   "local": {
-   "files": 901,
-   "mb": 57,
+   "files": 864,
+   "mb": 53,
    "skills": 0
   },
   "meta": {
@@ -10295,8 +10295,8 @@
   "path": "01 AI Skills & Agents/pingdotgg - t3code",
   "repo": "pingdotgg/t3code",
   "local": {
-   "files": 40765,
-   "mb": 469,
+   "files": 39394,
+   "mb": 457,
    "skills": 41
   },
   "meta": {
@@ -10324,7 +10324,7 @@
   "repo": "ccusage/ccusage",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 1730,
+   "files": 1727,
    "mb": 27,
    "skills": 19
   },
@@ -10374,7 +10374,7 @@
   "repo": "DietrichGebert/ponytail",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 234,
+   "files": 230,
    "mb": 13,
    "skills": 14
   },
@@ -10403,9 +10403,9 @@
   "repo": "ayghri/i-have-adhd",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 90,
+   "files": 89,
    "mb": 1,
-   "skills": 2
+   "skills": 1
   },
   "meta": {
    "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
@@ -10432,9 +10432,9 @@
   "repo": "headroomlabs-ai/headroom",
   "warning": "3 agent hook file(s): read before installing",
   "local": {
-   "files": 3000,
+   "files": 2999,
    "mb": 80,
-   "skills": 2
+   "skills": 1
   },
   "meta": {
    "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
@@ -10489,7 +10489,7 @@
   "repo": "mvanhorn/last30days-skill",
   "warning": "2 agent hook file(s): read before installing",
   "local": {
-   "files": 984,
+   "files": 990,
    "mb": 46,
    "skills": 1
   },
@@ -10517,8 +10517,8 @@
   "path": "01 AI Skills & Agents/tt-a1i - archify",
   "repo": "tt-a1i/archify",
   "local": {
-   "files": 2417,
-   "mb": 201,
+   "files": 2354,
+   "mb": 186,
    "skills": 6
   },
   "meta": {
@@ -10546,9 +10546,9 @@
   "repo": "Graphify-Labs/graphify",
   "warning": "2 agent hook file(s): read before installing",
   "local": {
-   "files": 1436,
-   "mb": 35,
-   "skills": 1
+   "files": 1166,
+   "mb": 32,
+   "skills": 0
   },
   "meta": {
    "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
@@ -10574,8 +10574,8 @@
   "path": "01 AI Skills & Agents/oraios - serena",
   "repo": "oraios/serena",
   "local": {
-   "files": 1224,
-   "mb": 10,
+   "files": 1206,
+   "mb": 9,
    "skills": 0
   },
   "meta": {
@@ -10603,7 +10603,7 @@
   "repo": "elementalsouls/Claude-BugHunter",
   "warning": "offensive security and red-team skills; only against targets you are authorised to test",
   "local": {
-   "files": 478,
+   "files": 474,
    "mb": 6,
    "skills": 87
   },
@@ -10631,9 +10631,9 @@
   "path": "01 AI Skills & Agents/blader - humanizer",
   "repo": "blader/humanizer",
   "local": {
-   "files": 23,
+   "files": 22,
    "mb": 0,
-   "skills": 2
+   "skills": 1
   },
   "meta": {
    "desc": "Agent skill that removes signs of AI-generated writing from text",
@@ -10660,9 +10660,9 @@
   "repo": "career-ops-hq/career-ops",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 5924,
-   "mb": 81,
-   "skills": 11
+   "files": 5881,
+   "mb": 80,
+   "skills": 8
   },
   "meta": {
    "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
@@ -10688,7 +10688,7 @@
   "path": "01 AI Skills & Agents/hugohe3 - ppt-master",
   "repo": "hugohe3/ppt-master",
   "local": {
-   "files": 13205,
+   "files": 13193,
    "mb": 78,
    "skills": 1
   },
@@ -10716,7 +10716,7 @@
   "path": "01 AI Skills & Agents/Official Vendors/github - spec-kit",
   "repo": "github/spec-kit",
   "local": {
-   "files": 1100,
+   "files": 1098,
    "mb": 19,
    "skills": 2
   },
@@ -10744,7 +10744,7 @@
   "path": "01 AI Skills & Agents/Official Vendors/microsoft - markitdown",
   "repo": "microsoft/markitdown",
   "local": {
-   "files": 203,
+   "files": 201,
    "mb": 28,
    "skills": 0
   },
@@ -10772,9 +10772,9 @@
   "path": "01 AI Skills & Agents/Official Vendors/upstash - context7",
   "repo": "upstash/context7",
   "local": {
-   "files": 667,
+   "files": 652,
    "mb": 27,
-   "skills": 10
+   "skills": 6
   },
   "meta": {
    "desc": "Context7 Platform -- Up-to-date docs for AI agents",
@@ -10826,9 +10826,9 @@
   "path": "01 AI Skills & Agents/Official Vendors/exa-labs - exa-mcp-server",
   "repo": "exa-labs/exa-mcp-server",
   "local": {
-   "files": 89,
+   "files": 87,
    "mb": 1,
-   "skills": 4
+   "skills": 2
   },
   "meta": {
    "desc": "Exa MCP for web search and web crawling!",
@@ -10854,7 +10854,7 @@
   "path": "01 AI Skills & Agents/Official Vendors/obsidianmd - obsidian-skills",
   "repo": "obsidianmd/obsidian-skills",
   "local": {
-   "files": 30,
+   "files": 29,
    "mb": 0,
    "skills": 7
   },
@@ -10882,9 +10882,9 @@
   "path": "08 UX & UI Design/nextlevelbuilder - ui-ux-pro-max-skill",
   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
   "local": {
-   "files": 794,
-   "mb": 24,
-   "skills": 13
+   "files": 392,
+   "mb": 10,
+   "skills": 7
   },
   "meta": {
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -10910,7 +10910,7 @@
   "path": "08 UX & UI Design/Leonxlnx - taste-skill",
   "repo": "Leonxlnx/taste-skill",
   "local": {
-   "files": 1665,
+   "files": 1628,
    "mb": 37,
    "skills": 1
   },
@@ -10939,9 +10939,9 @@
   "repo": "pbakaus/impeccable",
   "warning": "6 agent hook file(s): read before installing",
   "local": {
-   "files": 5285,
-   "mb": 102,
-   "skills": 26
+   "files": 3999,
+   "mb": 58,
+   "skills": 24
   },
   "meta": {
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
@@ -10966,7 +10966,7 @@
   "path": "08 UX & UI Design/Nutlope - hallmark",
   "repo": "Nutlope/hallmark",
   "local": {
-   "files": 860,
+   "files": 839,
    "mb": 66,
    "skills": 1
   },
@@ -10987,7 +10987,7 @@
   "path": "08 UX & UI Design/emilkowalski - skills",
   "repo": "emilkowalski/skills",
   "local": {
-   "files": 41,
+   "files": 40,
    "mb": 1,
    "skills": 22
   },
@@ -11015,7 +11015,7 @@
   "path": "08 UX & UI Design/cathrynlavery - diagram-design",
   "repo": "cathrynlavery/diagram-design",
   "local": {
-   "files": 847,
+   "files": 822,
    "mb": 36,
    "skills": 1
   },
@@ -11044,9 +11044,9 @@
   "repo": "heygen-com/hyperframes",
   "warning": "2 agent hook file(s): read before installing",
   "local": {
-   "files": 11868,
-   "mb": 316,
-   "skills": 30
+   "files": 11273,
+   "mb": 211,
+   "skills": 24
   },
   "meta": {
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -11072,9 +11072,9 @@
   "path": "09 Popular Stacks/Local AI & Media/OpenMontageInc - OpenMontage",
   "repo": "OpenMontageInc/OpenMontage",
   "local": {
-   "files": 2304,
-   "mb": 90,
-   "skills": 141
+   "files": 1667,
+   "mb": 78,
+   "skills": 97
   },
   "meta": {
    "desc": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
@@ -11100,8 +11100,8 @@
   "path": "09 Popular Stacks/Local AI & Media/lemomo-ai - lemo-opuscar",
   "repo": "lemomo-ai/lemo-opuscar",
   "local": {
-   "files": 3950,
-   "mb": 143,
+   "files": 3760,
+   "mb": 134,
    "skills": 2
   },
   "meta": {
@@ -11128,7 +11128,7 @@
   "path": "09 Popular Stacks/Local AI & Media/kajisho5 - ffmpeg-skill",
   "repo": "kajisho5/ffmpeg-skill",
   "local": {
-   "files": 625,
+   "files": 621,
    "mb": 66,
    "skills": 19
   },
@@ -11156,7 +11156,7 @@
   "path": "11 Business Integrations/Automation & API Specs/czlonkowski - n8n-mcp",
   "repo": "czlonkowski/n8n-mcp",
   "local": {
-   "files": 1014,
+   "files": 1008,
    "mb": 112,
    "skills": 15
   },
@@ -11183,7 +11183,7 @@
   "repo": "morluto/rea",
   "warning": "reverse-engineering tool: only inspect software you're allowed to (check its licence and terms)",
   "local": {
-   "files": 10797,
+   "files": 10747,
    "mb": 150,
    "skills": 8
   },
@@ -11211,7 +11211,7 @@
   "path": "01 AI Skills & Agents/addyosmani - agent-skills",
   "repo": "addyosmani/agent-skills",
   "local": {
-   "files": 290,
+   "files": 262,
    "mb": 1,
    "skills": 26
   },
@@ -11239,7 +11239,7 @@
   "path": "01 AI Skills & Agents/convex - chef",
   "repo": "convex/chef",
   "local": {
-   "files": 451,
+   "files": 444,
    "mb": 12,
    "skills": 0
   },
@@ -11261,7 +11261,7 @@
   "repo": "dyad-sh/dyad",
   "warning": "1 agent hook file(s): read before installing",
   "local": {
-   "files": 4279,
+   "files": 4158,
    "mb": 42,
    "skills": 24
   },
@@ -11289,8 +11289,8 @@
   "path": "01 AI Skills & Agents/Kilo-Org - kilocode",
   "repo": "Kilo-Org/kilocode",
   "local": {
-   "files": 11295,
-   "mb": 127,
+   "files": 11063,
+   "mb": 125,
    "skills": 17
   },
   "meta": {
@@ -11343,8 +11343,8 @@
   "path": "08 UX & UI Design/juliangarnier - anime",
   "repo": "juliangarnier/anime",
   "local": {
-   "files": 546,
-   "mb": 8,
+   "files": 540,
+   "mb": 7,
    "skills": 0
   },
   "meta": {
@@ -11371,7 +11371,7 @@
   "path": "10 Marketing & Growth/Social & Content/youtube - api-samples",
   "repo": "youtube/api-samples",
   "local": {
-   "files": 180,
+   "files": 173,
    "mb": 1,
    "skills": 0
   },
@@ -11392,7 +11392,7 @@
   "path": "10 Marketing & Growth/Social & Content/xai-org - x-algorithm",
   "repo": "xai-org/x-algorithm",
   "local": {
-   "files": 2455,
+   "files": 2435,
    "mb": 23,
    "skills": 0
   },
@@ -11533,7 +11533,7 @@
   "repo": "davidteather/TikTok-Api",
   "warning": "unofficial TikTok scraper: breaks TikTok's terms; use for light trend research only, never on your own account",
   "local": {
-   "files": 109,
+   "files": 108,
    "mb": 1,
    "skills": 0
   },
@@ -11619,7 +11619,7 @@
   "repo": "D4Vinci/Scrapling",
   "warning": "gets past bot-protection pages: respect each site's terms and robots.txt, scrape only what you're allowed to",
   "local": {
-   "files": 724,
+   "files": 720,
    "mb": 11,
    "skills": 1
   },
@@ -11674,7 +11674,7 @@
   "path": "07 Games/Agent Skills & Lists/img2threejs - img2threejs",
   "repo": "img2threejs/img2threejs",
   "local": {
-   "files": 545,
+   "files": 542,
    "mb": 8,
    "skills": 1
   },
@@ -11702,7 +11702,7 @@
   "path": "10 Marketing & Growth/Ads & Analytics/googleads - google-ads-api-developer-assistant",
   "repo": "googleads/google-ads-api-developer-assistant",
   "local": {
-   "files": 61,
+   "files": 59,
    "mb": 0,
    "skills": 10
   },
@@ -11744,7 +11744,7 @@
   "path": "10 Marketing & Growth/Ads & Analytics/BingAds - BingAds-Python-SDK",
   "repo": "BingAds/BingAds-Python-SDK",
   "local": {
-   "files": 1814,
+   "files": 1811,
    "mb": 11,
    "skills": 0
   },
@@ -11828,8 +11828,8 @@
   "path": "10 Marketing & Growth/Growth Tools/baptisteArno - typebot.io",
   "repo": "baptisteArno/typebot.io",
   "local": {
-   "files": 4349,
-   "mb": 321,
+   "files": 4213,
+   "mb": 308,
    "skills": 5
   },
   "meta": {
@@ -11856,8 +11856,8 @@
   "path": "10 Marketing & Growth/Growth Tools/novuhq - novu",
   "repo": "novuhq/novu",
   "local": {
-   "files": 13210,
-   "mb": 261,
+   "files": 13096,
+   "mb": 265,
    "skills": 38
   },
   "meta": {
@@ -11884,9 +11884,9 @@
   "path": "10 Marketing & Growth/Growth Tools/calcom - cal.diy",
   "repo": "calcom/cal.diy",
   "local": {
-   "files": 7712,
-   "mb": 207,
-   "skills": 5
+   "files": 7163,
+   "mb": 173,
+   "skills": 3
   },
   "meta": {
    "desc": "Scheduling infrastructure for absolutely everyone.",
@@ -11940,8 +11940,8 @@
   "path": "10 Marketing & Growth/Landing Pages/puckeditor - puck",
   "repo": "puckeditor/puck",
   "local": {
-   "files": 930,
-   "mb": 4,
+   "files": 865,
+   "mb": 3,
    "skills": 0
   },
   "meta": {
@@ -11996,8 +11996,8 @@
   "path": "11 Business Integrations/E-commerce/medusajs - medusa",
   "repo": "medusajs/medusa",
   "local": {
-   "files": 25658,
-   "mb": 393,
+   "files": 23980,
+   "mb": 374,
    "skills": 11
   },
   "meta": {
@@ -12025,9 +12025,9 @@
   "repo": "openai/plugins",
   "warning": "figma plugin has a PostToolUse hook; boltz setup pipes an install script to iex; codex-security ships native .node binaries: read before installing",
   "local": {
-   "files": 5791,
-   "mb": 72,
-   "skills": 566
+   "files": 4665,
+   "mb": 67,
+   "skills": 563
   },
   "meta": {
    "desc": "OpenAI Plugins",
@@ -12047,9 +12047,9 @@
   "repo": "awslabs/cli-agent-orchestrator",
   "warning": "docs and profiles run agents with --dangerously-skip-permissions / bypassPermissions: read before installing",
   "local": {
-   "files": 3575,
-   "mb": 78,
-   "skills": 66
+   "files": 3383,
+   "mb": 77,
+   "skills": 28
   },
   "meta": {
    "desc": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
@@ -12076,7 +12076,7 @@
   "repo": "rtk-ai/rtk",
   "warning": "install docs pipe a script to the shell: install from a release and check its checksum instead",
   "local": {
-   "files": 1012,
+   "files": 1009,
    "mb": 15,
    "skills": 12
   },
@@ -12104,7 +12104,7 @@
   "path": "07 Games/Engines & Frameworks/jrouwe - JoltPhysics",
   "repo": "jrouwe/JoltPhysics",
   "local": {
-   "files": 1326,
+   "files": 1324,
    "mb": 37,
    "skills": 0
   },
@@ -12132,7 +12132,7 @@
   "path": "07 Games/Godot/TokisanGames - Terrain3D",
   "repo": "TokisanGames/Terrain3D",
   "local": {
-   "files": 453,
+   "files": 452,
    "mb": 50,
    "skills": 0
   },
@@ -12161,7 +12161,7 @@
   "repo": "effekseer/Effekseer",
   "warning": "ships prebuilt .exe tools (flatc, model converter): use the official release instead of running them",
   "local": {
-   "files": 2542,
+   "files": 2416,
    "mb": 81,
    "skills": 0
   },
@@ -12188,7 +12188,7 @@
   "path": "07 Games/Godot/Zylann - godot_voxel",
   "repo": "Zylann/godot_voxel",
   "local": {
-   "files": 1369,
+   "files": 1360,
    "mb": 50,
    "skills": 0
   },
@@ -12209,7 +12209,7 @@
   "path": "07 Games/Engines & Frameworks/recastnavigation - recastnavigation",
   "repo": "recastnavigation/recastnavigation",
   "local": {
-   "files": 210,
+   "files": 202,
    "mb": 9,
    "skills": 0
   },
@@ -12237,8 +12237,8 @@
   "path": "07 Games/Engines & Frameworks/zeux - meshoptimizer",
   "repo": "zeux/meshoptimizer",
   "local": {
-   "files": 118,
-   "mb": 3,
+   "files": 43,
+   "mb": 1,
    "skills": 0
   },
   "meta": {
@@ -12265,8 +12265,8 @@
   "path": "07 Games/Engines & Frameworks/guillaumeblanc - ozz-animation",
   "repo": "guillaumeblanc/ozz-animation",
   "local": {
-   "files": 711,
-   "mb": 130,
+   "files": 687,
+   "mb": 129,
    "skills": 0
   },
   "meta": {
@@ -12322,8 +12322,8 @@
   "repo": "RodZill4/material-maker",
   "warning": "bundles GodotSteam and Steam API .dll/.so files: get the app from the official release",
   "local": {
-   "files": 2948,
-   "mb": 128,
+   "files": 2940,
+   "mb": 123,
    "skills": 0
   },
   "meta": {
@@ -12351,8 +12351,8 @@
   "repo": "bkaradzic/bgfx",
   "warning": "ships prebuilt shader compiler .exe/.dll files: use them only from a build you trust",
   "local": {
-   "files": 5211,
-   "mb": 263,
+   "files": 4695,
+   "mb": 262,
    "skills": 0
   },
   "meta": {
@@ -12392,9 +12392,9 @@
    "status": "active"
   },
   "local": {
-   "files": 363,
-   "mb": 2,
-   "skills": 112
+   "files": 286,
+   "mb": 1,
+   "skills": 64
   }
  },
  {
@@ -12421,7 +12421,7 @@
    "status": "active"
   },
   "local": {
-   "files": 180,
+   "files": 179,
    "mb": 6,
    "skills": 0
   }
@@ -12470,7 +12470,7 @@
    "status": "active"
   },
   "local": {
-   "files": 513,
+   "files": 512,
    "mb": 6,
    "skills": 3
   }
@@ -12491,7 +12491,7 @@
    "status": "active"
   },
   "local": {
-   "files": 32,
+   "files": 30,
    "mb": 11,
    "skills": 0
   }
@@ -12540,7 +12540,7 @@
    "status": "active"
   },
   "local": {
-   "files": 493,
+   "files": 481,
    "mb": 9,
    "skills": 0
   }
@@ -12584,8 +12584,8 @@
    "status": "active"
   },
   "local": {
-   "files": 375,
-   "mb": 41,
+   "files": 363,
+   "mb": 39,
    "skills": 1
   }
  },
@@ -12594,9 +12594,9 @@
   "repo": "OthmanAdi/planning-with-files",
   "warning": "agent hooks for Claude Code, Codex and Cursor run its scripts on every tool call (Codex ones are base64-encoded PowerShell that call its own pwf-hook.cmd): read them before installing",
   "local": {
-   "files": 858,
-   "mb": 36,
-   "skills": 19
+   "files": 503,
+   "mb": 29,
+   "skills": 18
   },
   "meta": {
    "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
@@ -12623,9 +12623,9 @@
   "repo": "every-app/open-seo",
   "warning": "needs your own paid DataForSEO API key; each rank-grid point is a paid call",
   "local": {
-   "files": 2728,
+   "files": 2799,
    "mb": 48,
-   "skills": 41
+   "skills": 29
   },
   "meta": {
    "desc": "Open source alternative to Semrush and Ahrefs",
@@ -12652,8 +12652,8 @@
   "repo": "AppFlowy-IO/AppFlowy",
   "warning": "AGPL-3.0: shipping a modified version means publishing your source",
   "local": {
-   "files": 4597,
-   "mb": 41,
+   "files": 4268,
+   "mb": 40,
    "skills": 0
   },
   "meta": {
@@ -12681,8 +12681,8 @@
   "repo": "opf/openproject",
   "warning": "GPL-3.0; npm postinstall scripts run on install",
   "local": {
-   "files": 27698,
-   "mb": 490,
+   "files": 27576,
+   "mb": 488,
    "skills": 0
   },
   "meta": {
@@ -12710,7 +12710,7 @@
   "repo": "OpenWhispr/openwhispr",
   "warning": "npm postinstall scripts run on install: read package.json first",
   "local": {
-   "files": 4928,
+   "files": 4893,
    "mb": 123,
    "skills": 7
   },
@@ -12739,8 +12739,8 @@
   "repo": "CapSoftware/Cap",
   "warning": "mixed licence (AGPL plus commercial parts): read LICENSE before reusing code; its CLI installs with irm | iex, don't run that",
   "local": {
-   "files": 6777,
-   "mb": 228,
+   "files": 6703,
+   "mb": 222,
    "skills": 4
   },
   "meta": {
@@ -12767,8 +12767,8 @@
   "path": "10 Marketing & Growth/Social & Content/alchaincyf - huashu-motion",
   "repo": "alchaincyf/huashu-motion",
   "local": {
-   "files": 336,
-   "mb": 55,
+   "files": 291,
+   "mb": 47,
    "skills": 1
   },
   "meta": {
@@ -12795,7 +12795,7 @@
   "path": "07 Games/Engines & Frameworks/jpcy - xatlas",
   "repo": "jpcy/xatlas",
   "local": {
-   "files": 972,
+   "files": 964,
    "mb": 30,
    "skills": 0
   },
@@ -12822,7 +12822,7 @@
   "path": "07 Games/Engines & Frameworks/huxingyi - autoremesher",
   "repo": "huxingyi/autoremesher",
   "local": {
-   "files": 3536,
+   "files": 3509,
    "mb": 36,
    "skills": 0
   },
@@ -12847,8 +12847,8 @@
   "repo": "EL4CTEO/blender-skills",
   "warning": "skills run Python inside Blender: read each script before running",
   "local": {
-   "files": 295,
-   "mb": 27,
+   "files": 266,
+   "mb": 26,
    "skills": 28
   },
   "meta": {
@@ -12896,7 +12896,7 @@
   "path": "07 Games/Networking & Backend/ValveSoftware - GameNetworkingSockets",
   "repo": "ValveSoftware/GameNetworkingSockets",
   "local": {
-   "files": 276,
+   "files": 274,
    "mb": 25,
    "skills": 0
   },
@@ -12923,7 +12923,7 @@
   "path": "07 Games/Networking & Backend/heroiclabs - nakama",
   "repo": "heroiclabs/nakama",
   "local": {
-   "files": 2785,
+   "files": 2756,
    "mb": 61,
    "skills": 0
   },
@@ -12951,7 +12951,7 @@
   "path": "07 Games/Networking & Backend/gschup - ggrs",
   "repo": "gschup/ggrs",
   "local": {
-   "files": 46,
+   "files": 43,
    "mb": 1,
    "skills": 0
   },
@@ -12978,8 +12978,8 @@
   "path": "07 Games/Learning & Design/yairm210 - Unciv",
   "repo": "yairm210/Unciv",
   "local": {
-   "files": 4300,
-   "mb": 68,
+   "files": 3969,
+   "mb": 67,
    "skills": 0
   },
   "meta": {
@@ -13006,8 +13006,8 @@
   "path": "07 Games/Audio/DanielSWolf - rhubarb-lip-sync",
   "repo": "DanielSWolf/rhubarb-lip-sync",
   "local": {
-   "files": 5152,
-   "mb": 143,
+   "files": 5062,
+   "mb": 142,
    "skills": 0
   },
   "meta": {
@@ -13033,7 +13033,7 @@
   "path": "07 Games/Unity/game-ci - unity-builder",
   "repo": "game-ci/unity-builder",
   "local": {
-   "files": 100,
+   "files": 83,
    "mb": 8,
    "skills": 0
   },
@@ -13061,8 +13061,8 @@
   "path": "07 Games/Learning & Design/pixelnest - presskit.html",
   "repo": "pixelnest/presskit.html",
   "local": {
-   "files": 130,
-   "mb": 13,
+   "files": 102,
+   "mb": 9,
    "skills": 0
   },
   "meta": {
@@ -13089,7 +13089,7 @@
   "path": "09 Popular Stacks/Node & NestJS/vitejs - vite",
   "repo": "vitejs/vite",
   "local": {
-   "files": 3038,
+   "files": 2661,
    "mb": 18,
    "skills": 0
   },
@@ -13116,7 +13116,7 @@
   "path": "09 Popular Stacks/Node & NestJS/GoogleChrome - workbox",
   "repo": "GoogleChrome/workbox",
   "local": {
-   "files": 749,
+   "files": 715,
    "mb": 4,
    "skills": 0
   },
@@ -13144,8 +13144,8 @@
   "path": "05 Platforms/Cross-platform Mobile/ionic-team - capacitor",
   "repo": "ionic-team/capacitor",
   "local": {
-   "files": 577,
-   "mb": 4,
+   "files": 533,
+   "mb": 3,
    "skills": 0
   },
   "meta": {
@@ -13172,8 +13172,8 @@
   "path": "09 Popular Stacks/Security & Compliance/OWASP - mastg",
   "repo": "OWASP/mastg",
   "local": {
-   "files": 2287,
-   "mb": 81,
+   "files": 2241,
+   "mb": 80,
    "skills": 1
   },
   "meta": {
@@ -13200,7 +13200,7 @@
   "path": "09 Popular Stacks/DevOps & Monitoring/restic - restic",
   "repo": "restic/restic",
   "local": {
-   "files": 1423,
+   "files": 1422,
    "mb": 28,
    "skills": 0
   },
@@ -13228,7 +13228,7 @@
   "path": "09 Popular Stacks/DevOps & Monitoring/louislam - uptime-kuma",
   "repo": "louislam/uptime-kuma",
   "local": {
-   "files": 968,
+   "files": 963,
    "mb": 10,
    "skills": 0
   },
@@ -13256,7 +13256,7 @@
   "path": "01 AI Skills & Agents/Standards & Directories/a2aproject - A2A",
   "repo": "a2aproject/A2A",
   "local": {
-   "files": 158,
+   "files": 159,
    "mb": 4,
    "skills": 0
   },
@@ -13284,7 +13284,7 @@
   "path": "09 Popular Stacks/Testing/cucumber - cucumber-js",
   "repo": "cucumber/cucumber-js",
   "local": {
-   "files": 455,
+   "files": 451,
    "mb": 2,
    "skills": 0
   },
@@ -13309,7 +13309,7 @@
   "path": "04 Reference Lists/endoflife-date - endoflife.date",
   "repo": "endoflife-date/endoflife.date",
   "local": {
-   "files": 604,
+   "files": 602,
    "mb": 3,
    "skills": 0
   },
@@ -13337,8 +13337,8 @@
   "path": "09 Popular Stacks/Security & Compliance/intuitem - ciso-assistant-community",
   "repo": "intuitem/ciso-assistant-community",
   "local": {
-   "files": 5579,
-   "mb": 267,
+   "files": 5520,
+   "mb": 266,
    "skills": 9
   },
   "meta": {
@@ -13366,7 +13366,7 @@
   "path": "11 Business Integrations/Accounting/frappe - erpnext",
   "repo": "frappe/erpnext",
   "local": {
-   "files": 6106,
+   "files": 6083,
    "mb": 207,
    "skills": 0
   },
@@ -13450,7 +13450,7 @@
   "path": "09 Popular Stacks/Security & Compliance/VenusOne-Lee - popia-compliance",
   "repo": "VenusOne-Lee/popia-compliance",
   "local": {
-   "files": 292,
+   "files": 284,
    "mb": 2,
    "skills": 2
   },
@@ -13523,7 +13523,7 @@
   "path": "01 AI Skills & Agents/Standards & Directories/NVIDIA - SkillEvaluator",
   "repo": "NVIDIA/SkillEvaluator",
   "local": {
-   "files": 1564,
+   "files": 1557,
    "mb": 36,
    "skills": 9
   },
@@ -13551,7 +13551,7 @@
   "path": "09 Popular Stacks/Node & NestJS/discordjs - discord.js",
   "repo": "discordjs/discord.js",
   "local": {
-   "files": 1770,
+   "files": 1634,
    "mb": 15,
    "skills": 0
   },
@@ -13579,7 +13579,7 @@
   "path": "07 Games/Agent Skills & Lists/ChiR24 - Unreal_mcp",
   "repo": "ChiR24/Unreal_mcp",
   "local": {
-   "files": 5171,
+   "files": 5170,
    "mb": 107,
    "skills": 0
   },
@@ -13605,8 +13605,8 @@
   "path": "11 Business Integrations/E-commerce/woocommerce - woocommerce",
   "repo": "woocommerce/woocommerce",
   "local": {
-   "files": 15363,
-   "mb": 144,
+   "files": 14807,
+   "mb": 142,
    "skills": 11
   },
   "meta": {

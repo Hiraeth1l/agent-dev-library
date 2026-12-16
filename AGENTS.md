@@ -9,6 +9,7 @@ The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few
 1. Search `VAULT_INDEX.md` with 2-4 related words (`stripe|payments|checkout`). Each line is
    `name | path | github | stars | licence | language | last push | latest release | files | skills | topics | what it is | warning`.
 2. Open only the 1-3 best matches: their README, the one `SKILL.md`, doc page or sample you need. Never list or read whole folders.
+   Identical files are kept once (in the most-starred repo) and hidden elsewhere by `library.py dedupe`. If a file a repo links to is missing locally, look it up in `data/duplicates.json` (`owner/repo/path` -> where the kept copy is).
 3. Prefer the tool maker's own repo (`01 AI Skills & Agents/Official Vendors`, `09 Popular Stacks`, `11 Business Integrations`, or any repo owned by the tool's company), then well-known starters and design systems, then community packs.
 
 ## Save tokens

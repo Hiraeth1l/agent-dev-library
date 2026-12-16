@@ -7,6 +7,7 @@
   python tools/library.py refresh                   re-read GitHub data (stars, archived, renames, last push, latest release)
   python tools/library.py stats   [--filter REGEX]  recount files/size/skills of local copies
   python tools/library.py index                     rebuild VAULT_INDEX.md from data/repos.json
+  python tools/library.py dedupe  [--dry-run]       (all repos) keep one copy of each identical file; hide the rest (data/duplicates.json says where)
 
 GitHub calls use GITHUB_TOKEN (or `gh auth token`) when available; without one GitHub allows 60 calls an hour.
 """
@@ -114,6 +115,76 @@ def cmd_update(rows, rx):
         return f"NEW   {r['repo']} (updated: rescan before trusting it, see SECURITY.md)"
     out = run_all(one, pick(rows, rx), quiet=True)
     print("\n".join(out) if out else "Everything was already up to date.")
+
+
+KEEP_ALWAYS = re.compile(r"(^|/)(licen[cs]e|copying|notice|readme)(\.[^/]*)?$", re.I)
+DUPS = os.path.join(ROOT, "data", "duplicates.json")
+
+
+def tracked_files(d):
+    """(blob id, path) for every non-empty file in HEAD, read from git, so hidden files still count."""
+    p = git("ls-tree", "-r", "-l", "-z", "HEAD", cwd=d)
+    for e in p.stdout.split("\0"):
+        meta, _, path = e.partition("\t")
+        parts = meta.split()
+        if len(parts) == 4 and parts[1] == "blob" and parts[0] != "120000" and parts[3] not in ("-", "0"):
+            yield parts[2], path
+
+
+def sparse_escape(path):
+    s = re.sub(r"([\\*?\[!#])", r"\\\1", path)  # gitignore-style pattern, matched literally
+    return "/" + (s[:-1] + "\\ " if s.endswith(" ") else s)
+
+
+def cmd_dedupe(rows, dry):
+    """Keep one copy of every identical file across all local repos; hide the rest with sparse-checkout."""
+    have = [r for r in rows if present(r)]
+    with cf.ThreadPoolExecutor(16) as ex:
+        files = dict(zip((r["repo"] for r in have), ex.map(lambda r: list(tracked_files(local(r))), have)))
+    # repos unpacked from a tar (names Windows can't store) can't use sparse-checkout, and update would undo it
+    skip = {repo for repo, fs in files.items() if any(BAD_NAME.search(p) or "\n" in p for _, p in fs)}
+    stars = {r["repo"]: (r.get("meta") or {}).get("stars") or 0 for r in have}
+    copies = {}
+    for repo, fs in files.items():
+        for blob, path in fs:
+            if repo not in skip and not KEEP_ALWAYS.search(path):
+                copies.setdefault(blob, []).append((repo, path))
+    hide, where = {}, {}
+    for blob, c in copies.items():
+        if len(c) < 2:
+            continue
+        c.sort(key=lambda x: (-stars[x[0]], len(x[1]), x[0], x[1]))  # most-starred repo keeps it, then shortest path
+        for repo, path in c[1:]:
+            hide.setdefault(repo, []).append(path)
+            where[f"{repo}/{path}"] = f"{c[0][0]}/{c[0][1]}"
+    total = sum(len(f) for f in files.values())
+    print(f"{total} files in {len(have)} repos; {len(where)} are copies of a file kept elsewhere, in {len(hide)} repos"
+          f" ({len(skip)} repos with names Windows can't store were left as they are)")
+    for repo, fs in files.items():
+        if fs and len(hide.get(repo, [])) == len(fs):
+            print(f"ALL-COPY {repo} (every file exists in another repo: consider removing it)")
+    if dry:
+        return
+    def one(r):
+        d, paths = local(r), sorted(hide.get(r["repo"], []))
+        sparse = ["git", "-c", "core.longpaths=true", "-c", "core.ignorecase=false", "sparse-checkout"]
+        if not paths:
+            if git("config", "--get", "core.sparseCheckout", cwd=d).stdout.strip() != "true":
+                return None
+            p = subprocess.run(sparse + ["disable"], cwd=d, env=GIT_ENV, capture_output=True)
+        else:
+            patterns = "/*\n" + "".join("!" + sparse_escape(x) + "\n" for x in paths)
+            p = subprocess.run(sparse + ["set", "--no-cone", "--stdin"], cwd=d, env=GIT_ENV,
+                               input=patterns.encode("utf-8"), capture_output=True)
+        if p.returncode:
+            for x in paths:
+                where.pop(f"{r['repo']}/{x}", None)
+            return f"FAIL  {r['repo']} :: {p.stderr.decode('utf-8', 'replace').strip()[-200:]}"
+        return f"HID   {r['repo']} ({len(paths)} copies)"
+    out = run_all(one, have, quiet=True)
+    print("\n".join(o for o in out if o.startswith("FAIL")) or f"{len(out)} repos changed, no failures.")
+    with open(DUPS, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(where.items())), f, indent=0, ensure_ascii=False)
 
 
 def token():
@@ -243,6 +314,8 @@ def run_all(fn, rows, quiet=False, workers=6):
 
 
 def selftest():
+    assert sparse_escape("a/[x] #1!.md") == "/a/\\[x] \\#1\\!.md" and sparse_escape("b ") == "/b\\ "
+    assert KEEP_ALWAYS.search("x/LICENSE.txt") and KEEP_ALWAYS.search("README.md") and not KEEP_ALWAYS.search("docs/license-check.py")
     assert BAD_NAME.search("svelte:a11y.md") and BAD_NAME.search("sources/||") and not BAD_NAME.search("ok/name.md")
     assert cell("a | b\n c") == "a / b c" and cell("") == "-"
     assert safe_name("Section 01: Intro.md") == "Section 01 - Intro.md" and safe_name("sources/||") == "sources/__"
@@ -252,7 +325,8 @@ def selftest():
 def main():
     selftest()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["check", "update", "restore", "refresh", "stats", "index"])
+    ap.add_argument("command", choices=["check", "update", "restore", "refresh", "stats", "index", "dedupe"])
+    ap.add_argument("--dry-run", action="store_true", help="dedupe: only count, change nothing")
     ap.add_argument("--filter", help="regex on folder path or owner/repo")
     a = ap.parse_args()
     rows = load()
@@ -261,7 +335,7 @@ def main():
         return 1
     {"check": lambda: cmd_check(rows, a.filter), "update": lambda: cmd_update(rows, a.filter),
      "restore": lambda: cmd_restore(rows, a.filter), "refresh": lambda: cmd_refresh(rows),
-     "stats": lambda: cmd_stats(rows, a.filter), "index": lambda: cmd_index(rows)}[a.command]()
+     "stats": lambda: cmd_stats(rows, a.filter), "index": lambda: cmd_index(rows), "dedupe": lambda: cmd_dedupe(rows, a.dry_run)}[a.command]()
 
 
 if __name__ == "__main__":

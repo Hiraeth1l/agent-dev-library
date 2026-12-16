@@ -144,6 +144,10 @@ def cmd_dedupe(rows, dry):
     # repos unpacked from a tar (names Windows can't store) can't use sparse-checkout, and update would undo it
     skip = {repo for repo, fs in files.items() if any(BAD_NAME.search(p) or "\n" in p for _, p in fs)}
     stars = {r["repo"]: (r.get("meta") or {}).get("stars") or 0 for r in have}
+    folder = {r["repo"]: r["path"] for r in have}
+    docs = [os.path.join(ROOT, "AGENTS.md")] + [os.path.join(ROOT, "00 Glossary", f) for f in os.listdir(os.path.join(ROOT, "00 Glossary"))]
+    refs = {m.rstrip("/") for f in docs if f.endswith(".md") for m in re.findall(r"`(\d\d [^`]+?)`", open(f, encoding="utf-8").read())}
+    linked = lambda path: any(path == x or path.startswith(x + "/") for x in refs)
     copies = {}
     for repo, fs in files.items():
         for blob, path in fs:
@@ -153,7 +157,8 @@ def cmd_dedupe(rows, dry):
     for blob, c in copies.items():
         if len(c) < 2:
             continue
-        c.sort(key=lambda x: (-stars[x[0]], len(x[1]), x[0], x[1]))  # most-starred repo keeps it, then shortest path
+        # a copy the glossary or AGENTS.md links to wins, then the most-starred repo, then the shortest path
+        c.sort(key=lambda x: (not linked(f"{folder[x[0]]}/{x[1]}"), -stars[x[0]], len(x[1]), x[0], x[1]))
         for repo, path in c[1:]:
             hide.setdefault(repo, []).append(path)
             where[f"{repo}/{path}"] = f"{c[0][0]}/{c[0][1]}"

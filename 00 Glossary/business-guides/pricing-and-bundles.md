@@ -4,7 +4,7 @@ Use when: you have sales, cost and competitor data and must find items priced to
 Not for: setting software plan tiers from scratch, or price rules for regulated goods.
 Checked: 2026-12-22
 
-This is not legal advice. "House rule" means this guide's judgement, not research. Keep all prices net of sales tax or VAT, or the margins will be wrong.
+This is not legal advice. "House rule" means this guide's judgement, not research. Keep pocket price, costs and contribution net of sales tax or VAT, or the margins will be wrong. Only the customer price and competitor price in Step 1 include VAT and delivery.
 
 ## Why price comes first
 In a study of the average economics of 2,463 companies, a 1% better price with no loss of volume raised operating profit by 11.1%. A 1% rise in volume gave 3.3% ([Marn and Rosiello, 1992, Exhibit 1](https://pages.charlotte.edu/wp-content/uploads/sites/868/2014/12/ManagingPrice.pdf)). It is an old average. Use your own numbers for any decision.
@@ -27,7 +27,8 @@ Collect competitor prices only from public places, such as shelves and websites.
 contribution (C)        = pocket price - all variable cost per unit
 contribution margin %   = C / pocket price
 markup %                = (price - cost) / cost      (cost 60, price 100: margin 40%, markup 67%)
-price for target margin = variable cost / (1 - target margin %)
+price for target margin = fixed variable cost / (1 - target margin % - fee % of price)
+                          (cost 60, fee 4%, target 40%: 60 / 0.56 = 107.14)
 
 volume you can lose after a rise = 1 - (old C / new C)
 extra volume needed after a cut  = (old C / new C) - 1
@@ -143,9 +144,9 @@ Rules to check before charging repeatedly:
 Amendments checked: the one amending Act that [gov.za lists](https://www.gov.za/documents/consumer-protection-act) changes only s71 of the South African Act ([Act 19 of 2014, Schedule](https://www.parliament.gov.za/storage/app/media/Acts/2014/Act_19_of_2014_National_Credit_Amendment_Act.pdf)), and the [2026 amendment regulations](https://faolex.fao.org/docs/pdf/saf247485.pdf) leave regulation 5 alone. Unconfirmed: any other change between 2011 and 2026.
 
 ## Worked example
-All numbers are invented, in currency units (CU), net of tax.
+All numbers are invented, in currency units (CU), net of tax unless stated.
 
-**Underpriced item.** Price 100, cost 60, fee 4%. C = 100 - 60 - 4 = 36. Three competitors have a median of 115, and cost rose 9% since the last price change. Two flags. New price 108: C = 108 - 60 - 4.32 = 43.68. Volume you can lose = 1 - 36 / 43.68 = 17.6%. At 1,000 units a year and a 5% loss: 950 x 43.68 = 41,496 against 36,000. Test it.
+**Underpriced item.** Pocket price 100, cost 60, fee 4%. The customer pays 115: 15% VAT, free delivery, and the seller's delivery cost is ignored here. C = 100 - 60 - 4 = 36. Three competitors have a median of 132 on the same basis, so ours is 13% lower, and cost rose 9% since the last price change. Two flags. New pocket price 108 (customer pays 124.20): C = 108 - 60 - 4.32 = 43.68. Volume you can lose = 1 - 36 / 43.68 = 17.6%. At 1,000 units a year and a 5% loss: 950 x 43.68 = 41,496 against 36,000. Test it.
 
 **Pair.** 2,000 orders. A is in 300, B in 400, both in 120. Support = 6%. Confidence A to B = 40%, B to A = 30%. Lift = 0.40 / 0.20 = 2.0. Chance alone would give 60 joint orders. Good fit, and 60% of A buyers still miss B.
 

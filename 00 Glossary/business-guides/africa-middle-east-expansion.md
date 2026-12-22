@@ -10,12 +10,12 @@ Checked: 2026-12-22
 
 ## Steps
 
-1. Score the markets with the table below. Pick one.
-2. Find the tariff (HS) code of each product. Duty, permits and origin rules all depend on it.
-3. Register as an exporter with SARS, or confirm you are exempt.
-4. Check which trade agreement gives your buyer a lower duty, and whether your goods meet its origin rule.
+1. Find the tariff (HS) code of each product. Duty, permits and origin rules all depend on it.
+2. For two or three candidate markets, look up product certification, duty, and which trade agreement lowers that duty. Check that your goods meet its origin rule.
+3. Score those markets with the table below. Pick one.
+4. Register as an exporter with SARS, or confirm you are exempt.
 5. Decide who pays import VAT and duty. Show it before checkout.
-6. Check product certification before you quote.
+6. Recheck certification for the exact goods before you quote.
 7. Set up the local payment method and the export proceeds process with your bank.
 8. Check data-protection transfer rules before customer data moves.
 9. Ship a small paid test. Compare the real landed cost with the quote.
@@ -72,7 +72,8 @@ Notes:
 |---|---|---|
 | Kenya | Goods from Africa are inspected on arrival, at 0.6% of CIF value. Get test reports from an ISO/IEC 17025 laboratory and a free sale certificate before you ship. Used vehicles and parts: ask KEBS, a different contract may apply | [SGS Kenya, March 2026](https://www.sgs.com/en-ke/news/2026/03/pca-2026-q1-three-year-kenyan-pvoc-contract-awarded-for-2026-2029-cycle), certification firm. The [KEBS manual v15](https://www.kebs.org/wp-content/uploads/2026/02/PVOC-MANUAL-VERSION-15.pdf) could not be opened |
 | Nigeria | SONCAP documents are mandatory for customs clearance of regulated goods | [SON](https://son.gov.ng/soncapservice) |
-| Namibia and Botswana | Unconfirmed: product certification and import permit rules. Ask the Namibian Standards Institution or the Botswana Bureau of Standards, and your customs broker, before you ship | None yet |
+| Botswana | Listed products need a certificate of conformity before shipment, and the importer applies to the Bureau of Standards (BOBS) at least 14 days before arrival. No exemption for South African goods was found. Some products may be exempted, including general products up to USD 200 CIF in total per importer in 30 days, and personal effects: confirm with BOBS. Arriving without the certificate from a country with an appointed agency costs 15% of CIF value plus fees. South Africa has one (SABS, on the October 2024 list), so expect it to apply. The April 2026 list covers appliances, cables, chargers, LED lamps, detergents, tyres and some packed food, among others. Check each product. Fresh produce: the 8 December 2025 notice lists 16 restricted lines until further notice | [2023 Regulations, regs 9, 11, 15 and 26, Schedule IV](https://bobstandards.bw/wp-content/uploads/2023/10/Standards-Compulsory-Standards-Regulations-2023-1.pdf), [BOBS product list](https://bobstandards.bw/regulated-products-2/), [designated agencies](https://bobstandards.bw/wp-content/uploads/2025/02/RC-CS-P02-A01-List-of-Designated-Agencies.pdf), [produce notice](https://www.tralac.org/documents/resources/by-country/botswana/6311-botswana-updated-list-of-commodities-restricted-for-importation-8-december-2025/file.html). Unconfirmed: whether the produce list has changed since |
+| Namibia | Standards are voluntary unless a regulation makes one compulsory. Two are cement (foreign-made cement needs a licence from the Namibian Standards Institution, NSI) and alcohol-based hand sanitiser (importers must meet the 2020 rules). Fresh vegetables: import rules change monthly. Unconfirmed: that no general pre-shipment certificate exists (none was found; ask NSI in writing), and current permit rules for poultry, dairy, eggs and second-hand goods | [Standards Act 18 of 2005, s 20](https://www.nsi.com.na/wp-content/uploads/2026/03/Standards-Act-18-of-2005.pdf), [Cement Regulations 2019](https://www.nsi.com.na/wp-content/uploads/2026/03/6993-Gov-N259.pdf), [Hand sanitiser regulations 2020](https://www.nsi.com.na/wp-content/uploads/2026/03/7201-Gov-N114-Alcohol-based-hand-sanitisers-regulations.pdf), [Agronomic Board notice, November 2026](https://www.nab.com.na/wp-content/uploads/2026/10/DOCHMD03-Close-and-open-border-notice_-01-30-November-2026.pdf) |
 | UAE | Regulated products need an ECAS or EQM certificate | [SGS, certification firm](https://www.sgs.com/en-ae/news/2024/06/pca-2024-q2-navigating-uae-product-conformity-understanding-ecas-and-eqm-certification) |
 | Saudi Arabia | Product and shipment certificates through SABER. Unregulated goods use a self-declaration by the importer | [US trade department](https://www.trade.gov/country-commercial-guides/saudi-arabia-standards-trade) |
 
@@ -135,7 +136,7 @@ Namibia import VAT estimate: (R900 + 10%) x 15% = R148.50, if that beats market 
 ## First test
 
 - 20 to 30 paid orders or 60 days, whichever comes first.
-- Pass: landed cost within 5% of quote, 95% delivered on the promised date, refused parcels under 3%, export proof on file for every zero-rated sale. These marks are judgement calls.
+- Pass: landed cost within 5% of quote, no more than 1 late and 1 refused parcel, export proof on file for every zero-rated sale. These marks are judgement calls.
 - Fail on any: fix it once, retest, then move to the next market.
 
 ## Sources

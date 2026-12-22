@@ -102,7 +102,7 @@ Priority = count x severity. Safety, fraud, privacy and discrimination go to the
 7. Report a fake through the platform's own form, with evidence. Reply politely while you wait.
 8. Do not paste the same text everywhere. A person approves replies on legal, safety or press matters.
 
-Template: "Thank you for telling us. Your order arrived nine days late and we did not update you. That is our fault. We have refunded the delivery fee and changed the courier. Please contact [support route] with your order number so we can check the rest."
+Template: "Thank you for telling us. Late delivery without an update is not good enough, and we are sorry. We have changed how we handle late parcels. Please contact [support route] with your order number so we can look into this and put it right."
 
 Only use claims that are true for that case.
 

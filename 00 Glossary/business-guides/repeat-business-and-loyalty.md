@@ -15,7 +15,8 @@ Input table: `orders(customer_id, ordered_on date, net_amount numeric, status te
 WITH params AS (SELECT DATE '2026-12-01' AS as_of, DATE '2024-12-01' AS window_start),
 paid AS (
   SELECT o.customer_id, o.ordered_on, o.net_amount FROM orders o CROSS JOIN params p
-  WHERE o.status = 'paid' AND o.customer_id IS NOT NULL AND o.ordered_on >= p.window_start AND o.ordered_on < p.as_of),
+  WHERE o.status = 'paid' AND o.customer_id IS NOT NULL AND o.ordered_on >= p.window_start AND o.ordered_on < p.as_of
+    AND o.net_amount > 0),
 per_customer AS (
   SELECT customer_id, MAX(ordered_on) AS last_order,
          COUNT(DISTINCT ordered_on) AS frequency, SUM(net_amount) AS monetary
@@ -32,9 +33,9 @@ scored AS (
          CAST(LEAST(5, 1 + FLOOR(f_pr * 5)) AS integer) AS f,
          CAST(LEAST(5, 1 + FLOOR(m_pr * 5)) AS integer) AS m FROM ranked)
 SELECT *, CASE
-    WHEN r >= 4 AND f >= 4 AND m >= 4                    THEN 'Best'
     WHEN r <= 2 AND frequency >= 2 AND (f >= 4 OR m >= 4) THEN 'Good, going quiet'
     WHEN r <= 2                                          THEN 'Lapsed'
+    WHEN r >= 4 AND f >= 4 AND m >= 4                    THEN 'Best'
     WHEN frequency >= 2                                  THEN 'Repeat'
     WHEN r >= 4                                          THEN 'Recent, one order'
     ELSE 'One order, cooling'
@@ -43,9 +44,18 @@ SELECT *, CASE
 
 Why `PERCENT_RANK` and not `NTILE(5)`: `NTILE` splits rows into equal groups, so customers with the same order count can get different scores. `PERCENT_RANK` depends on rank, so ties share one score ([PostgreSQL 19 window functions](https://www.postgresql.org/docs/current/functions-window.html)). If most customers have one order, they all get F = 1, which is right.
 
-Traps: Same-day orders count as one. Net off refunds, merge duplicate customers, and turn timestamps into local dates first.
+Traps: Same-day orders count as one. Before all three queries: take each refund off its original order, so a full refund becomes 0 and drops out; never keep a refund as its own row; merge duplicate customers; turn timestamps into local dates. "One order" here means one inside the window, so check all history before you send a second-order message.
 
-Scores are relative. In a weak year, or with few customers, someone from 8 months ago can score R = 4. Once Step 3 is done, replace `r <= 2` in the `CASE` with `recency_days >` your p75 gap. Under about 200 customers use fixed cut-offs for all three (house rule).
+Scores are relative. In a weak year, or with few customers, someone from 8 months ago can score R = 4. Once Step 3 is done, replace both `r <= 2` tests in the `CASE` with `recency_days >` your shop-wide p75 gap, and keep the branch order.
+
+Under about 200 customers, also replace the three `CAST` lines with fixed cut-offs (house rule, starting values). Put your p75 gap in days in place of `60` and your usual order value in place of `500`:
+
+```sql
+         CASE WHEN recency_days <= 0.5 * 60 THEN 5 WHEN recency_days <= 60 THEN 4
+              WHEN recency_days <= 1.5 * 60 THEN 3 WHEN recency_days <= 3 * 60 THEN 2 ELSE 1 END AS r,
+         CAST(LEAST(5, frequency) AS integer) AS f,
+         CAST(LEAST(5, GREATEST(1, FLOOR(monetary / 500.0))) AS integer) AS m FROM ranked)
+```
 
 | Segment | Do | Do not |
 |---|---|---|
@@ -61,7 +71,7 @@ Measure only customers who have had the full time to return. Otherwise new buyer
 ```sql
 WITH days AS (
   SELECT DISTINCT customer_id, ordered_on FROM orders
-  WHERE status = 'paid' AND customer_id IS NOT NULL),
+  WHERE status = 'paid' AND customer_id IS NOT NULL AND net_amount > 0),
 seq AS (
   SELECT customer_id, ordered_on,
          ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY ordered_on) AS n,
@@ -78,13 +88,13 @@ FROM seq WHERE n = 1 AND ordered_on <= DATE '2026-12-01' - 91;
 Send in this order: delivery check, help to use it, then the prompt. Send the prompt before the usual gap, not after it.
 
 ## Step 3. Reorder timing
-This version works per product, for things that run out. It also needs `order_id` on `orders` and a table `order_lines(order_id, product_id)`. For product groups, swap `product_id` for your group column everywhere.
+This version works per product, for things that run out. It also needs `order_id` on `orders` and a table `order_lines(order_id, product_id)`. For product groups, swap `product_id` for your group column everywhere. For the shop-wide p75 that Step 1 needs, remove `product_id`, the join to `order_lines` and the final `GROUP BY`.
 
 ```sql
 WITH days AS (
   SELECT DISTINCT l.product_id, o.customer_id, o.ordered_on
   FROM orders o JOIN order_lines l ON l.order_id = o.order_id
-  WHERE o.status = 'paid' AND o.customer_id IS NOT NULL),
+  WHERE o.status = 'paid' AND o.customer_id IS NOT NULL AND o.net_amount > 0),
 gaps AS (
   SELECT product_id, ordered_on - LAG(ordered_on) OVER (
            PARTITION BY product_id, customer_id ORDER BY ordered_on) AS gap_days
@@ -96,7 +106,7 @@ SELECT product_id, COUNT(gap_days) AS gaps,
 FROM gaps GROUP BY product_id;
 ```
 
-House rules: first reminder between p25 and the median, less delivery time. One follow-up near p75. Treat as "going quiet" after p75. With 3 or more gaps for one customer, use that customer's own median.
+House rules: first reminder between p25 and the median, less delivery time. One follow-up near p75. Treat as "going quiet" after p75. With 3 or more gaps for one customer, time the first reminder from that customer's own median and call them quiet at twice that median.
 Limit: gaps exist only for people who came back. This query says when, not how many. Step 2 says how many.
 
 South Africa: an electronic marketing message to a customer without separate consent needs all of these: details collected during a sale, your own similar products, and a free, easy way to object at collection and in every message. Every message must also name the sender and give an opt-out contact ([POPIA s69](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf); the Information Regulator [restated the consent and customer rule in April 2026](https://inforegulator.org.za/wp-content/uploads/2026/04/MEDIA-STATEMENT-REGULATOR-NOTES-PUBLISHED-GAZETTE-OF-THE-CONSUMER-PROTECT-ACT-AMENDMENT-REGULATIONS-2026.pdf)). Check local law elsewhere.
@@ -166,7 +176,8 @@ Compare the second-order fix: 1,500 first buyers a year, rate from 25% to 29%, c
 ## What was tested
 Run on 2026-12-22 in SQLite 3.50.4 and PGlite with small invented tables, reading the SQL from this file.
 - RFM and second-order queries: passed in SQLite. RFM results matched a separate Python version on 300 random customers, with all six segments present. Other checks covered ties, same-day orders, refunds, future and blank-customer rows, the date window, and the 90 and 91 day edges. Dates were replaced by day numbers, and `FLOOR` and `LEAST` were supplied by Python.
-- All three queries also ran unchanged on PostgreSQL 18.6 (PGlite, an in-process build). Second-order and reorder results, including `PERCENTILE_CONT`, matched known answers.
+- All three queries also ran unchanged on PostgreSQL 19.0 (PGlite, an in-process build). Second-order and reorder results, including `PERCENTILE_CONT`, matched known answers.
+- Later the same day the `net_amount > 0` filter, the `CASE` order and the fixed cut-offs were changed. All queries were rerun on PostgreSQL 19.0 (PGlite) only, with known answers.
 - Not run on a full PostgreSQL server or on real data. Run it on a copy and check five customers by hand first. The worked example sums were recalculated by script.
 
 ## Sources

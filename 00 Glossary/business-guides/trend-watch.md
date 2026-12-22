@@ -11,7 +11,7 @@ Checked: 2026-12-22
 1. Open the last list. Never start from a blank page.
 2. Review every carried item first. Add new ones after.
 3. For each item, write the customer problem it could solve. No problem, no entry.
-4. Collect evidence from at least two source types below.
+4. Collect evidence using the source types below: one primary source for Watch, at least two types for Trial.
 5. Set one status, one owner, one next check date and one "move up if" test.
 6. Limit: 12 active items, 2 in Trial at the same time. To add one, drop one.
 7. Save the list with its date. Keep the old one.
@@ -23,7 +23,7 @@ The idea comes from the [Thoughtworks Technology Radar, volume 35, November 2026
 | Status | Meaning | Evidence needed to enter | Longest stay |
 |---|---|---|---|
 | Watch | Interesting. Spend no money | One primary source and one real customer problem | 2 reviews, then move or drop |
-| Trial | Small test with a budget and end date | Two independent source types, legal check done, a written pass mark, a way to undo it | 90 days |
+| Trial | Small test with a budget and end date | Two independent source types, legal check done, a written pass mark, a way to undo it | 90 days, or 120 with one written extension |
 | Adopt | Use it as normal work | Our own trial met the pass mark, cost known, owner named, support exists | Check yearly |
 | Drop | Stop or do not start | Failed test, no movement in 2 reviews, new legal or safety risk, or cost above value | Keep on record |
 
@@ -88,14 +88,14 @@ Dates are full dates. "Recently" is not allowed. If a source has no date, write 
 
 These show the format. Owners must confirm that each one fits their business.
 
-| ID | Item | Type | Status | Evidence | Move up if | Next check |
-|---|---|---|---|---|---|---|
-| TW-2026-001 | Lighter pages for costly data | Behaviour | Watch | B: 2GB basket R152 a month (ICASA, above). C: 50% of Sub-Saharan mobile internet users are on 3G smartphones or feature phones (GSMA, above) | Page under 500 KB raises completed orders in a split test | 2027-03-22 |
-| TW-2026-002 | Google reviews through the new API | Technology | Watch | B: the reviews API is [v1alpha and can change](https://developers.google.com/my-business/content/reviews-api) | Leaves alpha, and reply time is a real problem | 2027-03-22 |
-| TW-2026-003 | Search trend data by API | Technology | Watch | B: [alpha, by application](https://developers.google.com/search/apis/trends) | Access granted and one planning decision needs it | 2027-03-22 |
-| TW-2026-004 | Instant payments in Namibia | Behaviour | Watch | D: central bank says [live since June 2026](https://thebrief.com.na/2026/07/namibia-becomes-fourth-african-country-to-launch-instant-payments-system/), phased rollout | Your payment provider supports it and you sell there | 2027-03-22 |
-| TW-2026-005 | AfCFTA digital trade rules | Law | Watch | B: the protocol needs [22 ratifications](https://static.pmg.org.za/261020_-_Ratification_AfCFTA_SADC.pdf); it was before a South African committee on 20 October 2026 | In force and changes a cost you pay | 2027-06-22 |
-| TW-2026-006 | AI agents that read review sites | Technology | Drop | B: Trustpilot [bans data mining without permission](https://legal.trustpilot.com/for-reviewers/end-user-terms-and-conditions), including by automated tools | Written permission or an official API | On change |
+| ID | Item | Customer problem | Type | Status | Evidence | Move up if | Owner | Next check |
+|---|---|---|---|---|---|---|---|---|
+| TW-2026-001 | Lighter pages for costly data | Pages load slowly or cost too much data | Behaviour | Watch | B: 2GB basket R152 a month (ICASA, above). C: 50% of Sub-Saharan mobile internet users are on 3G smartphones or feature phones (GSMA, above) | Page under 500 KB raises completed orders in a split test | Set one | 2027-03-22 |
+| TW-2026-002 | Google reviews through the new API | Reviews go unanswered for days | Technology | Watch | B: the reviews API is [v1alpha and can change](https://developers.google.com/my-business/content/reviews-api) | Leaves alpha, and reply time is a real problem | Set one | 2027-03-22 |
+| TW-2026-003 | Search trend data by API | Buying stock on guesswork | Technology | Watch | B: [alpha, by application](https://developers.google.com/search/apis/trends) | Access granted and one planning decision needs it | Set one | 2027-03-22 |
+| TW-2026-004 | Instant payments in Namibia | Card payment is hard for some buyers | Behaviour | Watch | D: central bank says [live since June 2026](https://thebrief.com.na/2026/07/namibia-becomes-fourth-african-country-to-launch-instant-payments-system/), phased rollout. Press only: does not meet the Watch rule until you find the central bank notice | Your payment provider supports it and you sell there | Set one | 2027-03-22 |
+| TW-2026-005 | AfCFTA digital trade rules | Selling digitally across African borders costs too much | Law | Watch | B: the protocol needs [22 ratifications](https://static.pmg.org.za/261020_-_Ratification_AfCFTA_SADC.pdf); it was before a South African committee on 20 October 2026 | In force and changes a cost you pay | Set one | 2027-06-22 |
+| TW-2026-006 | AI agents that read review sites | Reading many reviews by hand is slow | Technology | Drop | B: Trustpilot [bans data mining without permission](https://legal.trustpilot.com/for-reviewers/end-user-terms-and-conditions), including by automated tools | Written permission or an official API | Set one | On change |
 
 ## Checks before a trial
 

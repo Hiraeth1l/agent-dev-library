@@ -35,6 +35,7 @@ Copy any folder from `skills/` into `~/.claude/skills/` (Claude Code) or `~/.age
 
 ## What's new (December 2026)
 
+- **Business questions:** [a map of 20 topics](00%20Glossary/BUSINESS_TOPICS_MAP.md) (revenue, pricing, retention, legal, ad waste, continuity and more) with the best library items for each, plus 11 short sourced guides in `00 Glossary/business-guides`.
 - **Finance skills:** Anthropic's official finance pack (`01 AI Skills & Agents/anthropics - financial-services`), 112 skills: DCF, LBO, three-statement models, comparable companies, equity research, investment banking, private equity and statement checks.
 - **Game dev:** physics (Jolt), pathfinding (Recast & Detour), particle effects (Effekseer), mesh optimising (meshoptimizer), animation (ozz-animation), noise for terrain (FastNoiseLite), rendering (bgfx), and for Godot: Terrain3D, Voxel Tools and Material Maker.
 - **Save tokens:** RTK, Graphify and Ponytail, with a guide below.

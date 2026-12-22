@@ -1,6 +1,6 @@
 # How AI agents use this library
 
-This is a curated library of 531 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
+This is a curated library of 530 public GitHub repos for building software with AI: agent skills, official vendor guidance, starters, assets, design systems, reference lists, platform and game code, marketing and SEO, business integrations (Sage, Xero, QuickBooks, payments, WhatsApp, Microsoft 365, Google Workspace), finance modelling (DCF, LBO, three-statement models), product data, product photography and image editing, IT support and certification study. It is reference material: read and copy from it, never work inside it.
 
 The repos are listed in `VAULT_INDEX.md`. Most users download none or only a few of them: fetch what the task needs (see "Getting a repo").
 
@@ -28,7 +28,7 @@ Then the tools, by stage (folders are under `10 Marketing & Growth` unless noted
 
 | Stage | Connect and act | Learn and plan |
 |---|---|---|
-| Google Ads | `googleads/google-ads-mcp` (official MCP), `googleads/google-ads-api-developer-assistant` (Google's own agent setup, writes GAQL), `googleads/google-ads-python` | `google-marketing-solutions` (PMax dashboard, FeedGen, Copycat, AdIOS), `Brainlabs-Digital/Google-Ads-Scripts` |
+| Google Ads | `googleads/google-ads-mcp` (official MCP), `googleads/google-ads-api-developer-assistant` (Google's own agent setup, writes GAQL), `googleads/google-ads-python` | `google-marketing-solutions` (PMax dashboard, FeedGen, Copycat, AdIOS) |
 | Shopping feeds | `google/merchant-api-samples` (current Merchant API) | `google-marketing-solutions/feedgen` (better product titles) |
 | Meta (Facebook, Instagram) | Meta's official Ads MCP if connected, `meta/facebook-python-business-sdk`, Conversions API (`meta/capi-param-builder`, the GTM tag) | claude-ads `ads-meta` |
 | Competitor ads | `facebookresearch/Ad-Library-API-Script-Repository` (Meta Ad Library) | claude-ads `ads-competitor` |

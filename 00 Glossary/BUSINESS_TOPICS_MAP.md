@@ -48,3 +48,9 @@ Short names used below:
 | 18 | Data intelligence: missing or wrong numbers | `OV/openai - plugins/plugins/data-analytics/skills/design-kpis`, `analyze-data-quality` and `metric-diagnostics`<br>`ECC/metric-reconciliation`<br>`MS/analytics` | - |
 | 19 | Trends and opportunities | `G/trend-watch.md` (dated watch list format)<br>`01 AI Skills & Agents/mvanhorn - last30days-skill/skills/last30days` (has 2 agent hook files: read them before installing)<br>`OV/firecrawl - skills/skills/alexandria/creator-outlier-research`<br>`OV/firecrawl - skills/skills/alexandria/trend-jacking-content-brief` (both need Firecrawl) | - |
 | 20 | Did past improvements work | `CP/choosing-causalpy-methods`, `running-causalpy-experiments` and `running-placebo-analysis` (changed for everyone, no control group; needs Python and dated history from before the change)<br>`MS/ab-testing` (only some people got the change)<br>`CS/c-level-agents/skills/post-mortem` (lessons)<br>`MS/attribution/references/measurement-paradigms.md` and `MS/ai-seo/references/ai-attribution.md` (ad and AI search channels only) | - |
+
+## Also
+- Sending marketing messages (South Africa, UK): `G/direct-marketing-law.md`
+- Public-domain accident reports and footage: `G/accident-footage-sources.md`
+- South African payment providers: `G/payment-docs-south-africa.md`
+- Key scanning, workflow checks, app tests, Windows publishing: `G/dev-tools-added-2026-12.md`

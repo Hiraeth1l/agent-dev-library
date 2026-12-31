@@ -178,35 +178,6 @@
   }
  },
  {
-  "path": "01 AI Skills & Agents/davila7 - claude-code-templates",
-  "repo": "davila7/claude-code-templates",
-  "warning": "57 agent hook file(s): read before installing; has a skill (loki-mode) that turns off permission prompts; offensive-security skills inside",
-  "meta": {
-   "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-   "stars": 35369,
-   "license": "MIT",
-   "lang": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "anthropic",
-    "anthropic-claude",
-    "claude",
-    "claude-code"
-   ],
-   "archived": false,
-   "pushed": "2026-12-31",
-   "release": "v1.29.7",
-   "release_date": "2026-10-09",
-   "status": "active"
-  },
-  "local": {
-   "files": 9747,
-   "mb": 145,
-   "skills": 915
-  }
- },
- {
   "path": "01 AI Skills & Agents/github - awesome-copilot",
   "repo": "github/awesome-copilot",
   "warning": "8 agent hook file(s): read before installing",
@@ -286,10 +257,14 @@
    "status": "active"
   },
   "local": {
-   "files": 10116,
-   "mb": 517,
-   "skills": 336
-  }
+   "files": 244,
+   "mb": 68,
+   "skills": 6
+  },
+  "exclude": [
+   "translations/",
+   "translated_images/"
+  ]
  },
  {
   "path": "01 AI Skills & Agents/modelcontextprotocol - servers",
@@ -340,33 +315,6 @@
    "files": 239,
    "mb": 2,
    "skills": 15
-  }
- },
- {
-  "path": "01 AI Skills & Agents/PatrickJS - awesome-cursorrules",
-  "repo": "PatrickJS/awesome-cursorrules",
-  "meta": {
-   "desc": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
-   "stars": 41280,
-   "license": "CC0-1.0",
-   "lang": "JavaScript",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "cursor",
-    "cursor-ai-editor",
-    "cursorrules"
-   ],
-   "archived": false,
-   "pushed": "2026-05-30",
-   "release": "",
-   "release_date": "",
-   "status": "active"
-  },
-  "local": {
-   "files": 295,
-   "mb": 3,
-   "skills": 0
   }
  },
  {
@@ -2698,10 +2646,14 @@
    "status": "active"
   },
   "local": {
-   "files": 9833,
-   "mb": 529,
+   "files": 476,
+   "mb": 90,
    "skills": 0
-  }
+  },
+  "exclude": [
+   "translations/",
+   "translated_images/"
+  ]
  },
  {
   "path": "04 Reference Lists/mtdvio - every-programmer-should-know",
@@ -7906,34 +7858,6 @@
   }
  },
  {
-  "path": "11 Business Integrations/Automation & API Specs/APIs-guru - openapi-directory",
-  "repo": "APIs-guru/openapi-directory",
-  "meta": {
-   "desc": "🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format",
-   "stars": 4652,
-   "license": "CC0-1.0",
-   "lang": "",
-   "topics": [
-    "api",
-    "api-catalog",
-    "api-directory",
-    "aws",
-    "azure",
-    "google-api"
-   ],
-   "archived": false,
-   "pushed": "2026-04-20",
-   "release": "",
-   "release_date": "",
-   "status": "active"
-  },
-  "local": {
-   "files": 4151,
-   "mb": 768,
-   "skills": 0
-  }
- },
- {
   "path": "11 Business Integrations/Automation & API Specs/zapier - zapier-platform",
   "repo": "zapier/zapier-platform",
   "meta": {
@@ -8473,10 +8397,13 @@
    "status": "active"
   },
   "local": {
-   "files": 842,
-   "mb": 7370,
+   "files": 551,
+   "mb": 1057,
    "skills": 1
-  }
+  },
+  "exclude": [
+   "dist/"
+  ]
  },
  {
   "path": "13 IT Support & Study/Android & iOS/doronz88 - pymobiledevice3",
@@ -8914,62 +8841,6 @@
   "local": {
    "files": 422,
    "mb": 7,
-   "skills": 0
-  }
- },
- {
-  "path": "13 IT Support & Study/Study & Certs/fabacab - awesome-cybersecurity-blueteam",
-  "repo": "fabacab/awesome-cybersecurity-blueteam",
-  "meta": {
-   "desc": ":computer:🛡️ A curated collection of awesome resources, tools, and other shiny things for cybersecurity blue teams.",
-   "stars": 5765,
-   "license": "",
-   "lang": "",
-   "topics": [
-    "awesome-list",
-    "blue-team",
-    "computer-security",
-    "cybersecurity",
-    "defensive-security",
-    "infosec"
-   ],
-   "archived": false,
-   "pushed": "2024-07-15",
-   "release": "",
-   "release_date": "",
-   "status": "active"
-  },
-  "local": {
-   "files": 5,
-   "mb": 0,
-   "skills": 0
-  }
- },
- {
-  "path": "13 IT Support & Study/Study & Certs/Hacker0x01 - hacker101",
-  "repo": "Hacker0x01/hacker101",
-  "meta": {
-   "desc": "Source code for Hacker101.com - a free online web and mobile security class.",
-   "stars": 14717,
-   "license": "NOASSERTION",
-   "lang": "SCSS",
-   "topics": [
-    "clickjacking",
-    "csrf",
-    "education",
-    "hacker101",
-    "hackerone",
-    "hacking"
-   ],
-   "archived": false,
-   "pushed": "2025-02-22",
-   "release": "",
-   "release_date": "",
-   "status": "active"
-  },
-  "local": {
-   "files": 280,
-   "mb": 23,
    "skills": 0
   }
  },
@@ -9472,35 +9343,6 @@
    "pushed": "2026-12-31",
    "release": "v2.0.100",
    "release_date": "2026-12-30",
-   "status": "active"
-  }
- },
- {
-  "path": "14 Product Images/Background Removal/Bria-AI - RMBG-3.0",
-  "repo": "Bria-AI/RMBG-3.0",
-  "warning": "Bria model weights are free for non-commercial use only; commercial use needs a Bria licence",
-  "local": {
-   "files": 14,
-   "mb": 7,
-   "skills": 0
-  },
-  "meta": {
-   "desc": "Bria RMBG 2.0 - image background removee",
-   "stars": 369,
-   "license": "NOASSERTION",
-   "lang": "Python",
-   "topics": [
-    "ai",
-    "background-removal",
-    "birefnet",
-    "briaai",
-    "generative-ai",
-    "model"
-   ],
-   "archived": false,
-   "pushed": "2026-11-24",
-   "release": "",
-   "release_date": "",
    "status": "active"
   }
  },
@@ -10031,35 +9873,6 @@
   }
  },
  {
-  "path": "10 Marketing & Growth/Sales & CRM/eracle - OpenOutreach",
-  "repo": "eracle/OpenOutreach",
-  "warning": "automates LinkedIn outreach; LinkedIn forbids automated activity and can ban the account, so use it as a reference for messaging, not to run",
-  "local": {
-   "files": 41,
-   "mb": 7,
-   "skills": 1
-  },
-  "meta": {
-   "desc": "Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.",
-   "stars": 4184,
-   "license": "Apache-2.0",
-   "lang": "Python",
-   "topics": [
-    "agentic",
-    "agentic-ai",
-    "agentic-workflow",
-    "ai-agents",
-    "ai-sdr",
-    "b2b"
-   ],
-   "archived": false,
-   "pushed": "2026-12-30",
-   "release": "",
-   "release_date": "",
-   "status": "active"
-  }
- },
- {
   "path": "10 Marketing & Growth/Sales & CRM/toofast1 - awesome-ai-lead-generation",
   "repo": "toofast1/awesome-ai-lead-generation",
   "local": {
@@ -10167,35 +9980,6 @@
    "pushed": "2026-12-31",
    "release": "v7.3.0",
    "release_date": "2026-12-23",
-   "status": "active"
-  }
- },
- {
-  "path": "01 AI Skills & Agents/thedotmack - claude-mem",
-  "repo": "thedotmack/claude-mem",
-  "warning": "records everything the agent does across sessions; 4 agent hook file(s): read before installing",
-  "local": {
-   "files": 5729,
-   "mb": 115,
-   "skills": 54
-  },
-  "meta": {
-   "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-   "stars": 124780,
-   "license": "Apache-2.0",
-   "lang": "TypeScript",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-memory",
-    "anthropic",
-    "artificial-intelligence",
-    "chromadb"
-   ],
-   "archived": false,
-   "pushed": "2026-12-31",
-   "release": "v18.4.0",
-   "release_date": "2026-12-31",
    "status": "active"
   }
  },
@@ -11264,34 +11048,6 @@
   }
  },
  {
-  "path": "01 AI Skills & Agents/Kilo-Org - kilocode",
-  "repo": "Kilo-Org/kilocode",
-  "local": {
-   "files": 11229,
-   "mb": 129,
-   "skills": 18
-  },
-  "meta": {
-   "desc": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-   "stars": 28455,
-   "license": "MIT",
-   "lang": "TypeScript",
-   "topics": [
-    "ai",
-    "ai-age",
-    "ai-coding",
-    "ai-developer-tools",
-    "chatgpt",
-    "claude"
-   ],
-   "archived": false,
-   "pushed": "2026-12-31",
-   "release": "jetbrains/v7.2.1",
-   "release_date": "2026-12-28",
-   "status": "active"
-  }
- },
- {
   "path": "08 UX & UI Design/wheresryan22 - anatomy",
   "repo": "wheresryan22/anatomy",
   "local": {
@@ -11479,35 +11235,6 @@
   }
  },
  {
-  "path": "10 Marketing & Growth/Social & Content/davidteather - TikTok-Api",
-  "repo": "davidteather/TikTok-Api",
-  "warning": "unofficial TikTok scraper: breaks TikTok's terms; use for light trend research only, never on your own account",
-  "local": {
-   "files": 167,
-   "mb": 1,
-   "skills": 1
-  },
-  "meta": {
-   "desc": "The Unofficial TikTok API Wrapper In Python",
-   "stars": 6816,
-   "license": "MIT",
-   "lang": "Python",
-   "topics": [
-    "api",
-    "download-tiktoks",
-    "hacktoberfest",
-    "python",
-    "tik",
-    "tiktok"
-   ],
-   "archived": false,
-   "pushed": "2026-12-31",
-   "release": "v7.4.1",
-   "release_date": "2026-12-30",
-   "status": "active"
-  }
- },
- {
   "path": "10 Marketing & Growth/Social & Content/yt-dlp - yt-dlp",
   "repo": "yt-dlp/yt-dlp",
   "warning": "downloads videos: only use for your own videos or to study competitors privately; never reupload other creators' content",
@@ -11687,48 +11414,6 @@
    "pushed": "2026-11-11",
    "release": "v13.0.31",
    "release_date": "2026-11-11",
-   "status": "active"
-  }
- },
- {
-  "path": "10 Marketing & Growth/Ads & Analytics/linkedin-developers - linkedin-api-python-client",
-  "repo": "linkedin-developers/linkedin-api-python-client",
-  "local": {
-   "files": 48,
-   "mb": 0,
-   "skills": 0
-  },
-  "meta": {
-   "desc": "Official Python client library for LinkedIn APIs",
-   "stars": 273,
-   "license": "NOASSERTION",
-   "lang": "Python",
-   "topics": [],
-   "archived": false,
-   "pushed": "2024-04-21",
-   "release": "v0.3.0",
-   "release_date": "2023-06-29",
-   "status": "active"
-  }
- },
- {
-  "path": "10 Marketing & Growth/Ads & Analytics/facebookresearch - Ad-Library-API-Script-Repository",
-  "repo": "facebookresearch/Ad-Library-API-Script-Repository",
-  "local": {
-   "files": 8,
-   "mb": 0,
-   "skills": 0
-  },
-  "meta": {
-   "desc": "GitHub repository of commonly used python scripts that allows everyone to pull data via the Ad Library API",
-   "stars": 351,
-   "license": "NOASSERTION",
-   "lang": "Python",
-   "topics": [],
-   "archived": false,
-   "pushed": "2025-02-03",
-   "release": "",
-   "release_date": "",
    "status": "active"
   }
  },

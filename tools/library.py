@@ -141,6 +141,9 @@ def cmd_dedupe(rows, dry):
     have = [r for r in rows if present(r)]
     with cf.ThreadPoolExecutor(16) as ex:
         files = dict(zip((r["repo"] for r in have), ex.map(lambda r: list(tracked_files(local(r))), have)))
+    # "exclude" in repos.json: top folders we do not keep on disk (generated files, translations)
+    exclude = {r["repo"]: tuple(r.get("exclude", ())) for r in have}
+    files = {repo: [(b, p) for b, p in fs if not (exclude[repo] and p.startswith(exclude[repo]))] for repo, fs in files.items()}
     # repos unpacked from a tar (names Windows can't store) can't use sparse-checkout, and update would undo it
     skip = {repo for repo, fs in files.items() if any(BAD_NAME.search(p) or "\n" in p for _, p in fs)}
     stars = {r["repo"]: (r.get("meta") or {}).get("stars") or 0 for r in have}
@@ -173,12 +176,12 @@ def cmd_dedupe(rows, dry):
     def one(r):
         d, paths = local(r), sorted(hide.get(r["repo"], []))
         sparse = ["git", "-c", "core.longpaths=true", "-c", "core.ignorecase=false", "sparse-checkout"]
-        if not paths:
+        if not paths and not exclude[r["repo"]]:
             if git("config", "--get", "core.sparseCheckout", cwd=d).stdout.strip() != "true":
                 return None
             p = subprocess.run(sparse + ["disable"], cwd=d, env=GIT_ENV, capture_output=True)
         else:
-            patterns = "/*\n" + "".join("!" + sparse_escape(x) + "\n" for x in paths)
+            patterns = "/*\n" + "".join("!" + sparse_escape(x) + "\n" for x in (*exclude[r["repo"]], *paths))
             p = subprocess.run(sparse + ["set", "--no-cone", "--stdin"], cwd=d, env=GIT_ENV,
                                input=patterns.encode("utf-8"), capture_output=True)
         if p.returncode:

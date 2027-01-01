@@ -15,3 +15,4 @@
 !/00 Glossary/
 __pycache__/
 /data/duplicates.json
+/data/search.db*
